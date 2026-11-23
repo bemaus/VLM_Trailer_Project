@@ -1,0 +1,33 @@
+# Minimal environment for running MMSC on a Mac (Apple Silicon or Intel), CPU or Apple GPU (MPS).
+# Replaces requirements.txt, which pins CUDA wheels and a flash-attn file from the authors' machine.
+#
+#   conda create -n mmsc python=3.10 -y
+#   conda activate mmsc
+#   pip install -r requirements-mac.txt
+#   brew install ffmpeg
+#
+# Core: inference, trailer assembly, music segmentation, MFCC score, narration placement
+torch>=2.2
+numpy<2
+scipy
+scikit-learn
+pandas
+openpyxl
+opencv-python
+ffmpeg-python
+librosa
+soundfile
+ruptures
+tqdm
+
+torchvision
+torchaudio
+
+# Optional, only if you process your OWN film/music (not needed for the released test features).
+# Tested on Apple Silicon, Python 3.10, torch 2.14:
+#   pip install "setuptools<81"                                                   # ImageBind imports pkg_resources
+#   pip install --no-deps git+https://github.com/facebookresearch/ImageBind.git   # its own pins would downgrade torch
+#   pip install timm ftfy regex einops fvcore iopath av eva-decord types-regex
+#   pip install --no-deps git+https://github.com/facebookresearch/pytorchvideo.git  # PyPI 0.1.5 breaks on new torchvision
+#   pip install laion-clap                                                        # music embeddings (512-d, CLAP)
+#   pip install tensorflow                                                        # TransNet V2 (not needed with a shot CSV)
