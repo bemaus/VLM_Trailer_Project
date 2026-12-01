@@ -1,0 +1,107 @@
+{
+    "phase": "3.3.5c",
+    "method": "fixed_shot_count_temporal_segmentation",
+    "created_utc": "2026-11-27T22:01:16.624888+00:00",
+    "source_dataset": "Phase 3\\data\\phase3_narrative_dataset.jsonl",
+    "dataset_sha256": "44097873edb07b16ad23cab9761f5328c65236ca51bc4382b61260e035d005fe",
+    "total_source_shots": 71,
+    "total_narrative_shots": 68,
+    "excluded_title_card_ids": [
+        1,
+        2,
+        71
+    ],
+    "known_spoiler_shot_ids": [
+        68,
+        69,
+        70
+    ],
+    "batch_size": 10,
+    "total_batches": 7,
+    "covered_shots": 68,
+    "coverage_percent": 100.0,
+    "validation_status": "passed",
+    "batches": [
+        {
+            "batch_id": 1,
+            "file": "batch_01.json",
+            "shot_count": 10,
+            "first_shot_id": 3,
+            "last_shot_id": 12,
+            "start_sec": 25.92,
+            "end_sec": 130.56,
+            "duration_sec": 104.64,
+            "known_spoiler_shot_ids": []
+        },
+        {
+            "batch_id": 2,
+            "file": "batch_02.json",
+            "shot_count": 10,
+            "first_shot_id": 13,
+            "last_shot_id": 22,
+            "start_sec": 130.56,
+            "end_sec": 203.56,
+            "duration_sec": 73.0,
+            "known_spoiler_shot_ids": []
+        },
+        {
+            "batch_id": 3,
+            "file": "batch_03.json",
+            "shot_count": 10,
+            "first_shot_id": 23,
+            "last_shot_id": 32,
+            "start_sec": 203.56,
+            "end_sec": 273.12,
+            "duration_sec": 69.56,
+            "known_spoiler_shot_ids": []
+        },
+        {
+            "batch_id": 4,
+            "file": "batch_04.json",
+            "shot_count": 10,
+            "first_shot_id": 33,
+            "last_shot_id": 42,
+            "start_sec": 273.12,
+            "end_sec": 331.8,
+            "duration_sec": 58.68,
+            "known_spoiler_shot_ids": []
+        },
+        {
+            "batch_id": 5,
+            "file": "batch_05.json",
+            "shot_count": 10,
+            "first_shot_id": 43,
+            "last_shot_id": 52,
+            "start_sec": 331.8,
+            "end_sec": 404.88,
+            "duration_sec": 73.08,
+            "known_spoiler_shot_ids": []
+        },
+        {
+            "batch_id": 6,
+            "file": "batch_06.json",
+            "shot_count": 10,
+            "first_shot_id": 53,
+            "last_shot_id": 62,
+            "start_sec": 404.88,
+            "end_sec": 446.88,
+            "duration_sec": 42.0,
+            "known_spoiler_shot_ids": []
+        },
+        {
+            "batch_id": 7,
+            "file": "batch_07.json",
+            "shot_count": 8,
+            "first_shot_id": 63,
+            "last_shot_id": 70,
+            "start_sec": 446.88,
+            "end_sec": 490.8,
+            "duration_sec": 43.92,
+            "known_spoiler_shot_ids": [
+                68,
+                69,
+                70
+            ]
+        }
+    ]
+}

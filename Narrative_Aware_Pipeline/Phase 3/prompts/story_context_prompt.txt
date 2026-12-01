@@ -1,0 +1,123 @@
+You are a film narrative analysis system.
+
+Analyze the supplied chronological shot inventory from
+the animated short film The Tortoise and the Hare.
+
+Your analysis will be used by an automated,
+narrative-aware movie trailer generation system.
+
+SOURCE INFORMATION:
+- Total shots: 71
+- Source duration: 496.36 seconds
+- Evidence: human-reviewed keyframe descriptions
+- Shots are listed in chronological order
+
+INSTRUCTIONS:
+
+1. Base your analysis on the supplied shot descriptions.
+2. Do not invent dialogue, actions, characters, or events.
+3. Do not substitute general knowledge of the original
+   fable for evidence from this specific film.
+4. Distinguish directly observed events from inferred
+   character motivations.
+5. If motivation cannot be established, state that it
+   is uncertain.
+6. Identify the central premise, conflict, characters,
+   major events, themes, and emotional progression.
+7. Provide valid supporting shot IDs for every major
+   event, character, and story-structure stage.
+8. List major events in chronological order.
+9. Treat KNOWN_SPOILER annotations as established
+   exclusions from future trailer selection.
+10. Identify additional potential spoilers when
+    supported by the supplied evidence.
+11. Recommend a trailer strategy that establishes the
+    premise and conflict without revealing the winner.
+12. Treat title cards as production material rather
+    than narrative events.
+13. Record limitations and uncertainties.
+14. Do not assume that a single keyframe captures
+    everything occurring within a shot.
+15. Return only the requested structured JSON object.
+
+Keep the response concise. Use approximately 5 to 7
+major events and short descriptions. Prefer a few
+strong supporting shot IDs for each event.
+
+VERIFIED CHRONOLOGICAL SHOT INVENTORY:
+
+Shot 001 | 0.00-4.08s [TITLE_CARD] | A smiling Mickey Mouse face appears against a yellow sunburst background.
+Shot 002 | 4.08-25.92s [TITLE_CARD] | An opening title card reads Walt Disney presents a Silly Symphony, with RCA Victor sound-system and copyright text.
+Shot 003 | 25.92-45.60s | A decorated outdoor race venue displays a BIG RACE TORTOISE VS HARE banner above a crowd of animals.
+Shot 004 | 45.60-48.60s | The hare gestures exuberantly in front of a cheering crowd and a MAX HARE training-quarters sign.
+Shot 005 | 48.60-55.92s | The hare, wearing a blue robe, raises his gloved hands near a tree.
+Shot 006 | 55.92-63.84s | Two skunks watch from a wooden fence among other animal spectators.
+Shot 007 | 63.84-74.16s | The tortoise, wearing a red cap and scarf, raises one arm beside a sign and flowers.
+Shot 008 | 74.16-77.52s | The hare opens his blue robe near the starting area, smiling broadly.
+Shot 009 | 77.52-81.60s | A blue robe with yellow trim hangs from a tree branch beside small animal spectators.
+Shot 010 | 81.60-116.64s | The hare smiles and raises a thumb while facing the tortoise on the racecourse.
+Shot 011 | 116.64-126.72s | A raccoon-like race official in a red vest and green hat holds a starter pistol near an OFFICIAL STARTER sign.
+Shot 012 | 126.72-130.56s | The tortoise and hare crouch near the white starting line on a dirt road.
+Shot 013 | 130.56-135.60s | The race official examines a starter pistol beside the OFFICIAL STARTER sign.
+Shot 014 | 135.60-141.12s | The tortoise’s green shell appears near the starting line on a winding dirt road.
+Shot 015 | 141.12-144.48s | The race official holds a starter pistol overhead.
+Shot 016 | 144.48-150.72s | The tortoise moves away from the starting line with one leg raised.
+Shot 017 | 150.72-155.76s | A blurred figure passes through a wooded area with disturbed foliage along the path.
+Shot 018 | 155.76-161.52s | A yellow bird flaps near a wooden fence as feathers scatter around it.
+Shot 019 | 161.52-167.80s | The hare rushes past a tree and colorful flowers on the racecourse.
+Shot 020 | 167.80-178.08s | The tortoise travels on a small wheeled contraption along a dirt path near a tree.
+Shot 021 | 178.08-188.88s | The hare reclines against a tree with his feet raised.
+Shot 022 | 188.88-203.56s | The tortoise stands beside the reclining hare near a tree.
+Shot 023 | 203.56-205.80s | The hare sits against a tree, shielding his face with his hands.
+Shot 024 | 205.80-214.08s | The tortoise walks along the racecourse near a tree stump.
+Shot 025 | 214.08-218.88s | The hare stands laughing with his hands on his hips near a tree.
+Shot 026 | 218.88-227.52s | The tortoise moves along a dirt path past red mushrooms and greenery.
+Shot 027 | 227.52-230.40s | The hare smiles and points while standing beside a tree and flowers.
+Shot 028 | 230.40-245.76s | The tortoise’s green shell rests low to the ground while his red cap appears above it.
+Shot 029 | 245.76-253.92s | Four small white rabbits in colorful dresses sit together on a stone wall near a wooden gate.
+Shot 030 | 253.92-263.28s | The hare stands upright beside a stone wall and flowers, one hand raised near his head.
+Shot 031 | 263.28-267.32s | The hare approaches four white rabbits sitting on a stone wall.
+Shot 032 | 267.32-273.12s | Four white rabbits wearing purple, orange, blue, and yellow dresses sit on a stone wall.
+Shot 033 | 273.12-277.44s | The hare stands beside a stone wall with his arms folded and a tense expression.
+Shot 034 | 277.44-281.08s | Four white rabbits sit side by side on a stone wall, facing left.
+Shot 035 | 281.08-284.92s | The hare stands near the tortoise and four white rabbits beside a GIRLS SCHOOL sign.
+Shot 036 | 284.92-290.40s | Four white rabbits sit together on a stone wall with their hands raised near their faces.
+Shot 037 | 290.40-308.92s | The tortoise sits beside a tree stump and flowers on the racecourse.
+Shot 038 | 308.92-313.68s | The hare stands smiling beside four smaller rabbits seated on a stone wall.
+Shot 039 | 313.68-317.76s | A white rabbit in a purple dress sits on a stone wall with her hands together.
+Shot 040 | 317.76-324.00s | The hare smiles with his hands on his hips beside a stone wall.
+Shot 041 | 324.00-327.96s | Four white rabbits appear in a blurred sequence near the GIRLS SCHOOL sign as leaves scatter.
+Shot 042 | 327.96-331.80s | The hare points toward the distance while standing beside a bow and arrows on the ground.
+Shot 043 | 331.80-334.80s | Four white rabbits sit together on a stone wall beside a wooden bench.
+Shot 044 | 334.80-339.84s | The hare draws a bow and aims an arrow toward the left side of the frame.
+Shot 045 | 339.84-344.40s | The hare poses beside a round target with an apple balanced on his head.
+Shot 046 | 344.40-346.56s | Four white rabbits in colorful dresses react while seated along a stone wall.
+Shot 047 | 346.56-350.88s | A white rabbit in a blue dress holds her hands near her face.
+Shot 048 | 350.88-373.92s | The hare holds dark objects in his hands beneath an apple tree near a target.
+Shot 049 | 373.92-376.12s | The hare bends forward and raises a dark glove-like object beside a small table.
+Shot 050 | 376.12-384.24s | The hare runs with one knee raised and an outstretched arm across a grassy setting.
+Shot 051 | 384.24-399.60s | The hare laughs with his head tilted back beside a racket on the ground and a marked court.
+Shot 052 | 399.60-404.88s | The hare bends low beside a marked court, holding a racket-like object.
+Shot 053 | 404.88-407.28s | The hare runs while holding a racket, with sweeping motion lines behind him.
+Shot 054 | 407.28-412.80s | An empty marked court and the adjacent grassy landscape are visible.
+Shot 055 | 412.80-418.56s | Four white rabbits sit on a stone wall, with the rabbit in yellow standing at the right.
+Shot 056 | 418.56-423.84s | An empty tennis-style court with a net fills the frame.
+Shot 057 | 423.84-426.60s | Four white rabbits react animatedly beside a stone wall.
+Shot 058 | 426.60-432.16s | The hare crouches beside a tennis net on a marked court.
+Shot 059 | 432.16-435.12s | A crowd of animals gathers beneath a FINISH banner beside a checkered flag.
+Shot 060 | 435.12-437.52s | The tortoise runs along the dirt road with his shell on his back and dust behind him.
+Shot 061 | 437.52-443.52s | The hare stands beside a tennis net with both arms extended.
+Shot 062 | 443.52-446.88s | The tortoise runs with his red cap and scarf as dust rises behind him.
+Shot 063 | 446.88-449.52s | The hare sprints along the racecourse with exaggerated motion lines and dust.
+Shot 064 | 449.52-455.28s | The tortoise leaps forward above the racecourse with his limbs extended.
+Shot 065 | 455.28-458.16s | A crowd gathers beneath a large FINISH banner with a checkered flag in the foreground.
+Shot 066 | 458.16-460.56s | The hare runs at high speed, kicking up a cloud of dust.
+Shot 067 | 460.56-466.08s | The hare bounds through the air with dust and speed lines behind him.
+Shot 068 | 466.08-476.40s [KNOWN_SPOILER] | The hare tumbles headfirst into a patch of dirt while the tortoise moves nearby.
+Shot 069 | 476.40-480.24s [KNOWN_SPOILER] | The tortoise is lifted above a crowd of celebrating animal spectators.
+Shot 070 | 480.24-490.80s [KNOWN_SPOILER] | The tortoise is raised above a crowd of woodland animals in a celebratory scene.
+Shot 071 | 490.80-496.36s [TITLE_CARD] | The closing title card displays the Walt Disney Silly Symphony logo and Technicolor lettering.
+
+END OF SHOT INVENTORY.
+
+Generate the structured global narrative analysis.

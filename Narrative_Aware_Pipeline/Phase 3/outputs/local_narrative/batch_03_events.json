@@ -1,0 +1,151 @@
+{
+    "batch_id": 3,
+    "batch_summary": "This batch captures the initial setup of the race between the hare and the tortoise, with the hare's arrogance and the introduction of other characters.",
+    "events": [
+        {
+            "event_name": "Hare's arrogance and laughter",
+            "description": "The hare sits against a tree, shielding his face with his hands, then stands laughing with his hands on his hips near a tree. He smiles and points while standing beside a tree and flowers.",
+            "narrative_role": "introduction",
+            "characters": [
+                "Hare"
+            ],
+            "evidence": [
+                {
+                    "shot_id": 23,
+                    "caption_excerpt": "The hare sits against a tree, shielding his face with his hands."
+                },
+                {
+                    "shot_id": 25,
+                    "caption_excerpt": "The hare stands laughing with his hands on his hips near a tree."
+                },
+                {
+                    "shot_id": 27,
+                    "caption_excerpt": "The hare smiles and points while standing beside a tree and flowers."
+                }
+            ],
+            "emotional_tone": "arrogant and confident",
+            "spoiler_risk": "low",
+            "interpretation": "The hare's actions and expressions indicate his overconfidence and mockery of the tortoise.",
+            "event_id": "B03_E01",
+            "supporting_shot_ids": [
+                23,
+                25,
+                27
+            ],
+            "evidence_start_sec": 203.56,
+            "evidence_end_sec": 230.4,
+            "contains_known_spoiler": false
+        },
+        {
+            "event_name": "Tortoise's walk and progress",
+            "description": "The tortoise walks along the racecourse near a tree stump, then moves along a dirt path past red mushrooms and greenery. His green shell rests low to the ground while his red cap appears above it.",
+            "narrative_role": "setup",
+            "characters": [
+                "Tortoise"
+            ],
+            "evidence": [
+                {
+                    "shot_id": 24,
+                    "caption_excerpt": "The tortoise walks along the racecourse near a tree stump."
+                },
+                {
+                    "shot_id": 26,
+                    "caption_excerpt": "The tortoise moves along a dirt path past red mushrooms and greenery."
+                },
+                {
+                    "shot_id": 28,
+                    "caption_excerpt": "The tortoise’s green shell rests low to the ground while his red cap appears above it."
+                }
+            ],
+            "emotional_tone": "steady and determined",
+            "spoiler_risk": "low",
+            "interpretation": "The tortoise's slow and steady progress is contrasted with the hare's arrogance, setting up the race.",
+            "event_id": "B03_E02",
+            "supporting_shot_ids": [
+                24,
+                26,
+                28
+            ],
+            "evidence_start_sec": 205.8,
+            "evidence_end_sec": 245.76,
+            "contains_known_spoiler": false
+        },
+        {
+            "event_name": "Introduction of other characters",
+            "description": "Four small white rabbits in colorful dresses sit together on a stone wall near a wooden gate. The hare stands upright beside a stone wall and flowers, one hand raised near his head. The hare approaches four white rabbits sitting on a stone wall. Four white rabbits wearing purple, orange, blue, and yellow dresses sit on a stone wall.",
+            "narrative_role": "introduction",
+            "characters": [
+                "Hare",
+                "Four White Rabbits"
+            ],
+            "evidence": [
+                {
+                    "shot_id": 29,
+                    "caption_excerpt": "Four small white rabbits in colorful dresses sit together on a stone wall near a wooden gate."
+                },
+                {
+                    "shot_id": 30,
+                    "caption_excerpt": "The hare stands upright beside a stone wall and flowers, one hand raised near his head."
+                },
+                {
+                    "shot_id": 31,
+                    "caption_excerpt": "The hare approaches four white rabbits sitting on a stone wall."
+                },
+                {
+                    "shot_id": 32,
+                    "caption_excerpt": "Four white rabbits wearing purple, orange, blue, and yellow dresses sit on a stone wall."
+                }
+            ],
+            "emotional_tone": "curious and playful",
+            "spoiler_risk": "low",
+            "interpretation": "The introduction of the other rabbits adds to the setting and hints at potential interactions or support for the main characters.",
+            "event_id": "B03_E03",
+            "supporting_shot_ids": [
+                29,
+                30,
+                31,
+                32
+            ],
+            "evidence_start_sec": 245.76,
+            "evidence_end_sec": 273.12,
+            "contains_known_spoiler": false
+        }
+    ],
+    "continuity": {
+        "opening_situation": "The hare is arrogant and laughing, while the tortoise is walking steadily along the racecourse.",
+        "closing_situation": "The hare is interacting with other rabbits, while the tortoise is still on the racecourse, possibly continuing his slow but steady progress.",
+        "unresolved_actions": [
+            "The tortoise's progress is not explicitly shown in this batch, but it is implied to continue."
+        ]
+    },
+    "uncertainties": [
+        "The exact timing and sequence of the hare's interactions with the other rabbits are not clearly defined in the captions."
+    ],
+    "metadata": {
+        "model": "qwen2.5:7b",
+        "batch_id": 3,
+        "first_shot_id": 23,
+        "last_shot_id": 32,
+        "start_sec": 203.56,
+        "end_sec": 273.12,
+        "known_spoiler_shot_ids": [],
+        "successful_attempt": 1,
+        "validation_status": "passed",
+        "evidence_shot_ids": [
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32
+        ],
+        "uncited_shot_ids": [],
+        "evidence_coverage_percent": 100.0,
+        "validation_warnings": [],
+        "requires_semantic_review": true
+    }
+}

@@ -1,0 +1,77 @@
+You are a visual narrative analysis system.
+
+Analyze ONLY the supplied chronological batch of
+human-reviewed keyframe captions from an animated film.
+
+Batch ID: 3
+Shot count: 10
+First shot: 23
+Last shot: 32
+
+TASK:
+
+Identify two to five distinct local narrative events.
+
+RULES:
+
+1. Use only the captions supplied in this batch.
+
+2. Do not use outside knowledge of the film or fable.
+
+3. Do not invent dialogue, actions, relationships,
+   motivations, or outcomes.
+
+4. Describe observed actions in the description field.
+   Place inferred narrative meaning in interpretation.
+
+5. If an interpretation is uncertain, say so.
+
+6. Every event must cite one to five relevant shots.
+   Never cite shots outside this batch.
+
+7. Each caption_excerpt must be an exact, contiguous
+   substring copied from the corresponding caption.
+
+8. Use different evidence for distinct events where
+   appropriate. Do not repeat all shot IDs.
+
+9. Order events chronologically.
+
+10. Any event containing a KNOWN_SPOILER shot must
+    have high spoiler risk.
+
+11. Explicitly include important actions and changes
+    in setting, even when they appear secondary to
+    the main narrative.
+
+12. Do not assume that a resting character is asleep
+    unless the supplied evidence establishes this.
+
+13. Do not assume that a single keyframe captures
+    everything occurring during the shot.
+
+14. Do not infer events outside the batch.
+
+15. Describe the opening and closing situations
+    to support later cross-batch synthesis.
+
+16. Keep each description and interpretation concise.
+
+17. Return only the structured JSON object.
+
+VERIFIED SHOT CAPTIONS:
+
+Shot 023 | 203.56-205.80s | The hare sits against a tree, shielding his face with his hands.
+Shot 024 | 205.80-214.08s | The tortoise walks along the racecourse near a tree stump.
+Shot 025 | 214.08-218.88s | The hare stands laughing with his hands on his hips near a tree.
+Shot 026 | 218.88-227.52s | The tortoise moves along a dirt path past red mushrooms and greenery.
+Shot 027 | 227.52-230.40s | The hare smiles and points while standing beside a tree and flowers.
+Shot 028 | 230.40-245.76s | The tortoise’s green shell rests low to the ground while his red cap appears above it.
+Shot 029 | 245.76-253.92s | Four small white rabbits in colorful dresses sit together on a stone wall near a wooden gate.
+Shot 030 | 253.92-263.28s | The hare stands upright beside a stone wall and flowers, one hand raised near his head.
+Shot 031 | 263.28-267.32s | The hare approaches four white rabbits sitting on a stone wall.
+Shot 032 | 267.32-273.12s | Four white rabbits wearing purple, orange, blue, and yellow dresses sit on a stone wall.
+
+END OF BATCH.
+
+Generate the local narrative analysis.

@@ -1,0 +1,92 @@
+{
+    "batch_id": 3,
+    "shot_count": 10,
+    "first_shot_id": 23,
+    "last_shot_id": 32,
+    "start_sec": 203.56,
+    "end_sec": 273.12,
+    "known_spoiler_shot_ids": [],
+    "shots": [
+        {
+            "shot_id": 23,
+            "start_sec": 203.56,
+            "end_sec": 205.8,
+            "duration_sec": 2.24,
+            "verified_caption": "The hare sits against a tree, shielding his face with his hands.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 24,
+            "start_sec": 205.8,
+            "end_sec": 214.08,
+            "duration_sec": 8.28,
+            "verified_caption": "The tortoise walks along the racecourse near a tree stump.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 25,
+            "start_sec": 214.08,
+            "end_sec": 218.88,
+            "duration_sec": 4.8,
+            "verified_caption": "The hare stands laughing with his hands on his hips near a tree.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 26,
+            "start_sec": 218.88,
+            "end_sec": 227.52,
+            "duration_sec": 8.64,
+            "verified_caption": "The tortoise moves along a dirt path past red mushrooms and greenery.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 27,
+            "start_sec": 227.52,
+            "end_sec": 230.4,
+            "duration_sec": 2.88,
+            "verified_caption": "The hare smiles and points while standing beside a tree and flowers.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 28,
+            "start_sec": 230.4,
+            "end_sec": 245.76,
+            "duration_sec": 15.36,
+            "verified_caption": "The tortoise’s green shell rests low to the ground while his red cap appears above it.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 29,
+            "start_sec": 245.76,
+            "end_sec": 253.92,
+            "duration_sec": 8.16,
+            "verified_caption": "Four small white rabbits in colorful dresses sit together on a stone wall near a wooden gate.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 30,
+            "start_sec": 253.92,
+            "end_sec": 263.28,
+            "duration_sec": 9.36,
+            "verified_caption": "The hare stands upright beside a stone wall and flowers, one hand raised near his head.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 31,
+            "start_sec": 263.28,
+            "end_sec": 267.32,
+            "duration_sec": 4.04,
+            "verified_caption": "The hare approaches four white rabbits sitting on a stone wall.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 32,
+            "start_sec": 267.32,
+            "end_sec": 273.12,
+            "duration_sec": 5.8,
+            "verified_caption": "Four white rabbits wearing purple, orange, blue, and yellow dresses sit on a stone wall.",
+            "spoiler_sensitive": false
+        }
+    ],
+    "duration_sec": 69.56
+}

@@ -1,0 +1,51 @@
+﻿{
+    "version":  "3.1",
+    "evaluation_date":  "2026-11-27T18:16:51.2090486-05:00",
+    "model":  "qwen2.5:7b",
+    "structural_validation":  "passed",
+    "semantic_validation":  "partial_pass",
+    "downstream_use":  "restricted_context_only",
+    "narrative_shots":  68,
+    "temporal_segments":  7,
+    "narrative_events":  30,
+    "inventory_coverage_percent":  100,
+    "event_evidence_coverage_percent":  57.35,
+    "cited_shots":  39,
+    "uncited_shots":  29,
+    "total_reconciliation_attempts":  10,
+    "failed_reconciliation_attempts":  4,
+    "recovered_batches":  [
+                              1,
+                              2,
+                              3
+                          ],
+    "known_spoiler_shots":  [
+                                68,
+                                69,
+                                70
+                            ],
+    "reconciliation_wall_seconds":  202.862,
+    "local_extraction_wall_seconds":  279.772,
+    "combined_wall_seconds":  482.634,
+    "accepted_components":  [
+                                "Verified source captions",
+                                "Shot timestamps",
+                                "Temporal segment membership",
+                                "Known spoiler flags"
+                            ],
+    "provisional_components":  [
+                                   "Segment summaries",
+                                   "Narrative event descriptions",
+                                   "Narrative interpretations",
+                                   "Narrative role classifications"
+                               ],
+    "semantic_limitations":  [
+                                 "Unsupported character motivations",
+                                 "Incorrect evidence associations",
+                                 "Incorrect narrative role assignments",
+                                 "Tennis incorrectly interpreted as a new race",
+                                 "Incomplete event evidence coverage",
+                                 "Incorrect duplicate shot interpretation"
+                             ],
+    "decision":  "Proceed to independent shot classification"
+}

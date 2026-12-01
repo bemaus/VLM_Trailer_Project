@@ -1,0 +1,143 @@
+{
+    "batch_id": 6,
+    "batch_summary": "This batch depicts the conclusion of a race between the hare and the tortoise, focusing on the hare's preparations and the tortoise's final push.",
+    "events": [
+        {
+            "event_name": "Hare's Preparation",
+            "description": "The hare runs while holding a racket, with sweeping motion lines behind him, indicating his readiness for the tennis-style court race.",
+            "narrative_role": "setup",
+            "characters": [
+                "Hare"
+            ],
+            "evidence": [
+                {
+                    "shot_id": 53,
+                    "caption_excerpt": "The hare runs while holding a racket, with sweeping motion lines behind him."
+                }
+            ],
+            "emotional_tone": "confident",
+            "spoiler_risk": "low",
+            "interpretation": "The hare is preparing for the race, showing his readiness and confidence.",
+            "event_id": "B06_E01",
+            "supporting_shot_ids": [
+                53
+            ],
+            "evidence_start_sec": 404.88,
+            "evidence_end_sec": 407.28,
+            "contains_known_spoiler": false
+        },
+        {
+            "event_name": "Race Start",
+            "description": "The hare crouches beside a tennis net on a marked court, while the tortoise runs along the dirt road with his shell on his back and dust behind him.",
+            "narrative_role": "transition",
+            "characters": [
+                "Hare",
+                "Tortoise"
+            ],
+            "evidence": [
+                {
+                    "shot_id": 58,
+                    "caption_excerpt": "The hare crouches beside a tennis net on a marked court."
+                },
+                {
+                    "shot_id": 60,
+                    "caption_excerpt": "The tortoise runs along the dirt road with his shell on his back and dust behind him."
+                }
+            ],
+            "emotional_tone": "anticipation",
+            "spoiler_risk": "low",
+            "interpretation": "The race has begun, with the hare and tortoise starting from different locations.",
+            "event_id": "B06_E02",
+            "supporting_shot_ids": [
+                58,
+                60
+            ],
+            "evidence_start_sec": 426.6,
+            "evidence_end_sec": 437.52,
+            "contains_known_spoiler": false
+        },
+        {
+            "event_name": "Hare's Stance",
+            "description": "The hare stands beside a tennis net with both arms extended, while the tortoise continues to run.",
+            "narrative_role": "setup",
+            "characters": [
+                "Hare",
+                "Tortoise"
+            ],
+            "evidence": [
+                {
+                    "shot_id": 61,
+                    "caption_excerpt": "The hare stands beside a tennis net with both arms extended."
+                }
+            ],
+            "emotional_tone": "confident",
+            "spoiler_risk": "low",
+            "interpretation": "The hare is in a position to potentially start the race, while the tortoise is still running.",
+            "event_id": "B06_E03",
+            "supporting_shot_ids": [
+                61
+            ],
+            "evidence_start_sec": 437.52,
+            "evidence_end_sec": 443.52,
+            "contains_known_spoiler": false
+        },
+        {
+            "event_name": "Tortoise's Final Push",
+            "description": "The tortoise runs with his red cap and scarf as dust rises behind him, indicating his determination to finish the race.",
+            "narrative_role": "climax",
+            "characters": [
+                "Tortoise"
+            ],
+            "evidence": [
+                {
+                    "shot_id": 62,
+                    "caption_excerpt": "The tortoise runs with his red cap and scarf as dust rises behind him."
+                }
+            ],
+            "emotional_tone": "determined",
+            "spoiler_risk": "low",
+            "interpretation": "The tortoise is making a final push to the finish line, showing his determination.",
+            "event_id": "B06_E04",
+            "supporting_shot_ids": [
+                62
+            ],
+            "evidence_start_sec": 443.52,
+            "evidence_end_sec": 446.88,
+            "contains_known_spoiler": false
+        }
+    ],
+    "continuity": {
+        "opening_situation": "The hare is preparing for a tennis-style court race, while the tortoise is running along a dirt road.",
+        "closing_situation": "The tortoise is running towards the finish line, with the hare in a position to potentially start the race from the tennis court side.",
+        "unresolved_actions": []
+    },
+    "uncertainties": [],
+    "metadata": {
+        "model": "qwen2.5:7b",
+        "batch_id": 6,
+        "first_shot_id": 53,
+        "last_shot_id": 62,
+        "start_sec": 404.88,
+        "end_sec": 446.88,
+        "known_spoiler_shot_ids": [],
+        "successful_attempt": 1,
+        "validation_status": "passed",
+        "evidence_shot_ids": [
+            53,
+            58,
+            60,
+            61,
+            62
+        ],
+        "uncited_shot_ids": [
+            54,
+            55,
+            56,
+            57,
+            59
+        ],
+        "evidence_coverage_percent": 50.0,
+        "validation_warnings": [],
+        "requires_semantic_review": true
+    }
+}

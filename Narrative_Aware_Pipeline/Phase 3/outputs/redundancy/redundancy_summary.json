@@ -1,0 +1,322 @@
+{
+  "created_utc": "2026-11-28T00:43:36.447367+00:00",
+  "validation_status": "passed",
+  "shot_count": 65,
+  "pair_count": 2080,
+  "embedding_sha256": "6a0488fdda10f955441568abe91388cb310d4245af60bd4e01f797f6fa51e63c",
+  "ranked_inventory_sha256": "51405e7dfbd90f2b0aa41f801a0e1b5f77fa799e633f9d5fab61f0687f0cc2be",
+  "script_sha256": "8fe323edd1d1c57fdaf2d165c85c7bfb10917199573e5ea3a90c2879da196a85",
+  "matrix_sha256": "c464430476fa1ef0c2309f7984e5f1c41b07abcbcafbdffa413877714cb08796",
+  "pairwise_csv_sha256": "e8de12677879a12e748f30d32dca29a181876376d81c5812b8f122f2ad12428f",
+  "weights": {
+    "visual": 0.6,
+    "text": 0.4
+  },
+  "statistics": {
+    "visual_similarity": {
+      "min": 0.5420976443257428,
+      "max": 0.9753015846534081,
+      "mean": 0.8129909136622511,
+      "std": 0.06949460849225238,
+      "percentiles": {
+        "25": 0.7729872821940827,
+        "50": 0.8215342073493306,
+        "75": 0.8625684994492769,
+        "90": 0.89338824741805,
+        "95": 0.9102328392350403,
+        "99": 0.9451023215421325
+      }
+    },
+    "text_similarity": {
+      "min": 0.21598790072095667,
+      "max": 0.9454672630998315,
+      "mean": 0.5959329861963745,
+      "std": 0.1429897526331439,
+      "percentiles": {
+        "25": 0.4899661345792238,
+        "50": 0.5909458501724276,
+        "75": 0.7059927153630036,
+        "90": 0.7915604919365296,
+        "95": 0.8338358894602085,
+        "99": 0.8902550809737446
+      }
+    },
+    "combined_similarity": {
+      "min": 0.4545355899134776,
+      "max": 0.9471410352539986,
+      "mean": 0.7261677426759005,
+      "std": 0.0894272860215663,
+      "percentiles": {
+        "25": 0.659380583084271,
+        "50": 0.7219989651296188,
+        "75": 0.7963936506771522,
+        "90": 0.8457243744152697,
+        "95": 0.8718936195213536,
+        "99": 0.9168505912852908
+      }
+    }
+  },
+  "combined_similarity_bins": {
+    "below_0.65": 444,
+    "0.65_to_0.80": 1143,
+    "0.80_to_0.90": 454,
+    "0.90_and_above": 39
+  },
+  "diagnostic_pairs": [
+    {
+      "shot_a": 59,
+      "shot_b": 65,
+      "visual_similarity": 0.9711780721077661,
+      "text_similarity": 0.8662722975733238,
+      "combined_similarity": 0.9292157622939892,
+      "midpoint_gap_sec": 23.08000000000004,
+      "same_batch": false,
+      "caption_a": "A crowd of animals gathers beneath a FINISH banner beside a checkered flag.",
+      "caption_b": "A crowd gathers beneath a large FINISH banner with a checkered flag in the foreground."
+    },
+    {
+      "shot_a": 53,
+      "shot_b": 63,
+      "visual_similarity": 0.8904617229466291,
+      "text_similarity": 0.8303694650445496,
+      "combined_similarity": 0.8664248197857973,
+      "midpoint_gap_sec": 42.120000000000005,
+      "same_batch": false,
+      "caption_a": "The hare runs while holding a racket, with sweeping motion lines behind him.",
+      "caption_b": "The hare sprints along the racecourse with exaggerated motion lines and dust."
+    },
+    {
+      "shot_a": 3,
+      "shot_b": 65,
+      "visual_similarity": 0.7719035784605465,
+      "text_similarity": 0.5849898947913039,
+      "combined_similarity": 0.6971381049928494,
+      "midpoint_gap_sec": 420.96000000000004,
+      "same_batch": false,
+      "caption_a": "A decorated outdoor race venue displays a BIG RACE TORTOISE VS HARE banner above a crowd of animals.",
+      "caption_b": "A crowd gathers beneath a large FINISH banner with a checkered flag in the foreground."
+    }
+  ],
+  "top20": [
+    {
+      "shot_a": 21,
+      "shot_b": 23,
+      "visual_similarity": 0.9577569991411196,
+      "text_similarity": 0.9312170894233174,
+      "combined_similarity": 0.9471410352539986,
+      "midpoint_gap_sec": 21.200000000000017,
+      "same_batch": false,
+      "caption_a": "The hare reclines against a tree with his feet raised.",
+      "caption_b": "The hare sits against a tree, shielding his face with his hands."
+    },
+    {
+      "shot_a": 66,
+      "shot_b": 67,
+      "visual_similarity": 0.9510574162058646,
+      "text_similarity": 0.9394356773399337,
+      "combined_similarity": 0.9464087206594922,
+      "midpoint_gap_sec": 3.9599999999999795,
+      "same_batch": true,
+      "caption_a": "The hare runs at high speed, kicking up a cloud of dust.",
+      "caption_b": "The hare bounds through the air with dust and speed lines behind him."
+    },
+    {
+      "shot_a": 34,
+      "shot_b": 36,
+      "visual_similarity": 0.9748856013283723,
+      "text_similarity": 0.8972124179817922,
+      "combined_similarity": 0.9438163279897402,
+      "midpoint_gap_sec": 8.400000000000034,
+      "same_batch": true,
+      "caption_a": "Four white rabbits sit side by side on a stone wall, facing left.",
+      "caption_b": "Four white rabbits sit together on a stone wall with their hands raised near their faces."
+    },
+    {
+      "shot_a": 33,
+      "shot_b": 40,
+      "visual_similarity": 0.9527960349610165,
+      "text_similarity": 0.922902770636913,
+      "combined_similarity": 0.9408387292313751,
+      "midpoint_gap_sec": 45.60000000000002,
+      "same_batch": true,
+      "caption_a": "The hare stands beside a stone wall with his arms folded and a tense expression.",
+      "caption_b": "The hare smiles with his hands on his hips beside a stone wall."
+    },
+    {
+      "shot_a": 23,
+      "shot_b": 25,
+      "visual_similarity": 0.9362195408854216,
+      "text_similarity": 0.9404931093708259,
+      "combined_similarity": 0.9379289682795833,
+      "midpoint_gap_sec": 11.799999999999983,
+      "same_batch": true,
+      "caption_a": "The hare sits against a tree, shielding his face with his hands.",
+      "caption_b": "The hare stands laughing with his hands on his hips near a tree."
+    },
+    {
+      "shot_a": 42,
+      "shot_b": 44,
+      "visual_similarity": 0.9468057376185041,
+      "text_similarity": 0.9187442207618697,
+      "combined_similarity": 0.9355811308758504,
+      "midpoint_gap_sec": 7.439999999999998,
+      "same_batch": false,
+      "caption_a": "The hare points toward the distance while standing beside a bow and arrows on the ground.",
+      "caption_b": "The hare draws a bow and aims an arrow toward the left side of the frame."
+    },
+    {
+      "shot_a": 31,
+      "shot_b": 38,
+      "visual_similarity": 0.9624970720799545,
+      "text_similarity": 0.894777521146693,
+      "combined_similarity": 0.9354092517066499,
+      "midpoint_gap_sec": 46.0,
+      "same_batch": false,
+      "caption_a": "The hare approaches four white rabbits sitting on a stone wall.",
+      "caption_b": "The hare stands smiling beside four smaller rabbits seated on a stone wall."
+    },
+    {
+      "shot_a": 63,
+      "shot_b": 67,
+      "visual_similarity": 0.9520338804190459,
+      "text_similarity": 0.9070308363736203,
+      "combined_similarity": 0.9340326628008757,
+      "midpoint_gap_sec": 15.120000000000005,
+      "same_batch": true,
+      "caption_a": "The hare sprints along the racecourse with exaggerated motion lines and dust.",
+      "caption_b": "The hare bounds through the air with dust and speed lines behind him."
+    },
+    {
+      "shot_a": 34,
+      "shot_b": 55,
+      "visual_similarity": 0.9257469437605637,
+      "text_similarity": 0.9454672630998315,
+      "combined_similarity": 0.9336350714962709,
+      "midpoint_gap_sec": 136.42000000000002,
+      "same_batch": false,
+      "caption_a": "Four white rabbits sit side by side on a stone wall, facing left.",
+      "caption_b": "Four white rabbits sit on a stone wall, with the rabbit in yellow standing at the right."
+    },
+    {
+      "shot_a": 36,
+      "shot_b": 57,
+      "visual_similarity": 0.9599140552206421,
+      "text_similarity": 0.8925574328745681,
+      "combined_similarity": 0.9329714062822125,
+      "midpoint_gap_sec": 137.56,
+      "same_batch": false,
+      "caption_a": "Four white rabbits sit together on a stone wall with their hands raised near their faces.",
+      "caption_b": "Four white rabbits react animatedly beside a stone wall."
+    },
+    {
+      "shot_a": 34,
+      "shot_b": 57,
+      "visual_similarity": 0.9448835164710933,
+      "text_similarity": 0.9105768765132166,
+      "combined_similarity": 0.9311608604879426,
+      "midpoint_gap_sec": 145.96000000000004,
+      "same_batch": false,
+      "caption_a": "Four white rabbits sit side by side on a stone wall, facing left.",
+      "caption_b": "Four white rabbits react animatedly beside a stone wall."
+    },
+    {
+      "shot_a": 59,
+      "shot_b": 65,
+      "visual_similarity": 0.9711780721077661,
+      "text_similarity": 0.8662722975733238,
+      "combined_similarity": 0.9292157622939892,
+      "midpoint_gap_sec": 23.08000000000004,
+      "same_batch": false,
+      "caption_a": "A crowd of animals gathers beneath a FINISH banner beside a checkered flag.",
+      "caption_b": "A crowd gathers beneath a large FINISH banner with a checkered flag in the foreground."
+    },
+    {
+      "shot_a": 63,
+      "shot_b": 66,
+      "visual_similarity": 0.9459254453808035,
+      "text_similarity": 0.9041267664313061,
+      "combined_similarity": 0.9292059738010046,
+      "midpoint_gap_sec": 11.160000000000025,
+      "same_batch": true,
+      "caption_a": "The hare sprints along the racecourse with exaggerated motion lines and dust.",
+      "caption_b": "The hare runs at high speed, kicking up a cloud of dust."
+    },
+    {
+      "shot_a": 34,
+      "shot_b": 43,
+      "visual_similarity": 0.9329554316230712,
+      "text_similarity": 0.9213893176341458,
+      "combined_similarity": 0.928328986027501,
+      "midpoint_gap_sec": 54.04000000000002,
+      "same_batch": false,
+      "caption_a": "Four white rabbits sit side by side on a stone wall, facing left.",
+      "caption_b": "Four white rabbits sit together on a stone wall beside a wooden bench."
+    },
+    {
+      "shot_a": 25,
+      "shot_b": 27,
+      "visual_similarity": 0.9342265091262071,
+      "text_similarity": 0.9136983787110111,
+      "combined_similarity": 0.9260152569601287,
+      "midpoint_gap_sec": 12.480000000000018,
+      "same_batch": true,
+      "caption_a": "The hare stands laughing with his hands on his hips near a tree.",
+      "caption_b": "The hare smiles and points while standing beside a tree and flowers."
+    },
+    {
+      "shot_a": 58,
+      "shot_b": 61,
+      "visual_similarity": 0.9221655572062706,
+      "text_similarity": 0.9279084789758578,
+      "combined_similarity": 0.9244627259141055,
+      "midpoint_gap_sec": 11.139999999999986,
+      "same_batch": true,
+      "caption_a": "The hare crouches beside a tennis net on a marked court.",
+      "caption_b": "The hare stands beside a tennis net with both arms extended."
+    },
+    {
+      "shot_a": 43,
+      "shot_b": 57,
+      "visual_similarity": 0.95157355571355,
+      "text_similarity": 0.8774954508776653,
+      "combined_similarity": 0.9219423137791962,
+      "midpoint_gap_sec": 91.92000000000002,
+      "same_batch": false,
+      "caption_a": "Four white rabbits sit together on a stone wall beside a wooden bench.",
+      "caption_b": "Four white rabbits react animatedly beside a stone wall."
+    },
+    {
+      "shot_a": 21,
+      "shot_b": 25,
+      "visual_similarity": 0.9174569241214399,
+      "text_similarity": 0.9224110907128029,
+      "combined_similarity": 0.9194385907579851,
+      "midpoint_gap_sec": 33.0,
+      "same_batch": false,
+      "caption_a": "The hare reclines against a tree with his feet raised.",
+      "caption_b": "The hare stands laughing with his hands on his hips near a tree."
+    },
+    {
+      "shot_a": 23,
+      "shot_b": 27,
+      "visual_similarity": 0.9511331521037001,
+      "text_similarity": 0.8698559241018318,
+      "combined_similarity": 0.9186222609029528,
+      "midpoint_gap_sec": 24.28,
+      "same_batch": true,
+      "caption_a": "The hare sits against a tree, shielding his face with his hands.",
+      "caption_b": "The hare smiles and points while standing beside a tree and flowers."
+    },
+    {
+      "shot_a": 55,
+      "shot_b": 57,
+      "visual_similarity": 0.9438124620178148,
+      "text_similarity": 0.8803515670955959,
+      "combined_similarity": 0.9184281040489273,
+      "midpoint_gap_sec": 9.54000000000002,
+      "same_batch": true,
+      "caption_a": "Four white rabbits sit on a stone wall, with the rabbit in yellow standing at the right.",
+      "caption_b": "Four white rabbits react animatedly beside a stone wall."
+    }
+  ]
+}

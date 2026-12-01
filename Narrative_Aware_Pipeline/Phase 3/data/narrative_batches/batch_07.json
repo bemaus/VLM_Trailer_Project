@@ -1,0 +1,80 @@
+{
+    "batch_id": 7,
+    "shot_count": 8,
+    "first_shot_id": 63,
+    "last_shot_id": 70,
+    "start_sec": 446.88,
+    "end_sec": 490.8,
+    "known_spoiler_shot_ids": [
+        68,
+        69,
+        70
+    ],
+    "shots": [
+        {
+            "shot_id": 63,
+            "start_sec": 446.88,
+            "end_sec": 449.52,
+            "duration_sec": 2.64,
+            "verified_caption": "The hare sprints along the racecourse with exaggerated motion lines and dust.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 64,
+            "start_sec": 449.52,
+            "end_sec": 455.28,
+            "duration_sec": 5.76,
+            "verified_caption": "The tortoise leaps forward above the racecourse with his limbs extended.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 65,
+            "start_sec": 455.28,
+            "end_sec": 458.16,
+            "duration_sec": 2.88,
+            "verified_caption": "A crowd gathers beneath a large FINISH banner with a checkered flag in the foreground.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 66,
+            "start_sec": 458.16,
+            "end_sec": 460.56,
+            "duration_sec": 2.4,
+            "verified_caption": "The hare runs at high speed, kicking up a cloud of dust.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 67,
+            "start_sec": 460.56,
+            "end_sec": 466.08,
+            "duration_sec": 5.52,
+            "verified_caption": "The hare bounds through the air with dust and speed lines behind him.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 68,
+            "start_sec": 466.08,
+            "end_sec": 476.4,
+            "duration_sec": 10.32,
+            "verified_caption": "The hare tumbles headfirst into a patch of dirt while the tortoise moves nearby.",
+            "spoiler_sensitive": true
+        },
+        {
+            "shot_id": 69,
+            "start_sec": 476.4,
+            "end_sec": 480.24,
+            "duration_sec": 3.84,
+            "verified_caption": "The tortoise is lifted above a crowd of celebrating animal spectators.",
+            "spoiler_sensitive": true
+        },
+        {
+            "shot_id": 70,
+            "start_sec": 480.24,
+            "end_sec": 490.8,
+            "duration_sec": 10.56,
+            "verified_caption": "The tortoise is raised above a crowd of woodland animals in a celebratory scene.",
+            "spoiler_sensitive": true
+        }
+    ],
+    "duration_sec": 43.92
+}

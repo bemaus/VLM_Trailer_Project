@@ -1,0 +1,77 @@
+You are a visual narrative analysis system.
+
+Analyze ONLY the supplied chronological batch of
+human-reviewed keyframe captions from an animated film.
+
+Batch ID: 6
+Shot count: 10
+First shot: 53
+Last shot: 62
+
+TASK:
+
+Identify two to five distinct local narrative events.
+
+RULES:
+
+1. Use only the captions supplied in this batch.
+
+2. Do not use outside knowledge of the film or fable.
+
+3. Do not invent dialogue, actions, relationships,
+   motivations, or outcomes.
+
+4. Describe observed actions in the description field.
+   Place inferred narrative meaning in interpretation.
+
+5. If an interpretation is uncertain, say so.
+
+6. Every event must cite one to five relevant shots.
+   Never cite shots outside this batch.
+
+7. Each caption_excerpt must be an exact, contiguous
+   substring copied from the corresponding caption.
+
+8. Use different evidence for distinct events where
+   appropriate. Do not repeat all shot IDs.
+
+9. Order events chronologically.
+
+10. Any event containing a KNOWN_SPOILER shot must
+    have high spoiler risk.
+
+11. Explicitly include important actions and changes
+    in setting, even when they appear secondary to
+    the main narrative.
+
+12. Do not assume that a resting character is asleep
+    unless the supplied evidence establishes this.
+
+13. Do not assume that a single keyframe captures
+    everything occurring during the shot.
+
+14. Do not infer events outside the batch.
+
+15. Describe the opening and closing situations
+    to support later cross-batch synthesis.
+
+16. Keep each description and interpretation concise.
+
+17. Return only the structured JSON object.
+
+VERIFIED SHOT CAPTIONS:
+
+Shot 053 | 404.88-407.28s | The hare runs while holding a racket, with sweeping motion lines behind him.
+Shot 054 | 407.28-412.80s | An empty marked court and the adjacent grassy landscape are visible.
+Shot 055 | 412.80-418.56s | Four white rabbits sit on a stone wall, with the rabbit in yellow standing at the right.
+Shot 056 | 418.56-423.84s | An empty tennis-style court with a net fills the frame.
+Shot 057 | 423.84-426.60s | Four white rabbits react animatedly beside a stone wall.
+Shot 058 | 426.60-432.16s | The hare crouches beside a tennis net on a marked court.
+Shot 059 | 432.16-435.12s | A crowd of animals gathers beneath a FINISH banner beside a checkered flag.
+Shot 060 | 435.12-437.52s | The tortoise runs along the dirt road with his shell on his back and dust behind him.
+Shot 061 | 437.52-443.52s | The hare stands beside a tennis net with both arms extended.
+Shot 062 | 443.52-446.88s | The tortoise runs with his red cap and scarf as dust rises behind him.
+
+END OF BATCH.
+
+Generate the local narrative analysis.

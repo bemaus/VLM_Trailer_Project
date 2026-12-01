@@ -1,0 +1,86 @@
+{
+  "type": "object",
+  "properties": {
+    "segment_summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "global_narrative_function": {
+      "type": "string",
+      "minLength": 1
+    },
+    "events": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "properties": {
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "interpretation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "narrative_role": {
+            "type": "string",
+            "enum": [
+              "introduction",
+              "setup",
+              "conflict",
+              "rising_action",
+              "character_development",
+              "comic_relief",
+              "climax",
+              "resolution",
+              "transition"
+            ]
+          },
+          "supporting_shot_ids": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 8,
+            "items": {
+              "type": "integer",
+              "enum": [
+                63,
+                64,
+                65,
+                66,
+                67,
+                68,
+                69,
+                70
+              ]
+            }
+          }
+        },
+        "required": [
+          "description",
+          "interpretation",
+          "narrative_role",
+          "supporting_shot_ids"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "uncertainties": {
+      "type": "array",
+      "minItems": 0,
+      "maxItems": 5,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "required": [
+    "segment_summary",
+    "global_narrative_function",
+    "events",
+    "uncertainties"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,73 @@
+{
+  "validation_status": "passed",
+  "model": "openai/clip-vit-base-patch32",
+  "prompt_model_revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+  "image_model_revision": null,
+  "revision_match_verified": false,
+  "device": "cuda",
+  "torch": "2.14.1+cu126",
+  "transformers": "5.22.2",
+  "prompts": [
+    "An important moment in a movie trailer.",
+    "A scene introducing a main character.",
+    "An exciting action sequence.",
+    "A scene showing conflict or competition.",
+    "A dramatic or emotionally expressive moment.",
+    "A visually engaging cinematic scene."
+  ],
+  "score_shape": [
+    65,
+    6
+  ],
+  "score_min": 0.22725091874599457,
+  "score_max": 0.2643427550792694,
+  "score_mean": 0.2488775998353958,
+  "top10": [
+    {
+      "shot_id": 28,
+      "score": 0.2643427550792694
+    },
+    {
+      "shot_id": 18,
+      "score": 0.264128714799881
+    },
+    {
+      "shot_id": 42,
+      "score": 0.2629789113998413
+    },
+    {
+      "shot_id": 19,
+      "score": 0.26295194029808044
+    },
+    {
+      "shot_id": 37,
+      "score": 0.2620207965373993
+    },
+    {
+      "shot_id": 5,
+      "score": 0.26097479462623596
+    },
+    {
+      "shot_id": 20,
+      "score": 0.2609368562698364
+    },
+    {
+      "shot_id": 66,
+      "score": 0.26055699586868286
+    },
+    {
+      "shot_id": 26,
+      "score": 0.25885501503944397
+    },
+    {
+      "shot_id": 12,
+      "score": 0.2587263286113739
+    }
+  ],
+  "config_sha256": "a1d2d06f3379db74237d7bfbb92c86ad3579d668b8407a7e8b0db8ef8fb67bc5",
+  "source_embedding_sha256": "6a0488fdda10f955441568abe91388cb310d4245af60bd4e01f797f6fa51e63c",
+  "script_sha256": "777a0fe0a3f69fe2852bfd0dd7b3d5b19a2fd0d1ab30cf83fdf233b55a665363",
+  "scores_sha256": "478ff142a6040ae35cfff94ee9083a77108c8c562dea7a3cfbb5f7d58b04c4ca",
+  "prompt_embeddings_sha256": "272cfcd463a692af3b9e9dc08a98cbbcfb5e3a49885ae394bb4076d5b72152cc",
+  "wall_seconds": 0.928
+}

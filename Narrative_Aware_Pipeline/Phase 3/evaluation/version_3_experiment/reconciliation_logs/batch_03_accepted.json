@@ -1,0 +1,226 @@
+{
+  "segment_summary": "In this segment, the hare and tortoise continue their race, with the hare taking a brief break and the tortoise moving along the racecourse. The segment also introduces a subplot involving small white rabbits.",
+  "global_narrative_function": "This segment provides a transition in the main race narrative and introduces a secondary subplot.",
+  "events": [
+    {
+      "description": "The hare sits against a tree, shielding his face with his hands.",
+      "interpretation": "The hare might be resting or trying to avoid something, possibly a dust cloud or a bird.",
+      "narrative_role": "character_development",
+      "supporting_shot_ids": [
+        23
+      ],
+      "event_id": "V3_B03_E01",
+      "evidence": [
+        {
+          "shot_id": 23,
+          "start_sec": 203.56,
+          "end_sec": 205.8,
+          "verified_caption": "The hare sits against a tree, shielding his face with his hands.",
+          "spoiler_sensitive": false
+        }
+      ],
+      "known_spoiler_shot_ids": [],
+      "overlapping_local_event_ids": [
+        "B03_E01"
+      ]
+    },
+    {
+      "description": "The tortoise walks along the racecourse near a tree stump.",
+      "interpretation": "The tortoise is steadily moving forward, maintaining his pace.",
+      "narrative_role": "character_development",
+      "supporting_shot_ids": [
+        24
+      ],
+      "event_id": "V3_B03_E02",
+      "evidence": [
+        {
+          "shot_id": 24,
+          "start_sec": 205.8,
+          "end_sec": 214.08,
+          "verified_caption": "The tortoise walks along the racecourse near a tree stump.",
+          "spoiler_sensitive": false
+        }
+      ],
+      "known_spoiler_shot_ids": [],
+      "overlapping_local_event_ids": [
+        "B03_E02"
+      ]
+    },
+    {
+      "description": "The hare stands laughing with his hands on his hips near a tree.",
+      "interpretation": "The hare is in a good mood, likely feeling confident in his lead.",
+      "narrative_role": "character_development",
+      "supporting_shot_ids": [
+        25
+      ],
+      "event_id": "V3_B03_E03",
+      "evidence": [
+        {
+          "shot_id": 25,
+          "start_sec": 214.08,
+          "end_sec": 218.88,
+          "verified_caption": "The hare stands laughing with his hands on his hips near a tree.",
+          "spoiler_sensitive": false
+        }
+      ],
+      "known_spoiler_shot_ids": [],
+      "overlapping_local_event_ids": [
+        "B03_E01"
+      ]
+    },
+    {
+      "description": "The tortoise moves along a dirt path past red mushrooms and greenery.",
+      "interpretation": "The tortoise is continuing his journey, navigating through the racecourse.",
+      "narrative_role": "character_development",
+      "supporting_shot_ids": [
+        26,
+        28
+      ],
+      "event_id": "V3_B03_E04",
+      "evidence": [
+        {
+          "shot_id": 26,
+          "start_sec": 218.88,
+          "end_sec": 227.52,
+          "verified_caption": "The tortoise moves along a dirt path past red mushrooms and greenery.",
+          "spoiler_sensitive": false
+        },
+        {
+          "shot_id": 28,
+          "start_sec": 230.4,
+          "end_sec": 245.76,
+          "verified_caption": "The tortoise’s green shell rests low to the ground while his red cap appears above it.",
+          "spoiler_sensitive": false
+        }
+      ],
+      "known_spoiler_shot_ids": [],
+      "overlapping_local_event_ids": [
+        "B03_E02"
+      ]
+    },
+    {
+      "description": "The hare smiles and points while standing beside a tree and flowers.",
+      "interpretation": "The hare is likely signaling to someone or something, possibly a spectator or a camera.",
+      "narrative_role": "character_development",
+      "supporting_shot_ids": [
+        27
+      ],
+      "event_id": "V3_B03_E05",
+      "evidence": [
+        {
+          "shot_id": 27,
+          "start_sec": 227.52,
+          "end_sec": 230.4,
+          "verified_caption": "The hare smiles and points while standing beside a tree and flowers.",
+          "spoiler_sensitive": false
+        }
+      ],
+      "known_spoiler_shot_ids": [],
+      "overlapping_local_event_ids": [
+        "B03_E01"
+      ]
+    }
+  ],
+  "uncertainties": [
+    "The exact reason for the hare's initial sitting and subsequent standing and laughing is not fully clear from the captions.",
+    "The significance of the small white rabbits is not explicitly stated, but they seem to be part of a subplot."
+  ],
+  "batch_id": 3,
+  "shot_ids": [
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "source_inventory": [
+    {
+      "shot_id": 23,
+      "start_sec": 203.56,
+      "end_sec": 205.8,
+      "verified_caption": "The hare sits against a tree, shielding his face with his hands.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 24,
+      "start_sec": 205.8,
+      "end_sec": 214.08,
+      "verified_caption": "The tortoise walks along the racecourse near a tree stump.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 25,
+      "start_sec": 214.08,
+      "end_sec": 218.88,
+      "verified_caption": "The hare stands laughing with his hands on his hips near a tree.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 26,
+      "start_sec": 218.88,
+      "end_sec": 227.52,
+      "verified_caption": "The tortoise moves along a dirt path past red mushrooms and greenery.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 27,
+      "start_sec": 227.52,
+      "end_sec": 230.4,
+      "verified_caption": "The hare smiles and points while standing beside a tree and flowers.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 28,
+      "start_sec": 230.4,
+      "end_sec": 245.76,
+      "verified_caption": "The tortoise’s green shell rests low to the ground while his red cap appears above it.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 29,
+      "start_sec": 245.76,
+      "end_sec": 253.92,
+      "verified_caption": "Four small white rabbits in colorful dresses sit together on a stone wall near a wooden gate.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 30,
+      "start_sec": 253.92,
+      "end_sec": 263.28,
+      "verified_caption": "The hare stands upright beside a stone wall and flowers, one hand raised near his head.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 31,
+      "start_sec": 263.28,
+      "end_sec": 267.32,
+      "verified_caption": "The hare approaches four white rabbits sitting on a stone wall.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 32,
+      "start_sec": 267.32,
+      "end_sec": 273.12,
+      "verified_caption": "Four white rabbits wearing purple, orange, blue, and yellow dresses sit on a stone wall.",
+      "spoiler_sensitive": false
+    }
+  ],
+  "source_local_event_ids": [
+    "B03_E01",
+    "B03_E02",
+    "B03_E03"
+  ],
+  "uncited_shot_ids": [
+    29,
+    30,
+    31,
+    32
+  ],
+  "evidence_coverage_percent": 60.0,
+  "known_spoiler_shot_ids": []
+}

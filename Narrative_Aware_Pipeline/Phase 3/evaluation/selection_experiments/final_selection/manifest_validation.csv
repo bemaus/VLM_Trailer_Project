@@ -1,0 +1,6 @@
+﻿"Method","Clips","ActualDuration","Duplicates","ExcludedShots","BoundaryErrors","DurationErrors","TimestampErrors","ChronologyErrors","Passed"
+"B1_uniform","12","54","0","0","0","0","0","0","True"
+"B2_clip","12","54","0","0","0","0","0","0","True"
+"A1_weighted","12","53.999996","0","0","0","0","0","0","True"
+"A2_redundancy","12","54","0","0","0","0","0","0","True"
+"P1_proposed","12","54","0","0","0","0","0","0","True"

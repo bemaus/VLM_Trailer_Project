@@ -1,0 +1,76 @@
+{
+  "validation_status": "passed",
+  "created_utc": "2026-11-29T18:11:03.586101+00:00",
+  "input_sha256": {
+    "quantitative": "29d16b4081aac73ad50a182a3dfbbbd81dc79161d828c32133db19079406ee99",
+    "clips": "dbb81295a4a51d03a71b0199122e7e2377d1596db87c0571352ea74f30686c71",
+    "manifest": "4d2808ee2eba6ed6f7caf4dfe92c2942a583c1ea24ca652523da94580dd4125c",
+    "inventory": "51405e7dfbd90f2b0aa41f801a0e1b5f77fa799e633f9d5fab61f0687f0cc2be",
+    "render": "8d4c1281096ea595be2c254b53e413018f7b2a0f1939de2237ccdb332eb2d39d"
+  },
+  "reference_sha256": "616b345e92d511f5d42c9ddaed3a46676bebf9ce11a4c6cd2f888abb5c4cb87d",
+  "script_sha256": "6fe2c14ab17dcfe8450909f84dd6f0e62b09de542f0621a6ee594921886b8cbc",
+  "methods": [
+    {
+      "method": "B1_uniform",
+      "segments_covered": 7,
+      "narrative_coverage_pct": 100.0,
+      "shot_count_entropy": 0.957742056202218,
+      "duration_weighted_entropy": 0.9483913841210344,
+      "missing_segments": "",
+      "final_race_duration_sec": 2.64,
+      "final_race_screen_time_pct": 4.888888888888889,
+      "known_spoiler_duration_sec": 0.0
+    },
+    {
+      "method": "B2_clip",
+      "segments_covered": 7,
+      "narrative_coverage_pct": 100.0,
+      "shot_count_entropy": 0.9353340267248305,
+      "duration_weighted_entropy": 0.9102004646273222,
+      "missing_segments": "",
+      "final_race_duration_sec": 2.4,
+      "final_race_screen_time_pct": 4.444444444444445,
+      "known_spoiler_duration_sec": 0.0
+    },
+    {
+      "method": "A1_weighted",
+      "segments_covered": 5,
+      "narrative_coverage_pct": 71.42857142857143,
+      "shot_count_entropy": 0.6948981688030608,
+      "duration_weighted_entropy": 0.7375949602250683,
+      "missing_segments": "N2;N4",
+      "final_race_duration_sec": 19.32,
+      "final_race_screen_time_pct": 35.77777777777778,
+      "known_spoiler_duration_sec": 0.0
+    },
+    {
+      "method": "A2_redundancy",
+      "segments_covered": 5,
+      "narrative_coverage_pct": 71.42857142857143,
+      "shot_count_entropy": 0.7426786276075907,
+      "duration_weighted_entropy": 0.7744446279287506,
+      "missing_segments": "N2;N4",
+      "final_race_duration_sec": 13.76,
+      "final_race_screen_time_pct": 25.48148148148148,
+      "known_spoiler_duration_sec": 0.0
+    },
+    {
+      "method": "P1_proposed",
+      "segments_covered": 6,
+      "narrative_coverage_pct": 85.71428571428571,
+      "shot_count_entropy": 0.8535581327294393,
+      "duration_weighted_entropy": 0.8562782102186413,
+      "missing_segments": "N2",
+      "final_race_duration_sec": 11.12,
+      "final_race_screen_time_pct": 20.59259259259259,
+      "known_spoiler_duration_sec": 0.0
+    }
+  ],
+  "limitations": [
+    "Segment membership is a proxy for event communication, not a semantic review of rendered clips.",
+    "Reference is author-defined, not independently annotated.",
+    "All methods share known spoiler exclusions.",
+    "Entropy measures evenness, not ideal storytelling proportions."
+  ]
+}

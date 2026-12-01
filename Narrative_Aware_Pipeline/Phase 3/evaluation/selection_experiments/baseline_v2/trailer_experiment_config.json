@@ -1,0 +1,55 @@
+﻿{
+    "experiment_version":  "1.0",
+    "source_duration_sec":  496.36,
+    "eligible_shot_count":  65,
+    "target_duration_sec":  54.0,
+    "minimum_trailer_duration_sec":  45.0,
+    "maximum_trailer_duration_sec":  60.0,
+    "minimum_clip_duration_sec":  2.0,
+    "maximum_clip_duration_sec":  6.0,
+    "clip_trim_policy":  "centered",
+    "playback_order":  "chronological",
+    "allow_duplicate_shots":  false,
+    "excluded_shot_ids":  [
+                              1,
+                              2,
+                              68,
+                              69,
+                              70,
+                              71
+                          ],
+    "known_spoiler_shot_ids":  [
+                                   68,
+                                   69,
+                                   70
+                               ],
+    "transition_type":  "straight_cut",
+    "audio_policy":  "original_source_audio",
+    "random_seed":  42,
+    "narrative_weights":  {
+                              "narrative_importance":  0.35,
+                              "visual_impact":  0.35,
+                              "emotional_significance":  0.20,
+                              "character_relevance":  0.10
+                          },
+    "spoiler_penalty":  0.50,
+    "redundancy":  {
+                       "visual_weight":  0.60,
+                       "activation_threshold":  0.85,
+                       "penalty_coefficient":  2.0,
+                       "hard_exclusion":  false,
+                       "text_weight":  0.4
+                   },
+    "clip_baseline":  {
+                          "model":  "openai/clip-vit-base-patch32",
+                          "aggregation":  "mean_cosine_similarity",
+                          "prompts":  [
+                                          "An important moment in a movie trailer.",
+                                          "A scene introducing a main character.",
+                                          "An exciting action sequence.",
+                                          "A scene showing conflict or competition.",
+                                          "A dramatic or emotionally expressive moment.",
+                                          "A visually engaging cinematic scene."
+                                      ]
+                      }
+}

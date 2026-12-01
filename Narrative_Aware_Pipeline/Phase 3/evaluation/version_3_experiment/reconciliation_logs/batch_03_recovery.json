@@ -1,0 +1,24 @@
+{
+  "chronology_normalized": true,
+  "original_event_order": [
+    23,
+    25,
+    27,
+    24,
+    26
+  ],
+  "normalized_event_order": [
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "duplicates_removed": 0,
+  "evidence_coverage_percent": 60.0,
+  "batch_id": 3,
+  "source_attempt": 1,
+  "raw_sha256": "d42050b1a017e12e94a8655f9e5b01623785ba06ee1e355c35f4bc73f2c017bd",
+  "original_validation_status": "failed",
+  "additional_inference_requests": 0
+}

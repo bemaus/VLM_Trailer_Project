@@ -1,0 +1,164 @@
+{
+    "batch_id": 4,
+    "batch_summary": "This batch captures a transition in the race setting, with the introduction of the hare and other characters, and a shift in the narrative focus.",
+    "events": [
+        {
+            "event_name": "Hare's Tense Stance",
+            "description": "The hare stands beside a stone wall with his arms folded and a tense expression.",
+            "narrative_role": "introduction",
+            "characters": [
+                "Hare"
+            ],
+            "evidence": [
+                {
+                    "shot_id": 33,
+                    "caption_excerpt": "The hare stands beside a stone wall with his arms folded and a tense expression."
+                }
+            ],
+            "emotional_tone": "tense",
+            "spoiler_risk": "low",
+            "interpretation": "The hare appears anxious or focused, setting a serious tone for the scene.",
+            "event_id": "B04_E01",
+            "supporting_shot_ids": [
+                33
+            ],
+            "evidence_start_sec": 273.12,
+            "evidence_end_sec": 277.44,
+            "contains_known_spoiler": false
+        },
+        {
+            "event_name": "Introduction of White Rabbits",
+            "description": "Four white rabbits sit side by side on a stone wall, facing left.",
+            "narrative_role": "introduction",
+            "characters": [
+                "Four White Rabbits"
+            ],
+            "evidence": [
+                {
+                    "shot_id": 34,
+                    "caption_excerpt": "Four white rabbits sit side by side on a stone wall, facing left."
+                }
+            ],
+            "emotional_tone": "neutral",
+            "spoiler_risk": "low",
+            "interpretation": "The presence of the white rabbits suggests a group dynamic or a supporting cast.",
+            "event_id": "B04_E02",
+            "supporting_shot_ids": [
+                34
+            ],
+            "evidence_start_sec": 277.44,
+            "evidence_end_sec": 281.08,
+            "contains_known_spoiler": false
+        },
+        {
+            "event_name": "Hare Near Tortoise and White Rabbits",
+            "description": "The hare stands near the tortoise and four white rabbits beside a GIRLS SCHOOL sign.",
+            "narrative_role": "transition",
+            "characters": [
+                "Hare",
+                "Tortoise",
+                "Four White Rabbits"
+            ],
+            "evidence": [
+                {
+                    "shot_id": 35,
+                    "caption_excerpt": "The hare stands near the tortoise and four white rabbits beside a GIRLS SCHOOL sign."
+                }
+            ],
+            "emotional_tone": "neutral",
+            "spoiler_risk": "low",
+            "interpretation": "The positioning of the characters suggests a change in the narrative focus or setting.",
+            "event_id": "B04_E03",
+            "supporting_shot_ids": [
+                35
+            ],
+            "evidence_start_sec": 281.08,
+            "evidence_end_sec": 284.92,
+            "contains_known_spoiler": false
+        },
+        {
+            "event_name": "Hare's Smiling and Hand Position",
+            "description": "The hare smiles with his hands on his hips beside a stone wall.",
+            "narrative_role": "character_development",
+            "characters": [
+                "Hare"
+            ],
+            "evidence": [
+                {
+                    "shot_id": 38,
+                    "caption_excerpt": "The hare stands smiling beside four smaller rabbits seated on a stone wall."
+                }
+            ],
+            "emotional_tone": "confident",
+            "spoiler_risk": "low",
+            "interpretation": "The hare's smile and hand position indicate a shift in his demeanor, possibly showing a change in his attitude or confidence.",
+            "event_id": "B04_E04",
+            "supporting_shot_ids": [
+                38
+            ],
+            "evidence_start_sec": 308.92,
+            "evidence_end_sec": 313.68,
+            "contains_known_spoiler": false
+        },
+        {
+            "event_name": "Hare Points Toward Distance",
+            "description": "The hare points toward the distance while standing beside a bow and arrows on the ground.",
+            "narrative_role": "climax",
+            "characters": [
+                "Hare"
+            ],
+            "evidence": [
+                {
+                    "shot_id": 42,
+                    "caption_excerpt": "The hare points toward the distance while standing beside a bow and arrows on the ground."
+                }
+            ],
+            "emotional_tone": "determined",
+            "spoiler_risk": "low",
+            "interpretation": "The hare's action suggests a goal or direction, possibly indicating the start of a new challenge or race.",
+            "event_id": "B04_E05",
+            "supporting_shot_ids": [
+                42
+            ],
+            "evidence_start_sec": 327.96,
+            "evidence_end_sec": 331.8,
+            "contains_known_spoiler": false
+        }
+    ],
+    "continuity": {
+        "opening_situation": "The hare is tense and alone by a stone wall.",
+        "closing_situation": "The hare is determined and pointing towards a distant goal, with a bow and arrows nearby, suggesting a new challenge or race is about to begin.",
+        "unresolved_actions": []
+    },
+    "uncertainties": [
+        "The exact relationship between the hare and the other characters is not clear from the captions."
+    ],
+    "metadata": {
+        "model": "qwen2.5:7b",
+        "batch_id": 4,
+        "first_shot_id": 33,
+        "last_shot_id": 42,
+        "start_sec": 273.12,
+        "end_sec": 331.8,
+        "known_spoiler_shot_ids": [],
+        "successful_attempt": 3,
+        "validation_status": "passed",
+        "evidence_shot_ids": [
+            33,
+            34,
+            35,
+            38,
+            42
+        ],
+        "uncited_shot_ids": [
+            36,
+            37,
+            39,
+            40,
+            41
+        ],
+        "evidence_coverage_percent": 50.0,
+        "validation_warnings": [],
+        "requires_semantic_review": true
+    }
+}

@@ -1,0 +1,75 @@
+You are a visual narrative analysis system.
+
+Analyze ONLY the supplied chronological batch of
+human-reviewed keyframe captions from an animated film.
+
+Batch ID: 7
+Shot count: 8
+First shot: 63
+Last shot: 70
+
+TASK:
+
+Identify two to five distinct local narrative events.
+
+RULES:
+
+1. Use only the captions supplied in this batch.
+
+2. Do not use outside knowledge of the film or fable.
+
+3. Do not invent dialogue, actions, relationships,
+   motivations, or outcomes.
+
+4. Describe observed actions in the description field.
+   Place inferred narrative meaning in interpretation.
+
+5. If an interpretation is uncertain, say so.
+
+6. Every event must cite one to five relevant shots.
+   Never cite shots outside this batch.
+
+7. Each caption_excerpt must be an exact, contiguous
+   substring copied from the corresponding caption.
+
+8. Use different evidence for distinct events where
+   appropriate. Do not repeat all shot IDs.
+
+9. Order events chronologically.
+
+10. Any event containing a KNOWN_SPOILER shot must
+    have high spoiler risk.
+
+11. Explicitly include important actions and changes
+    in setting, even when they appear secondary to
+    the main narrative.
+
+12. Do not assume that a resting character is asleep
+    unless the supplied evidence establishes this.
+
+13. Do not assume that a single keyframe captures
+    everything occurring during the shot.
+
+14. Do not infer events outside the batch.
+
+15. Describe the opening and closing situations
+    to support later cross-batch synthesis.
+
+16. Keep each description and interpretation concise.
+
+17. Return only the structured JSON object.
+
+VERIFIED SHOT CAPTIONS:
+
+Shot 063 | 446.88-449.52s | The hare sprints along the racecourse with exaggerated motion lines and dust.
+Shot 064 | 449.52-455.28s | The tortoise leaps forward above the racecourse with his limbs extended.
+Shot 065 | 455.28-458.16s | A crowd gathers beneath a large FINISH banner with a checkered flag in the foreground.
+Shot 066 | 458.16-460.56s | The hare runs at high speed, kicking up a cloud of dust.
+Shot 067 | 460.56-466.08s | The hare bounds through the air with dust and speed lines behind him.
+Shot 068 | 466.08-476.40s [KNOWN_SPOILER] | The hare tumbles headfirst into a patch of dirt while the tortoise moves nearby.
+Shot 069 | 476.40-480.24s [KNOWN_SPOILER] | The tortoise is lifted above a crowd of celebrating animal spectators.
+Shot 070 | 480.24-490.80s [KNOWN_SPOILER] | The tortoise is raised above a crowd of woodland animals in a celebratory scene.
+
+END OF BATCH.
+
+Generate the local narrative analysis.

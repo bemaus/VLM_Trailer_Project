@@ -1,0 +1,139 @@
+{
+    "batch_id": 2,
+    "batch_summary": "This batch captures the initial setup of a race, the start of the race, and the early progress of the hare and tortoise.",
+    "events": [
+        {
+            "event_name": "Race Setup and Start",
+            "description": "The race official examines a starter pistol beside the OFFICIAL STARTER sign, and the tortoise’s green shell appears near the starting line on a winding dirt road. The race official then holds a starter pistol overhead, signaling the start of the race.",
+            "narrative_role": "introduction",
+            "characters": [
+                "race official",
+                "tortoise"
+            ],
+            "evidence": [
+                {
+                    "shot_id": 13,
+                    "caption_excerpt": "The race official examines a starter pistol beside the OFFICIAL STARTER sign."
+                },
+                {
+                    "shot_id": 14,
+                    "caption_excerpt": "The tortoise’s green shell appears near the starting line on a winding dirt road."
+                },
+                {
+                    "shot_id": 15,
+                    "caption_excerpt": "The race official holds a starter pistol overhead."
+                }
+            ],
+            "emotional_tone": "anticipation",
+            "spoiler_risk": "low",
+            "interpretation": "The setup and start of the race create a sense of anticipation for the audience.",
+            "event_id": "B02_E01",
+            "supporting_shot_ids": [
+                13,
+                14,
+                15
+            ],
+            "evidence_start_sec": 130.56,
+            "evidence_end_sec": 144.48,
+            "contains_known_spoiler": false
+        },
+        {
+            "event_name": "Hare's Early Lead",
+            "description": "The hare rushes past a tree and colorful flowers on the racecourse, while the tortoise moves away from the starting line with one leg raised and travels on a small wheeled contraption.",
+            "narrative_role": "conflict",
+            "characters": [
+                "hare",
+                "tortoise"
+            ],
+            "evidence": [
+                {
+                    "shot_id": 19,
+                    "caption_excerpt": "The hare rushes past a tree and colorful flowers on the racecourse."
+                },
+                {
+                    "shot_id": 20,
+                    "caption_excerpt": "The tortoise travels on a small wheeled contraption along a dirt path near a tree."
+                }
+            ],
+            "emotional_tone": "excitement",
+            "spoiler_risk": "low",
+            "interpretation": "The hare's swift movement contrasts with the tortoise's slow but steady progress, setting up the initial conflict.",
+            "event_id": "B02_E02",
+            "supporting_shot_ids": [
+                19,
+                20
+            ],
+            "evidence_start_sec": 161.52,
+            "evidence_end_sec": 178.08,
+            "contains_known_spoiler": false
+        },
+        {
+            "event_name": "Hare's Rest",
+            "description": "The hare reclines against a tree with his feet raised, while the tortoise stands beside him near a tree.",
+            "narrative_role": "resolution",
+            "characters": [
+                "hare",
+                "tortoise"
+            ],
+            "evidence": [
+                {
+                    "shot_id": 21,
+                    "caption_excerpt": "The hare reclines against a tree with his feet raised."
+                },
+                {
+                    "shot_id": 22,
+                    "caption_excerpt": "The tortoise stands beside the reclining hare near a tree."
+                }
+            ],
+            "emotional_tone": "calm",
+            "spoiler_risk": "low",
+            "interpretation": "The hare's rest suggests a potential delay, while the tortoise's presence nearby hints at a possible interaction.",
+            "event_id": "B02_E03",
+            "supporting_shot_ids": [
+                21,
+                22
+            ],
+            "evidence_start_sec": 178.08,
+            "evidence_end_sec": 203.56,
+            "contains_known_spoiler": false
+        }
+    ],
+    "continuity": {
+        "opening_situation": "The race is set up, and the tortoise is near the starting line.",
+        "closing_situation": "The hare is resting, and the tortoise is standing nearby, indicating a potential interaction or change in the race dynamics.",
+        "unresolved_actions": [
+            "The race has not concluded, and the outcome is uncertain."
+        ]
+    },
+    "uncertainties": [
+        "The exact nature of the hare's rest and the tortoise's presence are not fully clear, but they suggest a potential interaction."
+    ],
+    "metadata": {
+        "model": "qwen2.5:7b",
+        "batch_id": 2,
+        "first_shot_id": 13,
+        "last_shot_id": 22,
+        "start_sec": 130.56,
+        "end_sec": 203.56,
+        "known_spoiler_shot_ids": [],
+        "successful_attempt": 1,
+        "validation_status": "passed",
+        "evidence_shot_ids": [
+            13,
+            14,
+            15,
+            19,
+            20,
+            21,
+            22
+        ],
+        "uncited_shot_ids": [
+            16,
+            17,
+            18
+        ],
+        "evidence_coverage_percent": 70.0,
+        "validation_warnings": [],
+        "requires_semantic_review": true
+    }
+}

@@ -1,0 +1,92 @@
+{
+    "batch_id": 2,
+    "shot_count": 10,
+    "first_shot_id": 13,
+    "last_shot_id": 22,
+    "start_sec": 130.56,
+    "end_sec": 203.56,
+    "known_spoiler_shot_ids": [],
+    "shots": [
+        {
+            "shot_id": 13,
+            "start_sec": 130.56,
+            "end_sec": 135.6,
+            "duration_sec": 5.04,
+            "verified_caption": "The race official examines a starter pistol beside the OFFICIAL STARTER sign.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 14,
+            "start_sec": 135.6,
+            "end_sec": 141.12,
+            "duration_sec": 5.52,
+            "verified_caption": "The tortoise’s green shell appears near the starting line on a winding dirt road.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 15,
+            "start_sec": 141.12,
+            "end_sec": 144.48,
+            "duration_sec": 3.36,
+            "verified_caption": "The race official holds a starter pistol overhead.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 16,
+            "start_sec": 144.48,
+            "end_sec": 150.72,
+            "duration_sec": 6.24,
+            "verified_caption": "The tortoise moves away from the starting line with one leg raised.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 17,
+            "start_sec": 150.72,
+            "end_sec": 155.76,
+            "duration_sec": 5.04,
+            "verified_caption": "A blurred figure passes through a wooded area with disturbed foliage along the path.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 18,
+            "start_sec": 155.76,
+            "end_sec": 161.52,
+            "duration_sec": 5.76,
+            "verified_caption": "A yellow bird flaps near a wooden fence as feathers scatter around it.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 19,
+            "start_sec": 161.52,
+            "end_sec": 167.8,
+            "duration_sec": 6.28,
+            "verified_caption": "The hare rushes past a tree and colorful flowers on the racecourse.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 20,
+            "start_sec": 167.8,
+            "end_sec": 178.08,
+            "duration_sec": 10.28,
+            "verified_caption": "The tortoise travels on a small wheeled contraption along a dirt path near a tree.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 21,
+            "start_sec": 178.08,
+            "end_sec": 188.88,
+            "duration_sec": 10.8,
+            "verified_caption": "The hare reclines against a tree with his feet raised.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 22,
+            "start_sec": 188.88,
+            "end_sec": 203.56,
+            "duration_sec": 14.68,
+            "verified_caption": "The tortoise stands beside the reclining hare near a tree.",
+            "spoiler_sensitive": false
+        }
+    ],
+    "duration_sec": 73.0
+}

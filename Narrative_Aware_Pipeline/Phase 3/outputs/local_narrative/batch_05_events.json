@@ -1,0 +1,129 @@
+{
+    "batch_id": 5,
+    "batch_summary": "This batch captures a series of actions involving rabbits, particularly a hare, in a setting that includes a stone wall, wooden bench, and an apple tree. The narrative appears to involve the hare preparing for and participating in a game or competition.",
+    "events": [
+        {
+            "event_name": "Hare prepares for a game",
+            "description": "The hare draws a bow and aims an arrow, then poses beside a round target with an apple balanced on his head. He then holds dark objects in his hands beneath an apple tree near the target.",
+            "narrative_role": "setup",
+            "characters": [
+                "hare"
+            ],
+            "evidence": [
+                {
+                    "shot_id": 44,
+                    "caption_excerpt": "The hare draws a bow and aims an arrow toward the left side of the frame."
+                },
+                {
+                    "shot_id": 45,
+                    "caption_excerpt": "The hare poses beside a round target with an apple balanced on his head."
+                },
+                {
+                    "shot_id": 48,
+                    "caption_excerpt": "The hare holds dark objects in his hands beneath an apple tree near a target."
+                }
+            ],
+            "emotional_tone": "determined",
+            "spoiler_risk": "low",
+            "interpretation": "The hare is preparing for a game, likely involving the target and the apple, which suggests a competition or challenge.",
+            "event_id": "B05_E01",
+            "supporting_shot_ids": [
+                44,
+                45,
+                48
+            ],
+            "evidence_start_sec": 334.8,
+            "evidence_end_sec": 373.92,
+            "contains_known_spoiler": false
+        },
+        {
+            "event_name": "Hare runs and laughs",
+            "description": "The hare runs with one knee raised and an outstretched arm across a grassy setting. He then laughs with his head tilted back beside a racket on the ground and a marked court.",
+            "narrative_role": "climax",
+            "characters": [
+                "hare"
+            ],
+            "evidence": [
+                {
+                    "shot_id": 50,
+                    "caption_excerpt": "The hare runs with one knee raised and an outstretched arm across a grassy setting."
+                },
+                {
+                    "shot_id": 51,
+                    "caption_excerpt": "The hare laughs with his head tilted back beside a racket on the ground and a marked court."
+                }
+            ],
+            "emotional_tone": "joyful",
+            "spoiler_risk": "low",
+            "interpretation": "The hare has likely completed a run or game, and his laughter suggests he has succeeded or is in a good mood.",
+            "event_id": "B05_E02",
+            "supporting_shot_ids": [
+                50,
+                51
+            ],
+            "evidence_start_sec": 376.12,
+            "evidence_end_sec": 399.6,
+            "contains_known_spoiler": false
+        },
+        {
+            "event_name": "Hare prepares for a game (continued)",
+            "description": "The hare bends low beside a marked court, holding a racket-like object.",
+            "narrative_role": "resolution",
+            "characters": [
+                "hare"
+            ],
+            "evidence": [
+                {
+                    "shot_id": 52,
+                    "caption_excerpt": "The hare bends low beside a marked court, holding a racket-like object."
+                }
+            ],
+            "emotional_tone": "focused",
+            "spoiler_risk": "low",
+            "interpretation": "The hare is ready to engage in another game or competition, possibly the same one he was preparing for earlier.",
+            "event_id": "B05_E03",
+            "supporting_shot_ids": [
+                52
+            ],
+            "evidence_start_sec": 399.6,
+            "evidence_end_sec": 404.88,
+            "contains_known_spoiler": false
+        }
+    ],
+    "continuity": {
+        "opening_situation": "Four white rabbits sit together on a stone wall beside a wooden bench.",
+        "closing_situation": "The hare bends low beside a marked court, holding a racket-like object.",
+        "unresolved_actions": []
+    },
+    "uncertainties": [
+        "The exact nature of the game or competition is not explicitly stated in the captions."
+    ],
+    "metadata": {
+        "model": "qwen2.5:7b",
+        "batch_id": 5,
+        "first_shot_id": 43,
+        "last_shot_id": 52,
+        "start_sec": 331.8,
+        "end_sec": 404.88,
+        "known_spoiler_shot_ids": [],
+        "successful_attempt": 1,
+        "validation_status": "passed",
+        "evidence_shot_ids": [
+            44,
+            45,
+            48,
+            50,
+            51,
+            52
+        ],
+        "uncited_shot_ids": [
+            43,
+            46,
+            47,
+            49
+        ],
+        "evidence_coverage_percent": 60.0,
+        "validation_warnings": [],
+        "requires_semantic_review": true
+    }
+}

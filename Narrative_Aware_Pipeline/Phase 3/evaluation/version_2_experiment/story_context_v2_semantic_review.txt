@@ -1,0 +1,317 @@
+=================================================================
+GLOBAL STORY CONTEXT V2: SEMANTIC REVIEW
+=================================================================
+
+TITLE: The Tortoise and the Hare
+PREMISE: A reimagining of the classic fable where a tortoise and a hare compete in a race, with unexpected twists and turns.
+CENTRAL CONFLICT: The tortoise and hare's race, with the hare's arrogance leading to his downfall.
+
+=================================================================
+CHARACTERS
+=================================================================
+
+Name: Tortoise
+Role: Determined and persistent underdog
+Motivation: To prove that slow and steady wins the race
+    Shot 014 | 135.60-141.12s
+    Caption: The tortoise’s green shell appears near the starting line on a winding dirt road.
+    Shot 028 | 230.40-245.76s
+    Caption: The tortoise’s green shell rests low to the ground while his red cap appears above it.
+    Shot 060 | 435.12-437.52s
+    Caption: The tortoise runs along the dirt road with his shell on his back and dust behind him.
+    Shot 062 | 443.52-446.88s
+    Caption: The tortoise runs with his red cap and scarf as dust rises behind him.
+
+Name: Hare
+Role: Arrogant and overconfident
+Motivation: To win the race and prove his superiority
+    Shot 004 | 45.60-48.60s
+    Caption: The hare gestures exuberantly in front of a cheering crowd and a MAX HARE training-quarters sign.
+    Shot 019 | 161.52-167.80s
+    Caption: The hare rushes past a tree and colorful flowers on the racecourse.
+    Shot 021 | 178.08-188.88s
+    Caption: The hare reclines against a tree with his feet raised.
+    Shot 050 | 376.12-384.24s
+    Caption: The hare runs with one knee raised and an outstretched arm across a grassy setting.
+    Shot 068 | 466.08-476.40s
+    Caption: The hare tumbles headfirst into a patch of dirt while the tortoise moves nearby.
+
+=================================================================
+GLOBAL NARRATIVE EVENTS
+=================================================================
+
+G01 | Race Setup and Hare's Exuberance
+Role: introduction
+Description: The race is set up in an outdoor venue with a banner and a crowd of animals. The hare, wearing a blue robe, gestures exuberantly and smiles broadly in front of the crowd and a training-quarters sign.
+Interpretation: The hare's exuberance and the race setup establish the stage for the competition, highlighting the hare's initial confidence and the tortoise's preparation for the race.
+Spoiler risk: low
+Local event references: B01_E01, B01_E02, B02_E01, B02_E02, B02_E03, B03_E01, B03_E02, B03_E03
+Supporting evidence:
+    Shot 003 | 25.92-45.60s
+    Caption: A decorated outdoor race venue displays a BIG RACE TORTOISE VS HARE banner above a crowd of animals.
+    Shot 004 | 45.60-48.60s
+    Caption: The hare gestures exuberantly in front of a cheering crowd and a MAX HARE training-quarters sign.
+    Shot 008 | 74.16-77.52s
+    Caption: The hare opens his blue robe near the starting area, smiling broadly.
+    Shot 019 | 161.52-167.80s
+    Caption: The hare rushes past a tree and colorful flowers on the racecourse.
+    Shot 021 | 178.08-188.88s
+    Caption: The hare reclines against a tree with his feet raised.
+
+G02 | Race Start and Hare's Early Lead
+Role: setup
+Description: The race begins, with the hare rushing past the starting line and the tortoise moving away on a small wheeled contraption.
+Interpretation: The hare's early lead and the tortoise's initial movement set the stage for the race, showing the hare's arrogance and the tortoise's determination.
+Spoiler risk: low
+Local event references: B01_E05, B02_E01, B02_E02, B02_E03, B03_E01, B03_E02, B03_E03
+Supporting evidence:
+    Shot 012 | 126.72-130.56s
+    Caption: The tortoise and hare crouch near the white starting line on a dirt road.
+    Shot 013 | 130.56-135.60s
+    Caption: The race official examines a starter pistol beside the OFFICIAL STARTER sign.
+    Shot 014 | 135.60-141.12s
+    Caption: The tortoise’s green shell appears near the starting line on a winding dirt road.
+    Shot 015 | 141.12-144.48s
+    Caption: The race official holds a starter pistol overhead.
+    Shot 019 | 161.52-167.80s
+    Caption: The hare rushes past a tree and colorful flowers on the racecourse.
+
+G03 | Hare's Rest and Tortoise's Progress
+Role: conflict
+Description: The hare takes a rest, while the tortoise continues to walk and progress.
+Interpretation: The hare's rest and the tortoise's steady progress highlight the contrast between the hare's arrogance and the tortoise's persistence.
+Spoiler risk: low
+Local event references: B02_E03, B03_E01, B03_E02, B03_E03
+Supporting evidence:
+    Shot 021 | 178.08-188.88s
+    Caption: The hare reclines against a tree with his feet raised.
+    Shot 022 | 188.88-203.56s
+    Caption: The tortoise stands beside the reclining hare near a tree.
+    Shot 024 | 205.80-214.08s
+    Caption: The tortoise walks along the racecourse near a tree stump.
+    Shot 026 | 218.88-227.52s
+    Caption: The tortoise moves along a dirt path past red mushrooms and greenery.
+    Shot 028 | 230.40-245.76s
+    Caption: The tortoise’s green shell rests low to the ground while his red cap appears above it.
+
+G04 | Hare's Game Preparation
+Role: climax
+Description: The hare prepares for a game, showing his overconfidence and the introduction of other characters.
+Interpretation: The hare's game preparation and the introduction of other characters add depth to the story, emphasizing the hare's overconfidence and the tortoise's determination.
+Spoiler risk: low
+Local event references: B05_E01, B05_E02, B05_E03, B06_E01, B06_E02, B06_E03, B06_E04
+Supporting evidence:
+    Shot 044 | 334.80-339.84s
+    Caption: The hare draws a bow and aims an arrow toward the left side of the frame.
+    Shot 045 | 339.84-344.40s
+    Caption: The hare poses beside a round target with an apple balanced on his head.
+    Shot 048 | 350.88-373.92s
+    Caption: The hare holds dark objects in his hands beneath an apple tree near a target.
+    Shot 050 | 376.12-384.24s
+    Caption: The hare runs with one knee raised and an outstretched arm across a grassy setting.
+    Shot 051 | 384.24-399.60s
+    Caption: The hare laughs with his head tilted back beside a racket on the ground and a marked court.
+
+G05 | The Hare's Fall and Tortoise's Victory
+Role: resolution
+Description: The hare falls and the tortoise wins the race, leaving the outcome uncertain.
+Interpretation: The hare's fall and the tortoise's victory create a dramatic and unexpected twist, leaving the audience to wonder about the race's outcome.
+Spoiler risk: high
+Local event references: B07_E01, B07_E02, B07_E03
+Supporting evidence:
+    Shot 068 | 466.08-476.40s
+    Caption: The hare tumbles headfirst into a patch of dirt while the tortoise moves nearby.
+    Shot 069 | 476.40-480.24s
+    Caption: The tortoise is lifted above a crowd of celebrating animal spectators.
+    Shot 070 | 480.24-490.80s
+    Caption: The tortoise is raised above a crowd of woodland animals in a celebratory scene.
+
+G06 | Celebratory Scene
+Role: resolution
+Description: The tortoise is celebrated by the crowd, leaving the central conflict unresolved.
+Interpretation: The tortoise's celebration and the unresolved central conflict create a sense of wonder and leave the audience eager to know more.
+Spoiler risk: high
+Local event references: B07_E02, B07_E03
+Supporting evidence:
+    Shot 069 | 476.40-480.24s
+    Caption: The tortoise is lifted above a crowd of celebrating animal spectators.
+    Shot 070 | 480.24-490.80s
+    Caption: The tortoise is raised above a crowd of woodland animals in a celebratory scene.
+
+=================================================================
+STORY STRUCTURE
+=================================================================
+
+SETUP
+The race is set up, and the hare is confident, while the tortoise is determined.
+    Shot 003 | 25.92-45.60s
+    Caption: A decorated outdoor race venue displays a BIG RACE TORTOISE VS HARE banner above a crowd of animals.
+    Shot 004 | 45.60-48.60s
+    Caption: The hare gestures exuberantly in front of a cheering crowd and a MAX HARE training-quarters sign.
+    Shot 008 | 74.16-77.52s
+    Caption: The hare opens his blue robe near the starting area, smiling broadly.
+    Shot 012 | 126.72-130.56s
+    Caption: The tortoise and hare crouch near the white starting line on a dirt road.
+    Shot 013 | 130.56-135.60s
+    Caption: The race official examines a starter pistol beside the OFFICIAL STARTER sign.
+
+RISING_ACTION
+The hare takes an early lead, but the tortoise continues to progress.
+    Shot 019 | 161.52-167.80s
+    Caption: The hare rushes past a tree and colorful flowers on the racecourse.
+    Shot 021 | 178.08-188.88s
+    Caption: The hare reclines against a tree with his feet raised.
+    Shot 024 | 205.80-214.08s
+    Caption: The tortoise walks along the racecourse near a tree stump.
+    Shot 026 | 218.88-227.52s
+    Caption: The tortoise moves along a dirt path past red mushrooms and greenery.
+    Shot 028 | 230.40-245.76s
+    Caption: The tortoise’s green shell rests low to the ground while his red cap appears above it.
+
+CLIMAX
+The hare prepares for a game, showing his overconfidence.
+    Shot 044 | 334.80-339.84s
+    Caption: The hare draws a bow and aims an arrow toward the left side of the frame.
+    Shot 045 | 339.84-344.40s
+    Caption: The hare poses beside a round target with an apple balanced on his head.
+    Shot 048 | 350.88-373.92s
+    Caption: The hare holds dark objects in his hands beneath an apple tree near a target.
+    Shot 050 | 376.12-384.24s
+    Caption: The hare runs with one knee raised and an outstretched arm across a grassy setting.
+    Shot 051 | 384.24-399.60s
+    Caption: The hare laughs with his head tilted back beside a racket on the ground and a marked court.
+
+RESOLUTION
+The hare falls, and the tortoise wins, leaving the outcome uncertain.
+    Shot 068 | 466.08-476.40s
+    Caption: The hare tumbles headfirst into a patch of dirt while the tortoise moves nearby.
+    Shot 069 | 476.40-480.24s
+    Caption: The tortoise is lifted above a crowd of celebrating animal spectators.
+    Shot 070 | 480.24-490.80s
+    Caption: The tortoise is raised above a crowd of woodland animals in a celebratory scene.
+
+=================================================================
+THEMES AND EMOTIONAL PROGRESSION
+=================================================================
+Theme: Persistence beats overconfidence
+Theme: Unexpected outcomes
+Theme: Friendship and respect
+Emotion: Excitement
+Emotion: Tension
+Emotion: Surprise
+Emotion: Celebration
+
+=================================================================
+SPOILER-SENSITIVE EVENTS
+=================================================================
+
+The hare falls and the tortoise wins the race, leaving the outcome uncertain.
+    Shot 068 | 466.08-476.40s
+    Caption: The hare tumbles headfirst into a patch of dirt while the tortoise moves nearby.
+    Shot 069 | 476.40-480.24s
+    Caption: The tortoise is lifted above a crowd of celebrating animal spectators.
+    Shot 070 | 480.24-490.80s
+    Caption: The tortoise is raised above a crowd of woodland animals in a celebratory scene.
+
+=================================================================
+TRAILER STRATEGY
+=================================================================
+
+OPENING_HOOK
+A decorated outdoor race venue displays a BIG RACE TORTOISE VS HARE banner above a crowd of animals.
+    Shot 003 | 25.92-45.60s
+    Caption: A decorated outdoor race venue displays a BIG RACE TORTOISE VS HARE banner above a crowd of animals.
+
+CONFLICT_ESTABLISHMENT
+The hare, wearing a blue robe, gestures exuberantly in front of a cheering crowd and a MAX HARE training-quarters sign.
+    Shot 004 | 45.60-48.60s
+    Caption: The hare gestures exuberantly in front of a cheering crowd and a MAX HARE training-quarters sign.
+
+RISING_TENSION
+The tortoise, wearing a red cap and scarf, raises one arm beside a sign and flowers, while the hare rushes past a tree and colorful flowers on the racecourse.
+    Shot 007 | 63.84-74.16s
+    Caption: The tortoise, wearing a red cap and scarf, raises one arm beside a sign and flowers.
+    Shot 019 | 161.52-167.80s
+    Caption: The hare rushes past a tree and colorful flowers on the racecourse.
+
+ENDING_TEASE
+The tortoise moves away from the starting line with one leg raised, while the hare reclines against a tree with his feet raised, setting the stage for an unexpected outcome.
+    Shot 016 | 144.48-150.72s
+    Caption: The tortoise moves away from the starting line with one leg raised.
+    Shot 021 | 178.08-188.88s
+    Caption: The hare reclines against a tree with his feet raised.
+
+EVENTS TO AVOID:
+- The hare's fall and the tortoise's victory
+- The tortoise is celebrated by the crowd
+
+=================================================================
+UNCERTAINTIES
+=================================================================
+- The exact moment of the hare's fall and the tortoise's victory
+- The final outcome of the race
+
+=================================================================
+VALIDATION WARNINGS
+=================================================================
+- Race Setup and Hare's Exuberance: no shared evidence with B01_E02.
+- Race Setup and Hare's Exuberance: no shared evidence with B02_E01.
+- Race Setup and Hare's Exuberance: no shared evidence with B03_E01.
+- Race Setup and Hare's Exuberance: no shared evidence with B03_E02.
+- Race Setup and Hare's Exuberance: no shared evidence with B03_E03.
+- Race Start and Hare's Early Lead: no shared evidence with B02_E03.
+- Race Start and Hare's Early Lead: no shared evidence with B03_E01.
+- Race Start and Hare's Early Lead: no shared evidence with B03_E02.
+- Race Start and Hare's Early Lead: no shared evidence with B03_E03.
+- Hare's Rest and Tortoise's Progress: no shared evidence with B03_E01.
+- Hare's Rest and Tortoise's Progress: no shared evidence with B03_E03.
+- Hare's Game Preparation: no shared evidence with B05_E03.
+- Hare's Game Preparation: no shared evidence with B06_E01.
+- Hare's Game Preparation: no shared evidence with B06_E02.
+- Hare's Game Preparation: no shared evidence with B06_E03.
+- Hare's Game Preparation: no shared evidence with B06_E04.
+
+=================================================================
+EXPERIMENTAL METRICS
+=================================================================
+version: 2
+method: evidence_aware_hierarchical_synthesis
+created_utc: 2026-11-27T22:40:10.373402+00:00
+model: qwen2.5:7b
+source_shots: 71
+narrative_shots: 68
+local_event_count: 26
+source_duration_sec: 496.36
+recovered_attempt: 3
+recovery_method: deterministic_reference_deduplication
+raw_response_sha256: 01fb01d7b54aa391486f3831b7551c810119ba79c087de389ceda41938b268c3
+dataset_sha256: 44097873edb07b16ad23cab9761f5328c65236ca51bc4382b61260e035d005fe
+local_events_sha256: 9c5a2388ac2c571e68575447da74b71e7abd8a227f0b48b3035867c0330e352f
+excluded_title_card_ids: [1, 2, 71]
+known_spoiler_shot_ids: [68, 69, 70]
+duplicates_removed: 2
+additional_inference_requests: 0
+selected_response_prompt_tokens: 3123
+selected_response_generated_tokens: 1927
+selected_response_total_tokens: 5050
+total_synthesis_attempts: 3
+total_synthesis_prompt_tokens: 9353
+total_synthesis_generated_tokens: 5882
+local_extraction_wall_clock_seconds: 279.772
+synthesis_request_wall_seconds: 207.573
+recovery_processing_seconds: 0.00988
+combined_recorded_wall_seconds: 487.355
+semantic_review_status: pending
+accepted_for_downstream_use: False
+validation_status: passed_with_warnings
+major_event_evidence_ids: [3, 4, 8, 12, 13, 14, 15, 19, 21, 22, 24, 26, 28, 44, 45, 48, 50, 51, 68, 69, 70]
+major_event_evidence_coverage_percent: 30.88
+recovered_evidence_ids: []
+recovered_evidence_count: 0
+trailer_strategy_evidence_ids: [3, 4, 7, 16, 19, 21]
+known_spoiler_coverage_percent: 100.0
+validation_warnings: ["Race Setup and Hare's Exuberance: no shared evidence with B01_E02.", "Race Setup and Hare's Exuberance: no shared evidence with B02_E01.", "Race Setup and Hare's Exuberance: no shared evidence with B03_E01.", "Race Setup and Hare's Exuberance: no shared evidence with B03_E02.", "Race Setup and Hare's Exuberance: no shared evidence with B03_E03.", "Race Start and Hare's Early Lead: no shared evidence with B02_E03.", "Race Start and Hare's Early Lead: no shared evidence with B03_E01.", "Race Start and Hare's Early Lead: no shared evidence with B03_E02.", "Race Start and Hare's Early Lead: no shared evidence with B03_E03.", "Hare's Rest and Tortoise's Progress: no shared evidence with B03_E01.", "Hare's Rest and Tortoise's Progress: no shared evidence with B03_E03.", "Hare's Game Preparation: no shared evidence with B05_E03.", "Hare's Game Preparation: no shared evidence with B06_E01.", "Hare's Game Preparation: no shared evidence with B06_E02.", "Hare's Game Preparation: no shared evidence with B06_E03.", "Hare's Game Preparation: no shared evidence with B06_E04."]
+requires_semantic_review: True
+
+SEMANTIC REVIEW STATUS: PENDING
+NOT ACCEPTED FOR DOWNSTREAM USE
