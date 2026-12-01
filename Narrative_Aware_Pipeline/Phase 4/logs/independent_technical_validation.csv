@@ -1,0 +1,6 @@
+﻿"Method","Resolution","FPS","Frames","VideoCodec","AudioCodec","PixelFormat","VideoDuration","AudioDuration","SampleRate","Channels","AVDifferenceMs","SizeMB"
+"A1_weighted","636x480","25/1","1350","h264","aac","yuv420p","54","54","44100","2","0","12.502"
+"A2_redundancy","636x480","25/1","1350","h264","aac","yuv420p","54","54","44100","2","0","11.817"
+"B1_uniform","636x480","25/1","1350","h264","aac","yuv420p","54","54","44100","2","0","9.926"
+"B2_clip","636x480","25/1","1350","h264","aac","yuv420p","54","54","44100","2","0","10.545"
+"P1_proposed","636x480","25/1","1350","h264","aac","yuv420p","54","54","44100","2","0","11.051"

@@ -1,0 +1,33 @@
+{
+  "created_utc": "2026-11-28T00:40:35.053116+00:00",
+  "mode": "pilot",
+  "model": "openai/clip-vit-base-patch32",
+  "model_commit": null,
+  "device": "cuda",
+  "torch": "2.14.1+cu126",
+  "transformers": "5.22.2",
+  "precision": "float32",
+  "batch_size": 8,
+  "source_sha256": "51405e7dfbd90f2b0aa41f801a0e1b5f77fa799e633f9d5fab61f0687f0cc2be",
+  "script_sha256": "7f7efe75a538553be8fa0b20f15e457c5a3821788c00080ef2f957252202fe68",
+  "embedding_sha256": "407a2367d010467092f293a8c2bb0b0a2c9b9213b519f32d6e1486a950c1c9c6",
+  "shot_ids": [
+    3,
+    44,
+    53,
+    59,
+    63,
+    65
+  ],
+  "image_shape": [
+    6,
+    512
+  ],
+  "text_shape": [
+    6,
+    512
+  ],
+  "normalization": "L2",
+  "wall_seconds": 3.932,
+  "validation_status": "passed"
+}

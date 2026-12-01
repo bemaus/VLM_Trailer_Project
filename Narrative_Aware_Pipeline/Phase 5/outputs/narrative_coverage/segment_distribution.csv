@@ -1,0 +1,41 @@
+﻿method,segment_id,segment_name,eligible,shot_count,rendered_frames,duration_sec,screen_time_pct,represented
+B1_uniform,N1,Character introduction,True,2,177,7.08,13.11111111111111,True
+B1_uniform,N2,Race preparation and start,True,1,140,5.6,10.37037037037037,True
+B1_uniform,N3,Early race progression,True,1,126,5.04,9.333333333333334,True
+B1_uniform,N4,Hare overconfidence and resting,True,2,281,11.24,20.814814814814813,True
+B1_uniform,N5,Girls school distraction,True,2,241,9.64,17.85185185185185,True
+B1_uniform,N6,Athletic demonstrations,True,3,319,12.76,23.62962962962963,True
+B1_uniform,N7,Final race progression,True,1,66,2.64,4.888888888888889,True
+B1_uniform,N8,Race outcome and resolution,False,0,0,0.0,0.0,False
+B2_clip,N1,Character introduction,True,1,122,4.88,9.037037037037036,True
+B2_clip,N2,Race preparation and start,True,1,96,3.84,7.111111111111111,True
+B2_clip,N3,Early race progression,True,3,366,14.64,27.11111111111111,True
+B2_clip,N4,Hare overconfidence and resting,True,2,244,9.76,18.074074074074073,True
+B2_clip,N5,Girls school distraction,True,1,122,4.88,9.037037037037036,True
+B2_clip,N6,Athletic demonstrations,True,3,340,13.6,25.185185185185187,True
+B2_clip,N7,Final race progression,True,1,60,2.4,4.444444444444445,True
+B2_clip,N8,Race outcome and resolution,False,0,0,0.0,0.0,False
+A1_weighted,N1,Character introduction,True,1,139,5.56,10.296296296296296,True
+A1_weighted,N2,Race preparation and start,True,0,0,0.0,0.0,False
+A1_weighted,N3,Early race progression,True,1,139,5.56,10.296296296296296,True
+A1_weighted,N4,Hare overconfidence and resting,True,0,0,0.0,0.0,False
+A1_weighted,N5,Girls school distraction,True,1,138,5.52,10.222222222222221,True
+A1_weighted,N6,Athletic demonstrations,True,4,451,18.04,33.407407407407405,True
+A1_weighted,N7,Final race progression,True,5,483,19.32,35.77777777777778,True
+A1_weighted,N8,Race outcome and resolution,False,0,0,0.0,0.0,False
+A2_redundancy,N1,Character introduction,True,2,234,9.36,17.333333333333332,True
+A2_redundancy,N2,Race preparation and start,True,0,0,0.0,0.0,False
+A2_redundancy,N3,Early race progression,True,1,149,5.96,11.037037037037036,True
+A2_redundancy,N4,Hare overconfidence and resting,True,0,0,0.0,0.0,False
+A2_redundancy,N5,Girls school distraction,True,1,150,6.0,11.11111111111111,True
+A2_redundancy,N6,Athletic demonstrations,True,4,473,18.92,35.03703703703704,True
+A2_redundancy,N7,Final race progression,True,4,344,13.76,25.48148148148148,True
+A2_redundancy,N8,Race outcome and resolution,False,0,0,0.0,0.0,False
+P1_proposed,N1,Character introduction,True,3,381,15.24,28.22222222222222,True
+P1_proposed,N2,Race preparation and start,True,0,0,0.0,0.0,False
+P1_proposed,N3,Early race progression,True,1,148,5.92,10.962962962962964,True
+P1_proposed,N4,Hare overconfidence and resting,True,1,72,2.88,5.333333333333333,True
+P1_proposed,N5,Girls school distraction,True,1,149,5.96,11.037037037037036,True
+P1_proposed,N6,Athletic demonstrations,True,3,322,12.88,23.85185185185185,True
+P1_proposed,N7,Final race progression,True,3,278,11.12,20.59259259259259,True
+P1_proposed,N8,Race outcome and resolution,False,0,0,0.0,0.0,False

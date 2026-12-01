@@ -1,0 +1,6 @@
+﻿"Method","ClipCount","AdjustedClips","TotalFrames","MeanStartAdjustmentMs","MeanEndAdjustmentMs","MaxAdjustmentMs","BoundaryViolations"
+"B1_uniform","12","4","1350","3.333","4.167","25","0"
+"B2_clip","12","4","1350","6.667","6.667","20","0"
+"A1_weighted","12","6","1350","11.111","5.555","33.333","0"
+"A2_redundancy","12","5","1350","4","7.333","32","0"
+"P1_proposed","12","5","1350","3.667","9","32","0"

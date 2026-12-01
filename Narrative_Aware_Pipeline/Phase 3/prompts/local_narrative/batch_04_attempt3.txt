@@ -1,0 +1,81 @@
+You are a visual narrative analysis system.
+
+Analyze ONLY the supplied chronological batch of
+human-reviewed keyframe captions from an animated film.
+
+Batch ID: 4
+Shot count: 10
+First shot: 33
+Last shot: 42
+
+TASK:
+
+Identify two to five distinct local narrative events.
+
+RULES:
+
+1. Use only the captions supplied in this batch.
+
+2. Do not use outside knowledge of the film or fable.
+
+3. Do not invent dialogue, actions, relationships,
+   motivations, or outcomes.
+
+4. Describe observed actions in the description field.
+   Place inferred narrative meaning in interpretation.
+
+5. If an interpretation is uncertain, say so.
+
+6. Every event must cite one to five relevant shots.
+   Never cite shots outside this batch.
+
+7. Each caption_excerpt must be an exact, contiguous
+   substring copied from the corresponding caption.
+
+8. Use different evidence for distinct events where
+   appropriate. Do not repeat all shot IDs.
+
+9. Order events chronologically.
+
+10. Any event containing a KNOWN_SPOILER shot must
+    have high spoiler risk.
+
+11. Explicitly include important actions and changes
+    in setting, even when they appear secondary to
+    the main narrative.
+
+12. Do not assume that a resting character is asleep
+    unless the supplied evidence establishes this.
+
+13. Do not assume that a single keyframe captures
+    everything occurring during the shot.
+
+14. Do not infer events outside the batch.
+
+15. Describe the opening and closing situations
+    to support later cross-batch synthesis.
+
+16. Keep each description and interpretation concise.
+
+17. Return only the structured JSON object.
+
+VERIFIED SHOT CAPTIONS:
+
+Shot 033 | 273.12-277.44s | The hare stands beside a stone wall with his arms folded and a tense expression.
+Shot 034 | 277.44-281.08s | Four white rabbits sit side by side on a stone wall, facing left.
+Shot 035 | 281.08-284.92s | The hare stands near the tortoise and four white rabbits beside a GIRLS SCHOOL sign.
+Shot 036 | 284.92-290.40s | Four white rabbits sit together on a stone wall with their hands raised near their faces.
+Shot 037 | 290.40-308.92s | The tortoise sits beside a tree stump and flowers on the racecourse.
+Shot 038 | 308.92-313.68s | The hare stands smiling beside four smaller rabbits seated on a stone wall.
+Shot 039 | 313.68-317.76s | A white rabbit in a purple dress sits on a stone wall with her hands together.
+Shot 040 | 317.76-324.00s | The hare smiles with his hands on his hips beside a stone wall.
+Shot 041 | 324.00-327.96s | Four white rabbits appear in a blurred sequence near the GIRLS SCHOOL sign as leaves scatter.
+Shot 042 | 327.96-331.80s | The hare points toward the distance while standing beside a bow and arrows on the ground.
+
+END OF BATCH.
+
+Generate the local narrative analysis.
+
+VALIDATION FEEDBACK FROM PREVIOUS ATTEMPT:
+Shot 36: caption excerpt is not an exact source substring.
+Correct these issues in the new response.

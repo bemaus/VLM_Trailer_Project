@@ -1,0 +1,261 @@
+{
+  "validation_status": "passed",
+  "config_sha256": "a1d2d06f3379db74237d7bfbb92c86ad3579d668b8407a7e8b0db8ef8fb67bc5",
+  "ranked_inventory_sha256": "51405e7dfbd90f2b0aa41f801a0e1b5f77fa799e633f9d5fab61f0687f0cc2be",
+  "clip_scores_sha256": "478ff142a6040ae35cfff94ee9083a77108c8c562dea7a3cfbb5f7d58b04c4ca",
+  "script_sha256": "98d49a7aab01e593d98b451bfa32bab701e6b45ceb4645058c711d368ab62900",
+  "clip_count": 12,
+  "target_duration_sec": 54.0,
+  "uniform_targets_sec": [
+    44.260000000000005,
+    80.94,
+    117.61999999999999,
+    154.3,
+    190.97999999999996,
+    227.65999999999997,
+    264.34,
+    301.02,
+    337.7,
+    374.38,
+    411.05999999999995,
+    447.73999999999995
+  ],
+  "uniform_algorithm": "ordered_minimum_total_absolute_midpoint_deviation",
+  "uniform_total_deviation_sec": 23.86000000000002,
+  "methods": {
+    "B1_uniform": {
+      "method": "B1_uniform",
+      "selection_order": [
+        4,
+        9,
+        11,
+        17,
+        22,
+        26,
+        31,
+        37,
+        44,
+        49,
+        54,
+        63
+      ],
+      "clip_count": 12,
+      "total_duration_sec": 54.0,
+      "clips": [
+        {
+          "shot_id": 4,
+          "start_sec": 45.6,
+          "end_sec": 48.6,
+          "duration_sec": 3.0,
+          "source_start_sec": 45.6,
+          "source_end_sec": 48.6
+        },
+        {
+          "shot_id": 9,
+          "start_sec": 77.52,
+          "end_sec": 81.6,
+          "duration_sec": 4.08,
+          "source_start_sec": 77.52,
+          "source_end_sec": 81.6
+        },
+        {
+          "shot_id": 11,
+          "start_sec": 118.875,
+          "end_sec": 124.485,
+          "duration_sec": 5.61,
+          "source_start_sec": 116.64,
+          "source_end_sec": 126.72
+        },
+        {
+          "shot_id": 17,
+          "start_sec": 150.72,
+          "end_sec": 155.76,
+          "duration_sec": 5.04,
+          "source_start_sec": 150.72,
+          "source_end_sec": 155.76
+        },
+        {
+          "shot_id": 22,
+          "start_sec": 193.415,
+          "end_sec": 199.025,
+          "duration_sec": 5.61,
+          "source_start_sec": 188.88,
+          "source_end_sec": 203.56
+        },
+        {
+          "shot_id": 26,
+          "start_sec": 220.395,
+          "end_sec": 226.005,
+          "duration_sec": 5.61,
+          "source_start_sec": 218.88,
+          "source_end_sec": 227.52
+        },
+        {
+          "shot_id": 31,
+          "start_sec": 263.28,
+          "end_sec": 267.32,
+          "duration_sec": 4.04,
+          "source_start_sec": 263.28,
+          "source_end_sec": 267.32
+        },
+        {
+          "shot_id": 37,
+          "start_sec": 296.855,
+          "end_sec": 302.465,
+          "duration_sec": 5.61,
+          "source_start_sec": 290.4,
+          "source_end_sec": 308.92
+        },
+        {
+          "shot_id": 44,
+          "start_sec": 334.8,
+          "end_sec": 339.84,
+          "duration_sec": 5.04,
+          "source_start_sec": 334.8,
+          "source_end_sec": 339.84
+        },
+        {
+          "shot_id": 49,
+          "start_sec": 373.92,
+          "end_sec": 376.12,
+          "duration_sec": 2.2,
+          "source_start_sec": 373.92,
+          "source_end_sec": 376.12
+        },
+        {
+          "shot_id": 54,
+          "start_sec": 407.28,
+          "end_sec": 412.8,
+          "duration_sec": 5.52,
+          "source_start_sec": 407.28,
+          "source_end_sec": 412.8
+        },
+        {
+          "shot_id": 63,
+          "start_sec": 446.88,
+          "end_sec": 449.52,
+          "duration_sec": 2.64,
+          "source_start_sec": 446.88,
+          "source_end_sec": 449.52
+        }
+      ]
+    },
+    "B2_clip": {
+      "method": "B2_clip",
+      "selection_order": [
+        28,
+        18,
+        42,
+        19,
+        37,
+        5,
+        20,
+        66,
+        26,
+        12,
+        44,
+        54
+      ],
+      "clip_count": 12,
+      "total_duration_sec": 54.0,
+      "clips": [
+        {
+          "shot_id": 5,
+          "start_sec": 49.82,
+          "end_sec": 54.7,
+          "duration_sec": 4.88,
+          "source_start_sec": 48.6,
+          "source_end_sec": 55.92
+        },
+        {
+          "shot_id": 12,
+          "start_sec": 126.72,
+          "end_sec": 130.56,
+          "duration_sec": 3.84,
+          "source_start_sec": 126.72,
+          "source_end_sec": 130.56
+        },
+        {
+          "shot_id": 18,
+          "start_sec": 156.2,
+          "end_sec": 161.08,
+          "duration_sec": 4.88,
+          "source_start_sec": 155.76,
+          "source_end_sec": 161.52
+        },
+        {
+          "shot_id": 19,
+          "start_sec": 162.22,
+          "end_sec": 167.1,
+          "duration_sec": 4.88,
+          "source_start_sec": 161.52,
+          "source_end_sec": 167.8
+        },
+        {
+          "shot_id": 20,
+          "start_sec": 170.5,
+          "end_sec": 175.38,
+          "duration_sec": 4.88,
+          "source_start_sec": 167.8,
+          "source_end_sec": 178.08
+        },
+        {
+          "shot_id": 26,
+          "start_sec": 220.76,
+          "end_sec": 225.64,
+          "duration_sec": 4.88,
+          "source_start_sec": 218.88,
+          "source_end_sec": 227.52
+        },
+        {
+          "shot_id": 28,
+          "start_sec": 235.64,
+          "end_sec": 240.52,
+          "duration_sec": 4.88,
+          "source_start_sec": 230.4,
+          "source_end_sec": 245.76
+        },
+        {
+          "shot_id": 37,
+          "start_sec": 297.22,
+          "end_sec": 302.1,
+          "duration_sec": 4.88,
+          "source_start_sec": 290.4,
+          "source_end_sec": 308.92
+        },
+        {
+          "shot_id": 42,
+          "start_sec": 327.96,
+          "end_sec": 331.8,
+          "duration_sec": 3.84,
+          "source_start_sec": 327.96,
+          "source_end_sec": 331.8
+        },
+        {
+          "shot_id": 44,
+          "start_sec": 334.88,
+          "end_sec": 339.76,
+          "duration_sec": 4.88,
+          "source_start_sec": 334.8,
+          "source_end_sec": 339.84
+        },
+        {
+          "shot_id": 54,
+          "start_sec": 407.6,
+          "end_sec": 412.48,
+          "duration_sec": 4.88,
+          "source_start_sec": 407.28,
+          "source_end_sec": 412.8
+        },
+        {
+          "shot_id": 66,
+          "start_sec": 458.16,
+          "end_sec": 460.56,
+          "duration_sec": 2.4,
+          "source_start_sec": 458.16,
+          "source_end_sec": 460.56
+        }
+      ]
+    }
+  }
+}

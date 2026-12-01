@@ -1,0 +1,119 @@
+{
+    "batch_id": 7,
+    "batch_summary": "The batch depicts the climax of the race between the hare and the tortoise, showing the hare's fall and the tortoise's victory.",
+    "events": [
+        {
+            "event_name": "The hare's fall",
+            "description": "The hare tumbles headfirst into a patch of dirt while the tortoise moves nearby.",
+            "narrative_role": "climax",
+            "characters": [
+                "hare"
+            ],
+            "evidence": [
+                {
+                    "shot_id": 68,
+                    "caption_excerpt": "The hare tumbles headfirst into a patch of dirt while the tortoise moves nearby."
+                }
+            ],
+            "emotional_tone": "disappointment",
+            "spoiler_risk": "high",
+            "interpretation": "This event marks the turning point of the race, where the hare's overconfidence leads to his fall.",
+            "event_id": "B07_E01",
+            "supporting_shot_ids": [
+                68
+            ],
+            "evidence_start_sec": 466.08,
+            "evidence_end_sec": 476.4,
+            "contains_known_spoiler": true
+        },
+        {
+            "event_name": "The tortoise's victory",
+            "description": "The tortoise is lifted above a crowd of celebrating animal spectators.",
+            "narrative_role": "resolution",
+            "characters": [
+                "tortoise"
+            ],
+            "evidence": [
+                {
+                    "shot_id": 69,
+                    "caption_excerpt": "The tortoise is lifted above a crowd of celebrating animal spectators."
+                }
+            ],
+            "emotional_tone": "joy",
+            "spoiler_risk": "high",
+            "interpretation": "This event concludes the race with the tortoise's victory, celebrated by the crowd.",
+            "event_id": "B07_E02",
+            "supporting_shot_ids": [
+                69
+            ],
+            "evidence_start_sec": 476.4,
+            "evidence_end_sec": 480.24,
+            "contains_known_spoiler": true
+        },
+        {
+            "event_name": "Celebratory scene",
+            "description": "The tortoise is raised above a crowd of woodland animals in a celebratory scene.",
+            "narrative_role": "resolution",
+            "characters": [
+                "tortoise",
+                "crowd"
+            ],
+            "evidence": [
+                {
+                    "shot_id": 70,
+                    "caption_excerpt": "The tortoise is raised above a crowd of woodland animals in a celebratory scene."
+                }
+            ],
+            "emotional_tone": "joy",
+            "spoiler_risk": "high",
+            "interpretation": "This event further emphasizes the tortoise's victory and the joy of the woodland animals.",
+            "event_id": "B07_E03",
+            "supporting_shot_ids": [
+                70
+            ],
+            "evidence_start_sec": 480.24,
+            "evidence_end_sec": 490.8,
+            "contains_known_spoiler": true
+        }
+    ],
+    "continuity": {
+        "opening_situation": "The hare is sprinting with exaggerated motion lines and dust, while the tortoise is leaping forward.",
+        "closing_situation": "The tortoise is celebrated by a crowd of woodland animals, while the hare is shown lying in the dirt, possibly unconscious or injured from his fall.",
+        "unresolved_actions": []
+    },
+    "uncertainties": [
+        "The exact state of the hare after his fall is not explicitly shown, but it is implied that he is injured or unconscious."
+    ],
+    "metadata": {
+        "model": "qwen2.5:7b",
+        "batch_id": 7,
+        "first_shot_id": 63,
+        "last_shot_id": 70,
+        "start_sec": 446.88,
+        "end_sec": 490.8,
+        "known_spoiler_shot_ids": [
+            68,
+            69,
+            70
+        ],
+        "successful_attempt": 1,
+        "validation_status": "passed_with_warnings",
+        "evidence_shot_ids": [
+            68,
+            69,
+            70
+        ],
+        "uncited_shot_ids": [
+            63,
+            64,
+            65,
+            66,
+            67
+        ],
+        "evidence_coverage_percent": 37.5,
+        "validation_warnings": [
+            "Less than 50% of batch shots were cited as representative evidence."
+        ],
+        "requires_semantic_review": true
+    }
+}

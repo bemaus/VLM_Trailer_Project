@@ -1,0 +1,218 @@
+{
+  "segment_summary": "The setup and initial moments of the race are depicted, including the race venue, the participants' preparations, and the official start.",
+  "global_narrative_function": "Establishing the setting and the participants for the race.",
+  "events": [
+    {
+      "description": "A decorated outdoor race venue displays a BIG RACE TORTOISE VS HARE banner above a crowd of animals.",
+      "interpretation": "This shot sets the stage for the race, indicating it is a significant event with a large audience.",
+      "narrative_role": "introduction",
+      "supporting_shot_ids": [
+        3
+      ],
+      "event_id": "V3_B01_E01",
+      "evidence": [
+        {
+          "shot_id": 3,
+          "start_sec": 25.92,
+          "end_sec": 45.6,
+          "verified_caption": "A decorated outdoor race venue displays a BIG RACE TORTOISE VS HARE banner above a crowd of animals.",
+          "spoiler_sensitive": false
+        }
+      ],
+      "known_spoiler_shot_ids": [],
+      "overlapping_local_event_ids": [
+        "B01_E01"
+      ]
+    },
+    {
+      "description": "The hare gestures exuberantly in front of a cheering crowd and a MAX HARE training-quarters sign.",
+      "interpretation": "The hare is excited and confident, possibly showing off to the crowd.",
+      "narrative_role": "character_development",
+      "supporting_shot_ids": [
+        4
+      ],
+      "event_id": "V3_B01_E02",
+      "evidence": [
+        {
+          "shot_id": 4,
+          "start_sec": 45.6,
+          "end_sec": 48.6,
+          "verified_caption": "The hare gestures exuberantly in front of a cheering crowd and a MAX HARE training-quarters sign.",
+          "spoiler_sensitive": false
+        }
+      ],
+      "known_spoiler_shot_ids": [],
+      "overlapping_local_event_ids": [
+        "B01_E01"
+      ]
+    },
+    {
+      "description": "The hare, wearing a blue robe, raises his gloved hands near a tree.",
+      "interpretation": "The hare is likely preparing for the race, possibly adjusting his robe or gloves.",
+      "narrative_role": "character_development",
+      "supporting_shot_ids": [
+        5
+      ],
+      "event_id": "V3_B01_E03",
+      "evidence": [
+        {
+          "shot_id": 5,
+          "start_sec": 48.6,
+          "end_sec": 55.92,
+          "verified_caption": "The hare, wearing a blue robe, raises his gloved hands near a tree.",
+          "spoiler_sensitive": false
+        }
+      ],
+      "known_spoiler_shot_ids": [],
+      "overlapping_local_event_ids": []
+    },
+    {
+      "description": "Two skunks watch from a wooden fence among other animal spectators.",
+      "interpretation": "The skunks are part of the audience, observing the preparations.",
+      "narrative_role": "character_development",
+      "supporting_shot_ids": [
+        6
+      ],
+      "event_id": "V3_B01_E04",
+      "evidence": [
+        {
+          "shot_id": 6,
+          "start_sec": 55.92,
+          "end_sec": 63.84,
+          "verified_caption": "Two skunks watch from a wooden fence among other animal spectators.",
+          "spoiler_sensitive": false
+        }
+      ],
+      "known_spoiler_shot_ids": [],
+      "overlapping_local_event_ids": []
+    },
+    {
+      "description": "The tortoise, wearing a red cap and scarf, raises one arm beside a sign and flowers.",
+      "interpretation": "The tortoise is also preparing for the race, possibly adjusting his attire.",
+      "narrative_role": "character_development",
+      "supporting_shot_ids": [
+        7
+      ],
+      "event_id": "V3_B01_E05",
+      "evidence": [
+        {
+          "shot_id": 7,
+          "start_sec": 63.84,
+          "end_sec": 74.16,
+          "verified_caption": "The tortoise, wearing a red cap and scarf, raises one arm beside a sign and flowers.",
+          "spoiler_sensitive": false
+        }
+      ],
+      "known_spoiler_shot_ids": [],
+      "overlapping_local_event_ids": [
+        "B01_E02"
+      ]
+    }
+  ],
+  "uncertainties": [
+    "Shot 9 is not directly related to the main race setup and is more of a background detail.",
+    "Shot 10 is a repetition of the hare's actions and does not add new information.",
+    "Shot 11 introduces the race official but does not directly impact the main race setup."
+  ],
+  "batch_id": 1,
+  "shot_ids": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "source_inventory": [
+    {
+      "shot_id": 3,
+      "start_sec": 25.92,
+      "end_sec": 45.6,
+      "verified_caption": "A decorated outdoor race venue displays a BIG RACE TORTOISE VS HARE banner above a crowd of animals.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 4,
+      "start_sec": 45.6,
+      "end_sec": 48.6,
+      "verified_caption": "The hare gestures exuberantly in front of a cheering crowd and a MAX HARE training-quarters sign.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 5,
+      "start_sec": 48.6,
+      "end_sec": 55.92,
+      "verified_caption": "The hare, wearing a blue robe, raises his gloved hands near a tree.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 6,
+      "start_sec": 55.92,
+      "end_sec": 63.84,
+      "verified_caption": "Two skunks watch from a wooden fence among other animal spectators.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 7,
+      "start_sec": 63.84,
+      "end_sec": 74.16,
+      "verified_caption": "The tortoise, wearing a red cap and scarf, raises one arm beside a sign and flowers.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 8,
+      "start_sec": 74.16,
+      "end_sec": 77.52,
+      "verified_caption": "The hare opens his blue robe near the starting area, smiling broadly.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 9,
+      "start_sec": 77.52,
+      "end_sec": 81.6,
+      "verified_caption": "A blue robe with yellow trim hangs from a tree branch beside small animal spectators.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 10,
+      "start_sec": 81.6,
+      "end_sec": 116.64,
+      "verified_caption": "The hare smiles and raises a thumb while facing the tortoise on the racecourse.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 11,
+      "start_sec": 116.64,
+      "end_sec": 126.72,
+      "verified_caption": "A raccoon-like race official in a red vest and green hat holds a starter pistol near an OFFICIAL STARTER sign.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 12,
+      "start_sec": 126.72,
+      "end_sec": 130.56,
+      "verified_caption": "The tortoise and hare crouch near the white starting line on a dirt road.",
+      "spoiler_sensitive": false
+    }
+  ],
+  "source_local_event_ids": [
+    "B01_E01",
+    "B01_E02",
+    "B01_E03",
+    "B01_E04",
+    "B01_E05"
+  ],
+  "uncited_shot_ids": [
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "evidence_coverage_percent": 50.0,
+  "known_spoiler_shot_ids": []
+}

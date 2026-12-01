@@ -1,0 +1,1070 @@
+{
+  "created_utc": "2026-11-28T01:00:18.822844+00:00",
+  "validation_status": "passed",
+  "unique_pairs": 2080,
+  "matrix_sha256": "c464430476fa1ef0c2309f7984e5f1c41b07abcbcafbdffa413877714cb08796",
+  "ranked_inventory_sha256": "51405e7dfbd90f2b0aa41f801a0e1b5f77fa799e633f9d5fab61f0687f0cc2be",
+  "pairwise_csv_sha256": "e8de12677879a12e748f30d32dca29a181876376d81c5812b8f122f2ad12428f",
+  "script_sha256": "7e654949404db8d7870ba5d6b99a092601bd7e217ceebe7aed859ef2e9af8784",
+  "primary_parameters": {
+    "threshold": 0.85,
+    "coefficient": 2.0,
+    "hard_exclusion": false
+  },
+  "threshold_sensitivity": [
+    {
+      "threshold": 0.75,
+      "active_pairs": 842,
+      "percentage": 40.48076923076923,
+      "mean_active_penalty": 0.530692481447427,
+      "max_penalty": 1.577128282031989
+    },
+    {
+      "threshold": 0.8,
+      "active_pairs": 493,
+      "percentage": 23.701923076923077,
+      "mean_active_penalty": 0.45737809568872806,
+      "max_penalty": 1.471410352539986
+    },
+    {
+      "threshold": 0.85,
+      "active_pairs": 196,
+      "percentage": 9.423076923076923,
+      "mean_active_penalty": 0.397372826162406,
+      "max_penalty": 1.2952138033866483
+    },
+    {
+      "threshold": 0.87,
+      "active_pairs": 108,
+      "percentage": 5.1923076923076925,
+      "mean_active_penalty": 0.4067145685867653,
+      "max_penalty": 1.1867851577538249
+    },
+    {
+      "threshold": 0.9,
+      "active_pairs": 39,
+      "percentage": 1.875,
+      "mean_active_penalty": 0.3931731798888774,
+      "max_penalty": 0.9428207050799722
+    },
+    {
+      "threshold": 0.92,
+      "active_pairs": 17,
+      "percentage": 0.8173076923076923,
+      "mean_active_penalty": 0.3501399762351706,
+      "max_penalty": 0.6785258813499648
+    },
+    {
+      "threshold": 0.95,
+      "active_pairs": 0,
+      "percentage": 0.0,
+      "mean_active_penalty": null,
+      "max_penalty": 0.0
+    }
+  ],
+  "weighted_top10": {
+    "shot_ids": [
+      64,
+      45,
+      60,
+      59,
+      65,
+      53,
+      63,
+      3,
+      66,
+      67
+    ],
+    "mean_similarity": 0.7464862271550176,
+    "max_similarity": 0.9464087206594922,
+    "pairs_above_085": 8,
+    "mean_base_score": 8.440000000000001
+  },
+  "diagnostic_experiments": [
+    {
+      "threshold": 0.8,
+      "coefficient": 0.0,
+      "shot_ids": [
+        64,
+        45,
+        60,
+        59,
+        65,
+        53,
+        63,
+        3,
+        66,
+        67
+      ],
+      "mean_similarity": 0.7464862271550176,
+      "max_similarity": 0.9464087206594922,
+      "pairs_above_085": 8,
+      "mean_base_score": 8.440000000000001,
+      "trace": [
+        {
+          "shot_id": 64,
+          "base_score": 9.0,
+          "penalty": 0.0,
+          "adjusted_score": 9.0
+        },
+        {
+          "shot_id": 45,
+          "base_score": 8.9,
+          "penalty": 0.0,
+          "adjusted_score": 8.9
+        },
+        {
+          "shot_id": 60,
+          "base_score": 8.65,
+          "penalty": 0.0,
+          "adjusted_score": 8.65
+        },
+        {
+          "shot_id": 59,
+          "base_score": 8.45,
+          "penalty": 0.0,
+          "adjusted_score": 8.45
+        },
+        {
+          "shot_id": 65,
+          "base_score": 8.45,
+          "penalty": 0.0,
+          "adjusted_score": 8.45
+        },
+        {
+          "shot_id": 53,
+          "base_score": 8.25,
+          "penalty": 0.0,
+          "adjusted_score": 8.25
+        },
+        {
+          "shot_id": 63,
+          "base_score": 8.25,
+          "penalty": 0.0,
+          "adjusted_score": 8.25
+        },
+        {
+          "shot_id": 3,
+          "base_score": 8.15,
+          "penalty": 0.0,
+          "adjusted_score": 8.15
+        },
+        {
+          "shot_id": 66,
+          "base_score": 8.15,
+          "penalty": 0.0,
+          "adjusted_score": 8.15
+        },
+        {
+          "shot_id": 67,
+          "base_score": 8.15,
+          "penalty": 0.0,
+          "adjusted_score": 8.15
+        }
+      ]
+    },
+    {
+      "threshold": 0.8,
+      "coefficient": 1.0,
+      "shot_ids": [
+        64,
+        45,
+        59,
+        60,
+        3,
+        63,
+        53,
+        4,
+        65,
+        8
+      ],
+      "mean_similarity": 0.7292609896490595,
+      "max_similarity": 0.9292157622939892,
+      "pairs_above_085": 3,
+      "mean_base_score": 8.389999999999999,
+      "trace": [
+        {
+          "shot_id": 64,
+          "base_score": 9.0,
+          "penalty": 0.0,
+          "adjusted_score": 9.0
+        },
+        {
+          "shot_id": 45,
+          "base_score": 8.9,
+          "penalty": 0.0,
+          "adjusted_score": 8.9
+        },
+        {
+          "shot_id": 59,
+          "base_score": 8.45,
+          "penalty": 0.0,
+          "adjusted_score": 8.45
+        },
+        {
+          "shot_id": 60,
+          "base_score": 8.65,
+          "penalty": 0.4655751482905769,
+          "adjusted_score": 8.184424851709423
+        },
+        {
+          "shot_id": 3,
+          "base_score": 8.15,
+          "penalty": 0.0,
+          "adjusted_score": 8.15
+        },
+        {
+          "shot_id": 63,
+          "base_score": 8.25,
+          "penalty": 0.12526291420405125,
+          "adjusted_score": 8.12473708579595
+        },
+        {
+          "shot_id": 53,
+          "base_score": 8.25,
+          "penalty": 0.3321240989289865,
+          "adjusted_score": 7.917875901071014
+        },
+        {
+          "shot_id": 4,
+          "base_score": 7.95,
+          "penalty": 0.08963868220054684,
+          "adjusted_score": 7.860361317799454
+        },
+        {
+          "shot_id": 65,
+          "base_score": 8.45,
+          "penalty": 0.6460788114699457,
+          "adjusted_score": 7.803921188530054
+        },
+        {
+          "shot_id": 8,
+          "base_score": 7.85,
+          "penalty": 0.1526581699064711,
+          "adjusted_score": 7.697341830093529
+        }
+      ]
+    },
+    {
+      "threshold": 0.8,
+      "coefficient": 2.0,
+      "shot_ids": [
+        64,
+        45,
+        59,
+        3,
+        63,
+        4,
+        60,
+        53,
+        8,
+        65
+      ],
+      "mean_similarity": 0.7292609896490595,
+      "max_similarity": 0.9292157622939892,
+      "pairs_above_085": 3,
+      "mean_base_score": 8.389999999999999,
+      "trace": [
+        {
+          "shot_id": 64,
+          "base_score": 9.0,
+          "penalty": 0.0,
+          "adjusted_score": 9.0
+        },
+        {
+          "shot_id": 45,
+          "base_score": 8.9,
+          "penalty": 0.0,
+          "adjusted_score": 8.9
+        },
+        {
+          "shot_id": 59,
+          "base_score": 8.45,
+          "penalty": 0.0,
+          "adjusted_score": 8.45
+        },
+        {
+          "shot_id": 3,
+          "base_score": 8.15,
+          "penalty": 0.0,
+          "adjusted_score": 8.15
+        },
+        {
+          "shot_id": 63,
+          "base_score": 8.25,
+          "penalty": 0.2505258284081025,
+          "adjusted_score": 7.999474171591897
+        },
+        {
+          "shot_id": 4,
+          "base_score": 7.95,
+          "penalty": 0.0956148695880055,
+          "adjusted_score": 7.854385130411995
+        },
+        {
+          "shot_id": 60,
+          "base_score": 8.65,
+          "penalty": 0.9311502965811538,
+          "adjusted_score": 7.718849703418846
+        },
+        {
+          "shot_id": 53,
+          "base_score": 8.25,
+          "penalty": 0.664248197857973,
+          "adjusted_score": 7.585751802142027
+        },
+        {
+          "shot_id": 8,
+          "base_score": 7.85,
+          "penalty": 0.3053163398129422,
+          "adjusted_score": 7.544683660187057
+        },
+        {
+          "shot_id": 65,
+          "base_score": 8.45,
+          "penalty": 1.2921576229398914,
+          "adjusted_score": 7.157842377060108
+        }
+      ]
+    },
+    {
+      "threshold": 0.8,
+      "coefficient": 3.0,
+      "shot_ids": [
+        64,
+        45,
+        59,
+        3,
+        63,
+        4,
+        8,
+        53,
+        60,
+        41
+      ],
+      "mean_similarity": 0.7350436169945196,
+      "max_similarity": 0.8931150296581154,
+      "pairs_above_085": 2,
+      "mean_base_score": 8.23,
+      "trace": [
+        {
+          "shot_id": 64,
+          "base_score": 9.0,
+          "penalty": 0.0,
+          "adjusted_score": 9.0
+        },
+        {
+          "shot_id": 45,
+          "base_score": 8.9,
+          "penalty": 0.0,
+          "adjusted_score": 8.9
+        },
+        {
+          "shot_id": 59,
+          "base_score": 8.45,
+          "penalty": 0.0,
+          "adjusted_score": 8.45
+        },
+        {
+          "shot_id": 3,
+          "base_score": 8.15,
+          "penalty": 0.0,
+          "adjusted_score": 8.15
+        },
+        {
+          "shot_id": 63,
+          "base_score": 8.25,
+          "penalty": 0.3757887426121538,
+          "adjusted_score": 7.874211257387846
+        },
+        {
+          "shot_id": 4,
+          "base_score": 7.95,
+          "penalty": 0.14342230438200826,
+          "adjusted_score": 7.8065776956179915
+        },
+        {
+          "shot_id": 8,
+          "base_score": 7.85,
+          "penalty": 0.42433493143631884,
+          "adjusted_score": 7.4256650685636805
+        },
+        {
+          "shot_id": 53,
+          "base_score": 8.25,
+          "penalty": 0.9963722967869595,
+          "adjusted_score": 7.2536277032130405
+        },
+        {
+          "shot_id": 60,
+          "base_score": 8.65,
+          "penalty": 1.3967254448717306,
+          "adjusted_score": 7.25327455512827
+        },
+        {
+          "shot_id": 41,
+          "base_score": 6.85,
+          "penalty": 0.0,
+          "adjusted_score": 6.85
+        }
+      ]
+    },
+    {
+      "threshold": 0.85,
+      "coefficient": 0.0,
+      "shot_ids": [
+        64,
+        45,
+        60,
+        59,
+        65,
+        53,
+        63,
+        3,
+        66,
+        67
+      ],
+      "mean_similarity": 0.7464862271550176,
+      "max_similarity": 0.9464087206594922,
+      "pairs_above_085": 8,
+      "mean_base_score": 8.440000000000001,
+      "trace": [
+        {
+          "shot_id": 64,
+          "base_score": 9.0,
+          "penalty": 0.0,
+          "adjusted_score": 9.0
+        },
+        {
+          "shot_id": 45,
+          "base_score": 8.9,
+          "penalty": 0.0,
+          "adjusted_score": 8.9
+        },
+        {
+          "shot_id": 60,
+          "base_score": 8.65,
+          "penalty": 0.0,
+          "adjusted_score": 8.65
+        },
+        {
+          "shot_id": 59,
+          "base_score": 8.45,
+          "penalty": 0.0,
+          "adjusted_score": 8.45
+        },
+        {
+          "shot_id": 65,
+          "base_score": 8.45,
+          "penalty": 0.0,
+          "adjusted_score": 8.45
+        },
+        {
+          "shot_id": 53,
+          "base_score": 8.25,
+          "penalty": 0.0,
+          "adjusted_score": 8.25
+        },
+        {
+          "shot_id": 63,
+          "base_score": 8.25,
+          "penalty": 0.0,
+          "adjusted_score": 8.25
+        },
+        {
+          "shot_id": 3,
+          "base_score": 8.15,
+          "penalty": 0.0,
+          "adjusted_score": 8.15
+        },
+        {
+          "shot_id": 66,
+          "base_score": 8.15,
+          "penalty": 0.0,
+          "adjusted_score": 8.15
+        },
+        {
+          "shot_id": 67,
+          "base_score": 8.15,
+          "penalty": 0.0,
+          "adjusted_score": 8.15
+        }
+      ]
+    },
+    {
+      "threshold": 0.85,
+      "coefficient": 1.0,
+      "shot_ids": [
+        64,
+        45,
+        59,
+        60,
+        53,
+        3,
+        63,
+        4,
+        65,
+        8
+      ],
+      "mean_similarity": 0.7292609896490595,
+      "max_similarity": 0.9292157622939892,
+      "pairs_above_085": 3,
+      "mean_base_score": 8.389999999999999,
+      "trace": [
+        {
+          "shot_id": 64,
+          "base_score": 9.0,
+          "penalty": 0.0,
+          "adjusted_score": 9.0
+        },
+        {
+          "shot_id": 45,
+          "base_score": 8.9,
+          "penalty": 0.0,
+          "adjusted_score": 8.9
+        },
+        {
+          "shot_id": 59,
+          "base_score": 8.45,
+          "penalty": 0.0,
+          "adjusted_score": 8.45
+        },
+        {
+          "shot_id": 60,
+          "base_score": 8.65,
+          "penalty": 0.2874335310541028,
+          "adjusted_score": 8.362566468945898
+        },
+        {
+          "shot_id": 53,
+          "base_score": 8.25,
+          "penalty": 0.0,
+          "adjusted_score": 8.25
+        },
+        {
+          "shot_id": 3,
+          "base_score": 8.15,
+          "penalty": 0.0,
+          "adjusted_score": 8.15
+        },
+        {
+          "shot_id": 63,
+          "base_score": 8.25,
+          "penalty": 0.10949879857198232,
+          "adjusted_score": 8.140501201428018
+        },
+        {
+          "shot_id": 4,
+          "base_score": 7.95,
+          "penalty": 0.0,
+          "adjusted_score": 7.95
+        },
+        {
+          "shot_id": 65,
+          "base_score": 8.45,
+          "penalty": 0.5281050819599279,
+          "adjusted_score": 7.9218949180400715
+        },
+        {
+          "shot_id": 8,
+          "base_score": 7.85,
+          "penalty": 0.0,
+          "adjusted_score": 7.85
+        }
+      ]
+    },
+    {
+      "threshold": 0.85,
+      "coefficient": 2.0,
+      "shot_ids": [
+        64,
+        45,
+        59,
+        53,
+        3,
+        60,
+        63,
+        4,
+        8,
+        65
+      ],
+      "mean_similarity": 0.7292609896490595,
+      "max_similarity": 0.9292157622939892,
+      "pairs_above_085": 3,
+      "mean_base_score": 8.389999999999999,
+      "trace": [
+        {
+          "shot_id": 64,
+          "base_score": 9.0,
+          "penalty": 0.0,
+          "adjusted_score": 9.0
+        },
+        {
+          "shot_id": 45,
+          "base_score": 8.9,
+          "penalty": 0.0,
+          "adjusted_score": 8.9
+        },
+        {
+          "shot_id": 59,
+          "base_score": 8.45,
+          "penalty": 0.0,
+          "adjusted_score": 8.45
+        },
+        {
+          "shot_id": 53,
+          "base_score": 8.25,
+          "penalty": 0.0,
+          "adjusted_score": 8.25
+        },
+        {
+          "shot_id": 3,
+          "base_score": 8.15,
+          "penalty": 0.0,
+          "adjusted_score": 8.15
+        },
+        {
+          "shot_id": 60,
+          "base_score": 8.65,
+          "penalty": 0.5748670621082056,
+          "adjusted_score": 8.075132937891794
+        },
+        {
+          "shot_id": 63,
+          "base_score": 8.25,
+          "penalty": 0.21899759714396463,
+          "adjusted_score": 8.031002402856036
+        },
+        {
+          "shot_id": 4,
+          "base_score": 7.95,
+          "penalty": 0.0,
+          "adjusted_score": 7.95
+        },
+        {
+          "shot_id": 8,
+          "base_score": 7.85,
+          "penalty": 0.0,
+          "adjusted_score": 7.85
+        },
+        {
+          "shot_id": 65,
+          "base_score": 8.45,
+          "penalty": 1.0562101639198558,
+          "adjusted_score": 7.393789836080144
+        }
+      ]
+    },
+    {
+      "threshold": 0.85,
+      "coefficient": 3.0,
+      "shot_ids": [
+        64,
+        45,
+        59,
+        53,
+        3,
+        4,
+        63,
+        8,
+        60,
+        40
+      ],
+      "mean_similarity": 0.7523080454075866,
+      "max_similarity": 0.8931150296581154,
+      "pairs_above_085": 2,
+      "mean_base_score": 8.25,
+      "trace": [
+        {
+          "shot_id": 64,
+          "base_score": 9.0,
+          "penalty": 0.0,
+          "adjusted_score": 9.0
+        },
+        {
+          "shot_id": 45,
+          "base_score": 8.9,
+          "penalty": 0.0,
+          "adjusted_score": 8.9
+        },
+        {
+          "shot_id": 59,
+          "base_score": 8.45,
+          "penalty": 0.0,
+          "adjusted_score": 8.45
+        },
+        {
+          "shot_id": 53,
+          "base_score": 8.25,
+          "penalty": 0.0,
+          "adjusted_score": 8.25
+        },
+        {
+          "shot_id": 3,
+          "base_score": 8.15,
+          "penalty": 0.0,
+          "adjusted_score": 8.15
+        },
+        {
+          "shot_id": 4,
+          "base_score": 7.95,
+          "penalty": 0.0,
+          "adjusted_score": 7.95
+        },
+        {
+          "shot_id": 63,
+          "base_score": 8.25,
+          "penalty": 0.32849639571594696,
+          "adjusted_score": 7.921503604284053
+        },
+        {
+          "shot_id": 8,
+          "base_score": 7.85,
+          "penalty": 0.0,
+          "adjusted_score": 7.85
+        },
+        {
+          "shot_id": 60,
+          "base_score": 8.65,
+          "penalty": 0.8623005931623084,
+          "adjusted_score": 7.787699406837692
+        },
+        {
+          "shot_id": 40,
+          "base_score": 7.05,
+          "penalty": 0.0,
+          "adjusted_score": 7.05
+        }
+      ]
+    },
+    {
+      "threshold": 0.9,
+      "coefficient": 0.0,
+      "shot_ids": [
+        64,
+        45,
+        60,
+        59,
+        65,
+        53,
+        63,
+        3,
+        66,
+        67
+      ],
+      "mean_similarity": 0.7464862271550176,
+      "max_similarity": 0.9464087206594922,
+      "pairs_above_085": 8,
+      "mean_base_score": 8.440000000000001,
+      "trace": [
+        {
+          "shot_id": 64,
+          "base_score": 9.0,
+          "penalty": 0.0,
+          "adjusted_score": 9.0
+        },
+        {
+          "shot_id": 45,
+          "base_score": 8.9,
+          "penalty": 0.0,
+          "adjusted_score": 8.9
+        },
+        {
+          "shot_id": 60,
+          "base_score": 8.65,
+          "penalty": 0.0,
+          "adjusted_score": 8.65
+        },
+        {
+          "shot_id": 59,
+          "base_score": 8.45,
+          "penalty": 0.0,
+          "adjusted_score": 8.45
+        },
+        {
+          "shot_id": 65,
+          "base_score": 8.45,
+          "penalty": 0.0,
+          "adjusted_score": 8.45
+        },
+        {
+          "shot_id": 53,
+          "base_score": 8.25,
+          "penalty": 0.0,
+          "adjusted_score": 8.25
+        },
+        {
+          "shot_id": 63,
+          "base_score": 8.25,
+          "penalty": 0.0,
+          "adjusted_score": 8.25
+        },
+        {
+          "shot_id": 3,
+          "base_score": 8.15,
+          "penalty": 0.0,
+          "adjusted_score": 8.15
+        },
+        {
+          "shot_id": 66,
+          "base_score": 8.15,
+          "penalty": 0.0,
+          "adjusted_score": 8.15
+        },
+        {
+          "shot_id": 67,
+          "base_score": 8.15,
+          "penalty": 0.0,
+          "adjusted_score": 8.15
+        }
+      ]
+    },
+    {
+      "threshold": 0.9,
+      "coefficient": 1.0,
+      "shot_ids": [
+        64,
+        45,
+        60,
+        59,
+        53,
+        63,
+        65,
+        3,
+        4,
+        62
+      ],
+      "mean_similarity": 0.7306868923566395,
+      "max_similarity": 0.9292157622939892,
+      "pairs_above_085": 5,
+      "mean_base_score": 8.4,
+      "trace": [
+        {
+          "shot_id": 64,
+          "base_score": 9.0,
+          "penalty": 0.0,
+          "adjusted_score": 9.0
+        },
+        {
+          "shot_id": 45,
+          "base_score": 8.9,
+          "penalty": 0.0,
+          "adjusted_score": 8.9
+        },
+        {
+          "shot_id": 60,
+          "base_score": 8.65,
+          "penalty": 0.0,
+          "adjusted_score": 8.65
+        },
+        {
+          "shot_id": 59,
+          "base_score": 8.45,
+          "penalty": 0.0,
+          "adjusted_score": 8.45
+        },
+        {
+          "shot_id": 53,
+          "base_score": 8.25,
+          "penalty": 0.0,
+          "adjusted_score": 8.25
+        },
+        {
+          "shot_id": 63,
+          "base_score": 8.25,
+          "penalty": 0.0,
+          "adjusted_score": 8.25
+        },
+        {
+          "shot_id": 65,
+          "base_score": 8.45,
+          "penalty": 0.2921576229398915,
+          "adjusted_score": 8.157842377060108
+        },
+        {
+          "shot_id": 3,
+          "base_score": 8.15,
+          "penalty": 0.0,
+          "adjusted_score": 8.15
+        },
+        {
+          "shot_id": 4,
+          "base_score": 7.95,
+          "penalty": 0.0,
+          "adjusted_score": 7.95
+        },
+        {
+          "shot_id": 62,
+          "base_score": 7.95,
+          "penalty": 0.03054096934015927,
+          "adjusted_score": 7.919459030659841
+        }
+      ]
+    },
+    {
+      "threshold": 0.9,
+      "coefficient": 2.0,
+      "shot_ids": [
+        64,
+        45,
+        60,
+        59,
+        53,
+        63,
+        3,
+        4,
+        62,
+        65
+      ],
+      "mean_similarity": 0.7306868923566395,
+      "max_similarity": 0.9292157622939892,
+      "pairs_above_085": 5,
+      "mean_base_score": 8.4,
+      "trace": [
+        {
+          "shot_id": 64,
+          "base_score": 9.0,
+          "penalty": 0.0,
+          "adjusted_score": 9.0
+        },
+        {
+          "shot_id": 45,
+          "base_score": 8.9,
+          "penalty": 0.0,
+          "adjusted_score": 8.9
+        },
+        {
+          "shot_id": 60,
+          "base_score": 8.65,
+          "penalty": 0.0,
+          "adjusted_score": 8.65
+        },
+        {
+          "shot_id": 59,
+          "base_score": 8.45,
+          "penalty": 0.0,
+          "adjusted_score": 8.45
+        },
+        {
+          "shot_id": 53,
+          "base_score": 8.25,
+          "penalty": 0.0,
+          "adjusted_score": 8.25
+        },
+        {
+          "shot_id": 63,
+          "base_score": 8.25,
+          "penalty": 0.0,
+          "adjusted_score": 8.25
+        },
+        {
+          "shot_id": 3,
+          "base_score": 8.15,
+          "penalty": 0.0,
+          "adjusted_score": 8.15
+        },
+        {
+          "shot_id": 4,
+          "base_score": 7.95,
+          "penalty": 0.0,
+          "adjusted_score": 7.95
+        },
+        {
+          "shot_id": 62,
+          "base_score": 7.95,
+          "penalty": 0.06108193868031854,
+          "adjusted_score": 7.888918061319681
+        },
+        {
+          "shot_id": 65,
+          "base_score": 8.45,
+          "penalty": 0.584315245879783,
+          "adjusted_score": 7.865684754120216
+        }
+      ]
+    },
+    {
+      "threshold": 0.9,
+      "coefficient": 3.0,
+      "shot_ids": [
+        64,
+        45,
+        60,
+        59,
+        53,
+        63,
+        3,
+        4,
+        62,
+        8
+      ],
+      "mean_similarity": 0.7559380889471728,
+      "max_similarity": 0.903054096934016,
+      "pairs_above_085": 4,
+      "mean_base_score": 8.34,
+      "trace": [
+        {
+          "shot_id": 64,
+          "base_score": 9.0,
+          "penalty": 0.0,
+          "adjusted_score": 9.0
+        },
+        {
+          "shot_id": 45,
+          "base_score": 8.9,
+          "penalty": 0.0,
+          "adjusted_score": 8.9
+        },
+        {
+          "shot_id": 60,
+          "base_score": 8.65,
+          "penalty": 0.0,
+          "adjusted_score": 8.65
+        },
+        {
+          "shot_id": 59,
+          "base_score": 8.45,
+          "penalty": 0.0,
+          "adjusted_score": 8.45
+        },
+        {
+          "shot_id": 53,
+          "base_score": 8.25,
+          "penalty": 0.0,
+          "adjusted_score": 8.25
+        },
+        {
+          "shot_id": 63,
+          "base_score": 8.25,
+          "penalty": 0.0,
+          "adjusted_score": 8.25
+        },
+        {
+          "shot_id": 3,
+          "base_score": 8.15,
+          "penalty": 0.0,
+          "adjusted_score": 8.15
+        },
+        {
+          "shot_id": 4,
+          "base_score": 7.95,
+          "penalty": 0.0,
+          "adjusted_score": 7.95
+        },
+        {
+          "shot_id": 62,
+          "base_score": 7.95,
+          "penalty": 0.09162290802047782,
+          "adjusted_score": 7.858377091979523
+        },
+        {
+          "shot_id": 8,
+          "base_score": 7.85,
+          "penalty": 0.0,
+          "adjusted_score": 7.85
+        }
+      ]
+    }
+  ],
+  "limitation": "Fixed ten-shot diagnostic only; no duration or temporal coverage constraints; not final trailers."
+}

@@ -1,0 +1,206 @@
+{
+  "segment_summary": "In this segment, the hare and tortoise are in the final stretch of the race, with the hare sprinting with exaggerated motion lines and dust, while the tortoise is seen leaping forward. The hare's tumble and the tortoise's victory are highlighted, followed by the celebration of the woodland animals.",
+  "global_narrative_function": "This segment focuses on the climax of the race, showcasing the hare's desperate sprint and the tortoise's unexpected victory, leading to the celebration of the woodland animals.",
+  "events": [
+    {
+      "description": "The hare sprints along the racecourse with exaggerated motion lines and dust.",
+      "interpretation": "This shot captures the hare's intense effort in the final stretch of the race, with motion lines and dust emphasizing his speed and determination.",
+      "narrative_role": "climax",
+      "supporting_shot_ids": [
+        63
+      ],
+      "event_id": "V3_B07_E01",
+      "evidence": [
+        {
+          "shot_id": 63,
+          "start_sec": 446.88,
+          "end_sec": 449.52,
+          "verified_caption": "The hare sprints along the racecourse with exaggerated motion lines and dust.",
+          "spoiler_sensitive": false
+        }
+      ],
+      "known_spoiler_shot_ids": [],
+      "overlapping_local_event_ids": []
+    },
+    {
+      "description": "The tortoise leaps forward above the racecourse with his limbs extended.",
+      "interpretation": "This shot shows the tortoise's steady progress, contrasting with the hare's frantic sprint, highlighting the tortoise's methodical approach to the race.",
+      "narrative_role": "climax",
+      "supporting_shot_ids": [
+        64
+      ],
+      "event_id": "V3_B07_E02",
+      "evidence": [
+        {
+          "shot_id": 64,
+          "start_sec": 449.52,
+          "end_sec": 455.28,
+          "verified_caption": "The tortoise leaps forward above the racecourse with his limbs extended.",
+          "spoiler_sensitive": false
+        }
+      ],
+      "known_spoiler_shot_ids": [],
+      "overlapping_local_event_ids": []
+    },
+    {
+      "description": "The hare tumbles headfirst into a patch of dirt while the tortoise moves nearby.",
+      "interpretation": "This shot depicts the hare's fall, which is a pivotal moment in the race, leading to the tortoise's victory.",
+      "narrative_role": "climax",
+      "supporting_shot_ids": [
+        68
+      ],
+      "event_id": "V3_B07_E03",
+      "evidence": [
+        {
+          "shot_id": 68,
+          "start_sec": 466.08,
+          "end_sec": 476.4,
+          "verified_caption": "The hare tumbles headfirst into a patch of dirt while the tortoise moves nearby.",
+          "spoiler_sensitive": true
+        }
+      ],
+      "known_spoiler_shot_ids": [
+        68
+      ],
+      "overlapping_local_event_ids": [
+        "B07_E01"
+      ]
+    },
+    {
+      "description": "The tortoise is lifted above a crowd of celebrating animal spectators.",
+      "interpretation": "This shot captures the tortoise's victory, with the crowd's celebration emphasizing the surprise and joy of the outcome.",
+      "narrative_role": "resolution",
+      "supporting_shot_ids": [
+        69
+      ],
+      "event_id": "V3_B07_E04",
+      "evidence": [
+        {
+          "shot_id": 69,
+          "start_sec": 476.4,
+          "end_sec": 480.24,
+          "verified_caption": "The tortoise is lifted above a crowd of celebrating animal spectators.",
+          "spoiler_sensitive": true
+        }
+      ],
+      "known_spoiler_shot_ids": [
+        69
+      ],
+      "overlapping_local_event_ids": [
+        "B07_E02"
+      ]
+    },
+    {
+      "description": "The tortoise is raised above a crowd of woodland animals in a celebratory scene.",
+      "interpretation": "This shot further emphasizes the tortoise's victory, with the woodland animals celebrating his win, reinforcing the moral of the story.",
+      "narrative_role": "resolution",
+      "supporting_shot_ids": [
+        70
+      ],
+      "event_id": "V3_B07_E05",
+      "evidence": [
+        {
+          "shot_id": 70,
+          "start_sec": 480.24,
+          "end_sec": 490.8,
+          "verified_caption": "The tortoise is raised above a crowd of woodland animals in a celebratory scene.",
+          "spoiler_sensitive": true
+        }
+      ],
+      "known_spoiler_shot_ids": [
+        70
+      ],
+      "overlapping_local_event_ids": [
+        "B07_E03"
+      ]
+    }
+  ],
+  "uncertainties": [
+    "Shot 65 is not included in the events as it is a duplicate of shot 69, which is already included."
+  ],
+  "batch_id": 7,
+  "shot_ids": [
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70
+  ],
+  "source_inventory": [
+    {
+      "shot_id": 63,
+      "start_sec": 446.88,
+      "end_sec": 449.52,
+      "verified_caption": "The hare sprints along the racecourse with exaggerated motion lines and dust.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 64,
+      "start_sec": 449.52,
+      "end_sec": 455.28,
+      "verified_caption": "The tortoise leaps forward above the racecourse with his limbs extended.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 65,
+      "start_sec": 455.28,
+      "end_sec": 458.16,
+      "verified_caption": "A crowd gathers beneath a large FINISH banner with a checkered flag in the foreground.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 66,
+      "start_sec": 458.16,
+      "end_sec": 460.56,
+      "verified_caption": "The hare runs at high speed, kicking up a cloud of dust.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 67,
+      "start_sec": 460.56,
+      "end_sec": 466.08,
+      "verified_caption": "The hare bounds through the air with dust and speed lines behind him.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 68,
+      "start_sec": 466.08,
+      "end_sec": 476.4,
+      "verified_caption": "The hare tumbles headfirst into a patch of dirt while the tortoise moves nearby.",
+      "spoiler_sensitive": true
+    },
+    {
+      "shot_id": 69,
+      "start_sec": 476.4,
+      "end_sec": 480.24,
+      "verified_caption": "The tortoise is lifted above a crowd of celebrating animal spectators.",
+      "spoiler_sensitive": true
+    },
+    {
+      "shot_id": 70,
+      "start_sec": 480.24,
+      "end_sec": 490.8,
+      "verified_caption": "The tortoise is raised above a crowd of woodland animals in a celebratory scene.",
+      "spoiler_sensitive": true
+    }
+  ],
+  "source_local_event_ids": [
+    "B07_E01",
+    "B07_E02",
+    "B07_E03"
+  ],
+  "uncited_shot_ids": [
+    65,
+    66,
+    67
+  ],
+  "evidence_coverage_percent": 62.5,
+  "known_spoiler_shot_ids": [
+    68,
+    69,
+    70
+  ]
+}

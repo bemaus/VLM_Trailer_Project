@@ -1,0 +1,131 @@
+{
+  "created_utc": "2026-11-28T00:30:34.194869+00:00",
+  "source_sha256": "5acf55b07a9aa1a8e01ad0625d301f5a98997ddbaa78f59da424baedc6007497",
+  "script_sha256": "4723351ddb5ed52df060ea0bd4ae1443c6e88bddde61ece042d47cec7b22bf8a",
+  "source_records": 71,
+  "eligible_records": 65,
+  "excluded_ids": [
+    1,
+    2,
+    68,
+    69,
+    70,
+    71
+  ],
+  "weights": {
+    "primary": {
+      "narrative_importance": 0.35,
+      "visual_impact": 0.35,
+      "emotional_significance": 0.2,
+      "character_relevance": 0.1
+    },
+    "equal": {
+      "narrative_importance": 0.25,
+      "visual_impact": 0.25,
+      "emotional_significance": 0.25,
+      "character_relevance": 0.25
+    },
+    "narrative": {
+      "narrative_importance": 0.55,
+      "visual_impact": 0.2,
+      "emotional_significance": 0.15,
+      "character_relevance": 0.1
+    },
+    "visual": {
+      "narrative_importance": 0.2,
+      "visual_impact": 0.55,
+      "emotional_significance": 0.15,
+      "character_relevance": 0.1
+    },
+    "original": {
+      "narrative_importance": 0.35,
+      "visual_impact": 0.3,
+      "emotional_significance": 0.2,
+      "character_relevance": 0.15
+    }
+  },
+  "spoiler_penalty": 0.5,
+  "tie_break": "ascending shot_id",
+  "top10": {
+    "primary": [
+      64,
+      45,
+      60,
+      59,
+      65,
+      53,
+      63,
+      3,
+      66,
+      67
+    ],
+    "equal": [
+      64,
+      45,
+      60,
+      4,
+      53,
+      59,
+      62,
+      63,
+      65,
+      3
+    ],
+    "narrative": [
+      64,
+      45,
+      60,
+      59,
+      65,
+      3,
+      53,
+      63,
+      62,
+      66
+    ],
+    "visual": [
+      64,
+      45,
+      53,
+      63,
+      60,
+      66,
+      67,
+      59,
+      65,
+      3
+    ],
+    "original": [
+      64,
+      45,
+      60,
+      59,
+      65,
+      53,
+      63,
+      3,
+      66,
+      67
+    ]
+  },
+  "top10_overlap_with_primary": {
+    "primary": 10,
+    "equal": 8,
+    "narrative": 9,
+    "visual": 10,
+    "original": 10
+  },
+  "rank_correlation_with_primary": {
+    "primary": 1.0,
+    "equal": 0.9874125874125874,
+    "narrative": 0.9899912587412587,
+    "visual": 0.9819055944055944,
+    "original": 0.997027972027972
+  },
+  "primary_score_statistics": {
+    "min": 2.05,
+    "max": 9.0,
+    "mean": 5.52
+  },
+  "semantic_review_status": "partial; original model annotations preserved"
+}

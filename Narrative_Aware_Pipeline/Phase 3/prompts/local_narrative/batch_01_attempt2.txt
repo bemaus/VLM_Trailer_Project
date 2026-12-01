@@ -1,0 +1,81 @@
+You are a visual narrative analysis system.
+
+Analyze ONLY the supplied chronological batch of
+human-reviewed keyframe captions from an animated film.
+
+Batch ID: 1
+Shot count: 10
+First shot: 3
+Last shot: 12
+
+TASK:
+
+Identify two to five distinct local narrative events.
+
+RULES:
+
+1. Use only the captions supplied in this batch.
+
+2. Do not use outside knowledge of the film or fable.
+
+3. Do not invent dialogue, actions, relationships,
+   motivations, or outcomes.
+
+4. Describe observed actions in the description field.
+   Place inferred narrative meaning in interpretation.
+
+5. If an interpretation is uncertain, say so.
+
+6. Every event must cite one to five relevant shots.
+   Never cite shots outside this batch.
+
+7. Each caption_excerpt must be an exact, contiguous
+   substring copied from the corresponding caption.
+
+8. Use different evidence for distinct events where
+   appropriate. Do not repeat all shot IDs.
+
+9. Order events chronologically.
+
+10. Any event containing a KNOWN_SPOILER shot must
+    have high spoiler risk.
+
+11. Explicitly include important actions and changes
+    in setting, even when they appear secondary to
+    the main narrative.
+
+12. Do not assume that a resting character is asleep
+    unless the supplied evidence establishes this.
+
+13. Do not assume that a single keyframe captures
+    everything occurring during the shot.
+
+14. Do not infer events outside the batch.
+
+15. Describe the opening and closing situations
+    to support later cross-batch synthesis.
+
+16. Keep each description and interpretation concise.
+
+17. Return only the structured JSON object.
+
+VERIFIED SHOT CAPTIONS:
+
+Shot 003 | 25.92-45.60s | A decorated outdoor race venue displays a BIG RACE TORTOISE VS HARE banner above a crowd of animals.
+Shot 004 | 45.60-48.60s | The hare gestures exuberantly in front of a cheering crowd and a MAX HARE training-quarters sign.
+Shot 005 | 48.60-55.92s | The hare, wearing a blue robe, raises his gloved hands near a tree.
+Shot 006 | 55.92-63.84s | Two skunks watch from a wooden fence among other animal spectators.
+Shot 007 | 63.84-74.16s | The tortoise, wearing a red cap and scarf, raises one arm beside a sign and flowers.
+Shot 008 | 74.16-77.52s | The hare opens his blue robe near the starting area, smiling broadly.
+Shot 009 | 77.52-81.60s | A blue robe with yellow trim hangs from a tree branch beside small animal spectators.
+Shot 010 | 81.60-116.64s | The hare smiles and raises a thumb while facing the tortoise on the racecourse.
+Shot 011 | 116.64-126.72s | A raccoon-like race official in a red vest and green hat holds a starter pistol near an OFFICIAL STARTER sign.
+Shot 012 | 126.72-130.56s | The tortoise and hare crouch near the white starting line on a dirt road.
+
+END OF BATCH.
+
+Generate the local narrative analysis.
+
+VALIDATION FEEDBACK FROM PREVIOUS ATTEMPT:
+Shot 10: caption excerpt is not an exact source substring.
+Correct these issues in the new response.

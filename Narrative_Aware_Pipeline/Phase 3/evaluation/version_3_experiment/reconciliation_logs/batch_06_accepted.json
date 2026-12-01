@@ -1,0 +1,205 @@
+{
+  "segment_summary": "In this segment, the hare transitions from running with a racket to crouching beside a tennis net, while the tortoise continues to run along the dirt road.",
+  "global_narrative_function": "This segment bridges the hare's transition to a new race format and the tortoise's persistent effort in the traditional race.",
+  "events": [
+    {
+      "description": "The hare runs while holding a racket, with sweeping motion lines behind him, indicating his readiness for the tennis-style court race.",
+      "interpretation": "This event shows the hare preparing for a new phase of the race, likely tennis.",
+      "narrative_role": "setup",
+      "supporting_shot_ids": [
+        53
+      ],
+      "event_id": "V3_B06_E01",
+      "evidence": [
+        {
+          "shot_id": 53,
+          "start_sec": 404.88,
+          "end_sec": 407.28,
+          "verified_caption": "The hare runs while holding a racket, with sweeping motion lines behind him.",
+          "spoiler_sensitive": false
+        }
+      ],
+      "known_spoiler_shot_ids": [],
+      "overlapping_local_event_ids": [
+        "B06_E01"
+      ]
+    },
+    {
+      "description": "The hare crouches beside a tennis net on a marked court, while the tortoise runs along the dirt road with his shell on his back and dust behind him.",
+      "interpretation": "The hare is now in a tennis-style court, while the tortoise continues his traditional race.",
+      "narrative_role": "transition",
+      "supporting_shot_ids": [
+        58,
+        60
+      ],
+      "event_id": "V3_B06_E02",
+      "evidence": [
+        {
+          "shot_id": 58,
+          "start_sec": 426.6,
+          "end_sec": 432.16,
+          "verified_caption": "The hare crouches beside a tennis net on a marked court.",
+          "spoiler_sensitive": false
+        },
+        {
+          "shot_id": 60,
+          "start_sec": 435.12,
+          "end_sec": 437.52,
+          "verified_caption": "The tortoise runs along the dirt road with his shell on his back and dust behind him.",
+          "spoiler_sensitive": false
+        }
+      ],
+      "known_spoiler_shot_ids": [],
+      "overlapping_local_event_ids": [
+        "B06_E02"
+      ]
+    },
+    {
+      "description": "The hare stands beside a tennis net with both arms extended, while the tortoise continues to run.",
+      "interpretation": "The hare is now ready to start the tennis race, while the tortoise persists in his traditional path.",
+      "narrative_role": "transition",
+      "supporting_shot_ids": [
+        61
+      ],
+      "event_id": "V3_B06_E03",
+      "evidence": [
+        {
+          "shot_id": 61,
+          "start_sec": 437.52,
+          "end_sec": 443.52,
+          "verified_caption": "The hare stands beside a tennis net with both arms extended.",
+          "spoiler_sensitive": false
+        }
+      ],
+      "known_spoiler_shot_ids": [],
+      "overlapping_local_event_ids": [
+        "B06_E03"
+      ]
+    },
+    {
+      "description": "The tortoise runs with his red cap and scarf as dust rises behind him, indicating his determination to finish the race.",
+      "interpretation": "Despite the hare's new race format, the tortoise remains focused and determined.",
+      "narrative_role": "character_development",
+      "supporting_shot_ids": [
+        62
+      ],
+      "event_id": "V3_B06_E04",
+      "evidence": [
+        {
+          "shot_id": 62,
+          "start_sec": 443.52,
+          "end_sec": 446.88,
+          "verified_caption": "The tortoise runs with his red cap and scarf as dust rises behind him.",
+          "spoiler_sensitive": false
+        }
+      ],
+      "known_spoiler_shot_ids": [],
+      "overlapping_local_event_ids": [
+        "B06_E04"
+      ]
+    }
+  ],
+  "uncertainties": [
+    "The exact nature of the transition between the dirt road and the tennis court is not fully clear from the given shots."
+  ],
+  "batch_id": 6,
+  "shot_ids": [
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62
+  ],
+  "source_inventory": [
+    {
+      "shot_id": 53,
+      "start_sec": 404.88,
+      "end_sec": 407.28,
+      "verified_caption": "The hare runs while holding a racket, with sweeping motion lines behind him.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 54,
+      "start_sec": 407.28,
+      "end_sec": 412.8,
+      "verified_caption": "An empty marked court and the adjacent grassy landscape are visible.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 55,
+      "start_sec": 412.8,
+      "end_sec": 418.56,
+      "verified_caption": "Four white rabbits sit on a stone wall, with the rabbit in yellow standing at the right.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 56,
+      "start_sec": 418.56,
+      "end_sec": 423.84,
+      "verified_caption": "An empty tennis-style court with a net fills the frame.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 57,
+      "start_sec": 423.84,
+      "end_sec": 426.6,
+      "verified_caption": "Four white rabbits react animatedly beside a stone wall.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 58,
+      "start_sec": 426.6,
+      "end_sec": 432.16,
+      "verified_caption": "The hare crouches beside a tennis net on a marked court.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 59,
+      "start_sec": 432.16,
+      "end_sec": 435.12,
+      "verified_caption": "A crowd of animals gathers beneath a FINISH banner beside a checkered flag.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 60,
+      "start_sec": 435.12,
+      "end_sec": 437.52,
+      "verified_caption": "The tortoise runs along the dirt road with his shell on his back and dust behind him.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 61,
+      "start_sec": 437.52,
+      "end_sec": 443.52,
+      "verified_caption": "The hare stands beside a tennis net with both arms extended.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 62,
+      "start_sec": 443.52,
+      "end_sec": 446.88,
+      "verified_caption": "The tortoise runs with his red cap and scarf as dust rises behind him.",
+      "spoiler_sensitive": false
+    }
+  ],
+  "source_local_event_ids": [
+    "B06_E01",
+    "B06_E02",
+    "B06_E03",
+    "B06_E04"
+  ],
+  "uncited_shot_ids": [
+    54,
+    55,
+    56,
+    57,
+    59
+  ],
+  "evidence_coverage_percent": 50.0,
+  "known_spoiler_shot_ids": []
+}

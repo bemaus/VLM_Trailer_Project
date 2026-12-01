@@ -1,0 +1,221 @@
+{
+  "segment_summary": "In this segment, the hare is seen in various interactions, primarily with the white rabbits and the tortoise, and also preparing for a potential activity.",
+  "global_narrative_function": "This segment serves to show the hare's interactions with other characters and set up potential future events.",
+  "events": [
+    {
+      "description": "The hare stands beside a stone wall with his arms folded and a tense expression.",
+      "interpretation": "The hare is likely feeling anxious or stressed about an upcoming event, possibly related to the race or a potential competition with the white rabbits.",
+      "narrative_role": "conflict",
+      "supporting_shot_ids": [
+        33
+      ],
+      "event_id": "V3_B04_E01",
+      "evidence": [
+        {
+          "shot_id": 33,
+          "start_sec": 273.12,
+          "end_sec": 277.44,
+          "verified_caption": "The hare stands beside a stone wall with his arms folded and a tense expression.",
+          "spoiler_sensitive": false
+        }
+      ],
+      "known_spoiler_shot_ids": [],
+      "overlapping_local_event_ids": [
+        "B04_E01"
+      ]
+    },
+    {
+      "description": "Four white rabbits sit side by side on a stone wall, facing left.",
+      "interpretation": "The rabbits are likely waiting or observing something, possibly related to the hare's tension or an upcoming event.",
+      "narrative_role": "comic_relief",
+      "supporting_shot_ids": [
+        34
+      ],
+      "event_id": "V3_B04_E02",
+      "evidence": [
+        {
+          "shot_id": 34,
+          "start_sec": 277.44,
+          "end_sec": 281.08,
+          "verified_caption": "Four white rabbits sit side by side on a stone wall, facing left.",
+          "spoiler_sensitive": false
+        }
+      ],
+      "known_spoiler_shot_ids": [],
+      "overlapping_local_event_ids": [
+        "B04_E02"
+      ]
+    },
+    {
+      "description": "The hare stands near the tortoise and four white rabbits beside a GIRLS SCHOOL sign.",
+      "interpretation": "The hare is in close proximity to the tortoise and the rabbits, possibly indicating a potential interaction or competition.",
+      "narrative_role": "setup",
+      "supporting_shot_ids": [
+        35
+      ],
+      "event_id": "V3_B04_E03",
+      "evidence": [
+        {
+          "shot_id": 35,
+          "start_sec": 281.08,
+          "end_sec": 284.92,
+          "verified_caption": "The hare stands near the tortoise and four white rabbits beside a GIRLS SCHOOL sign.",
+          "spoiler_sensitive": false
+        }
+      ],
+      "known_spoiler_shot_ids": [],
+      "overlapping_local_event_ids": [
+        "B04_E03"
+      ]
+    },
+    {
+      "description": "The hare smiles with his hands on his hips beside a stone wall.",
+      "interpretation": "The hare appears to be in a more relaxed or confident state, possibly after a brief moment of tension.",
+      "narrative_role": "transition",
+      "supporting_shot_ids": [
+        38
+      ],
+      "event_id": "V3_B04_E04",
+      "evidence": [
+        {
+          "shot_id": 38,
+          "start_sec": 308.92,
+          "end_sec": 313.68,
+          "verified_caption": "The hare stands smiling beside four smaller rabbits seated on a stone wall.",
+          "spoiler_sensitive": false
+        }
+      ],
+      "known_spoiler_shot_ids": [],
+      "overlapping_local_event_ids": [
+        "B04_E04"
+      ]
+    },
+    {
+      "description": "The hare points toward the distance while standing beside a bow and arrows on the ground.",
+      "interpretation": "The hare is likely preparing for a potential activity, possibly a competition or a game involving the bow and arrows.",
+      "narrative_role": "setup",
+      "supporting_shot_ids": [
+        42
+      ],
+      "event_id": "V3_B04_E05",
+      "evidence": [
+        {
+          "shot_id": 42,
+          "start_sec": 327.96,
+          "end_sec": 331.8,
+          "verified_caption": "The hare points toward the distance while standing beside a bow and arrows on the ground.",
+          "spoiler_sensitive": false
+        }
+      ],
+      "known_spoiler_shot_ids": [],
+      "overlapping_local_event_ids": [
+        "B04_E05"
+      ]
+    }
+  ],
+  "uncertainties": [
+    "Shot 36 is not included as it is not part of the target segment.",
+    "Shot 37 is not included as it is not part of the target segment."
+  ],
+  "batch_id": 4,
+  "shot_ids": [
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42
+  ],
+  "source_inventory": [
+    {
+      "shot_id": 33,
+      "start_sec": 273.12,
+      "end_sec": 277.44,
+      "verified_caption": "The hare stands beside a stone wall with his arms folded and a tense expression.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 34,
+      "start_sec": 277.44,
+      "end_sec": 281.08,
+      "verified_caption": "Four white rabbits sit side by side on a stone wall, facing left.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 35,
+      "start_sec": 281.08,
+      "end_sec": 284.92,
+      "verified_caption": "The hare stands near the tortoise and four white rabbits beside a GIRLS SCHOOL sign.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 36,
+      "start_sec": 284.92,
+      "end_sec": 290.4,
+      "verified_caption": "Four white rabbits sit together on a stone wall with their hands raised near their faces.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 37,
+      "start_sec": 290.4,
+      "end_sec": 308.92,
+      "verified_caption": "The tortoise sits beside a tree stump and flowers on the racecourse.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 38,
+      "start_sec": 308.92,
+      "end_sec": 313.68,
+      "verified_caption": "The hare stands smiling beside four smaller rabbits seated on a stone wall.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 39,
+      "start_sec": 313.68,
+      "end_sec": 317.76,
+      "verified_caption": "A white rabbit in a purple dress sits on a stone wall with her hands together.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 40,
+      "start_sec": 317.76,
+      "end_sec": 324.0,
+      "verified_caption": "The hare smiles with his hands on his hips beside a stone wall.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 41,
+      "start_sec": 324.0,
+      "end_sec": 327.96,
+      "verified_caption": "Four white rabbits appear in a blurred sequence near the GIRLS SCHOOL sign as leaves scatter.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 42,
+      "start_sec": 327.96,
+      "end_sec": 331.8,
+      "verified_caption": "The hare points toward the distance while standing beside a bow and arrows on the ground.",
+      "spoiler_sensitive": false
+    }
+  ],
+  "source_local_event_ids": [
+    "B04_E01",
+    "B04_E02",
+    "B04_E03",
+    "B04_E04",
+    "B04_E05"
+  ],
+  "uncited_shot_ids": [
+    36,
+    37,
+    39,
+    40,
+    41
+  ],
+  "evidence_coverage_percent": 50.0,
+  "known_spoiler_shot_ids": []
+}

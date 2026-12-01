@@ -1,0 +1,868 @@
+{
+    "title": "The Tortoise and the Hare",
+    "premise": "A reimagining of the classic fable where a tortoise and a hare compete in a race, with unexpected twists and turns.",
+    "central_conflict": "The tortoise and hare's race, with the hare's arrogance leading to his downfall.",
+    "characters": [
+        {
+            "name": "Tortoise",
+            "role": "Determined and persistent underdog",
+            "motivation": "To prove that slow and steady wins the race",
+            "supporting_shot_ids": [
+                14,
+                28,
+                60,
+                62
+            ],
+            "evidence": [
+                {
+                    "shot_id": 14,
+                    "start_sec": 135.6,
+                    "end_sec": 141.12,
+                    "verified_caption": "The tortoise’s green shell appears near the starting line on a winding dirt road.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 28,
+                    "start_sec": 230.4,
+                    "end_sec": 245.76,
+                    "verified_caption": "The tortoise’s green shell rests low to the ground while his red cap appears above it.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 60,
+                    "start_sec": 435.12,
+                    "end_sec": 437.52,
+                    "verified_caption": "The tortoise runs along the dirt road with his shell on his back and dust behind him.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 62,
+                    "start_sec": 443.52,
+                    "end_sec": 446.88,
+                    "verified_caption": "The tortoise runs with his red cap and scarf as dust rises behind him.",
+                    "spoiler_sensitive": false
+                }
+            ],
+            "evidence_start_sec": 135.6,
+            "evidence_end_sec": 446.88
+        },
+        {
+            "name": "Hare",
+            "role": "Arrogant and overconfident",
+            "motivation": "To win the race and prove his superiority",
+            "supporting_shot_ids": [
+                4,
+                19,
+                21,
+                50,
+                68
+            ],
+            "evidence": [
+                {
+                    "shot_id": 4,
+                    "start_sec": 45.6,
+                    "end_sec": 48.6,
+                    "verified_caption": "The hare gestures exuberantly in front of a cheering crowd and a MAX HARE training-quarters sign.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 19,
+                    "start_sec": 161.52,
+                    "end_sec": 167.8,
+                    "verified_caption": "The hare rushes past a tree and colorful flowers on the racecourse.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 21,
+                    "start_sec": 178.08,
+                    "end_sec": 188.88,
+                    "verified_caption": "The hare reclines against a tree with his feet raised.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 50,
+                    "start_sec": 376.12,
+                    "end_sec": 384.24,
+                    "verified_caption": "The hare runs with one knee raised and an outstretched arm across a grassy setting.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 68,
+                    "start_sec": 466.08,
+                    "end_sec": 476.4,
+                    "verified_caption": "The hare tumbles headfirst into a patch of dirt while the tortoise moves nearby.",
+                    "spoiler_sensitive": true
+                }
+            ],
+            "evidence_start_sec": 45.6,
+            "evidence_end_sec": 476.4
+        }
+    ],
+    "major_events": [
+        {
+            "event_name": "Race Setup and Hare's Exuberance",
+            "description": "The race is set up in an outdoor venue with a banner and a crowd of animals. The hare, wearing a blue robe, gestures exuberantly and smiles broadly in front of the crowd and a training-quarters sign.",
+            "narrative_role": "introduction",
+            "supporting_shot_ids": [
+                3,
+                4,
+                8,
+                19,
+                21
+            ],
+            "source_local_event_ids": [
+                "B01_E01",
+                "B01_E02",
+                "B02_E01",
+                "B02_E02",
+                "B02_E03",
+                "B03_E01",
+                "B03_E02",
+                "B03_E03"
+            ],
+            "interpretation": "The hare's exuberance and the race setup establish the stage for the competition, highlighting the hare's initial confidence and the tortoise's preparation for the race.",
+            "spoiler_risk": "low",
+            "event_id": "G01",
+            "evidence": [
+                {
+                    "shot_id": 3,
+                    "start_sec": 25.92,
+                    "end_sec": 45.6,
+                    "verified_caption": "A decorated outdoor race venue displays a BIG RACE TORTOISE VS HARE banner above a crowd of animals.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 4,
+                    "start_sec": 45.6,
+                    "end_sec": 48.6,
+                    "verified_caption": "The hare gestures exuberantly in front of a cheering crowd and a MAX HARE training-quarters sign.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 8,
+                    "start_sec": 74.16,
+                    "end_sec": 77.52,
+                    "verified_caption": "The hare opens his blue robe near the starting area, smiling broadly.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 19,
+                    "start_sec": 161.52,
+                    "end_sec": 167.8,
+                    "verified_caption": "The hare rushes past a tree and colorful flowers on the racecourse.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 21,
+                    "start_sec": 178.08,
+                    "end_sec": 188.88,
+                    "verified_caption": "The hare reclines against a tree with his feet raised.",
+                    "spoiler_sensitive": false
+                }
+            ],
+            "evidence_start_sec": 25.92,
+            "evidence_end_sec": 188.88
+        },
+        {
+            "event_name": "Race Start and Hare's Early Lead",
+            "description": "The race begins, with the hare rushing past the starting line and the tortoise moving away on a small wheeled contraption.",
+            "narrative_role": "setup",
+            "supporting_shot_ids": [
+                12,
+                13,
+                14,
+                15,
+                19
+            ],
+            "source_local_event_ids": [
+                "B01_E05",
+                "B02_E01",
+                "B02_E02",
+                "B02_E03",
+                "B03_E01",
+                "B03_E02",
+                "B03_E03"
+            ],
+            "interpretation": "The hare's early lead and the tortoise's initial movement set the stage for the race, showing the hare's arrogance and the tortoise's determination.",
+            "spoiler_risk": "low",
+            "event_id": "G02",
+            "evidence": [
+                {
+                    "shot_id": 12,
+                    "start_sec": 126.72,
+                    "end_sec": 130.56,
+                    "verified_caption": "The tortoise and hare crouch near the white starting line on a dirt road.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 13,
+                    "start_sec": 130.56,
+                    "end_sec": 135.6,
+                    "verified_caption": "The race official examines a starter pistol beside the OFFICIAL STARTER sign.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 14,
+                    "start_sec": 135.6,
+                    "end_sec": 141.12,
+                    "verified_caption": "The tortoise’s green shell appears near the starting line on a winding dirt road.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 15,
+                    "start_sec": 141.12,
+                    "end_sec": 144.48,
+                    "verified_caption": "The race official holds a starter pistol overhead.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 19,
+                    "start_sec": 161.52,
+                    "end_sec": 167.8,
+                    "verified_caption": "The hare rushes past a tree and colorful flowers on the racecourse.",
+                    "spoiler_sensitive": false
+                }
+            ],
+            "evidence_start_sec": 126.72,
+            "evidence_end_sec": 167.8
+        },
+        {
+            "event_name": "Hare's Rest and Tortoise's Progress",
+            "description": "The hare takes a rest, while the tortoise continues to walk and progress.",
+            "narrative_role": "conflict",
+            "supporting_shot_ids": [
+                21,
+                22,
+                24,
+                26,
+                28
+            ],
+            "source_local_event_ids": [
+                "B02_E03",
+                "B03_E01",
+                "B03_E02",
+                "B03_E03"
+            ],
+            "interpretation": "The hare's rest and the tortoise's steady progress highlight the contrast between the hare's arrogance and the tortoise's persistence.",
+            "spoiler_risk": "low",
+            "event_id": "G03",
+            "evidence": [
+                {
+                    "shot_id": 21,
+                    "start_sec": 178.08,
+                    "end_sec": 188.88,
+                    "verified_caption": "The hare reclines against a tree with his feet raised.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 22,
+                    "start_sec": 188.88,
+                    "end_sec": 203.56,
+                    "verified_caption": "The tortoise stands beside the reclining hare near a tree.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 24,
+                    "start_sec": 205.8,
+                    "end_sec": 214.08,
+                    "verified_caption": "The tortoise walks along the racecourse near a tree stump.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 26,
+                    "start_sec": 218.88,
+                    "end_sec": 227.52,
+                    "verified_caption": "The tortoise moves along a dirt path past red mushrooms and greenery.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 28,
+                    "start_sec": 230.4,
+                    "end_sec": 245.76,
+                    "verified_caption": "The tortoise’s green shell rests low to the ground while his red cap appears above it.",
+                    "spoiler_sensitive": false
+                }
+            ],
+            "evidence_start_sec": 178.08,
+            "evidence_end_sec": 245.76
+        },
+        {
+            "event_name": "Hare's Game Preparation",
+            "description": "The hare prepares for a game, showing his overconfidence and the introduction of other characters.",
+            "narrative_role": "climax",
+            "supporting_shot_ids": [
+                44,
+                45,
+                48,
+                50,
+                51
+            ],
+            "source_local_event_ids": [
+                "B05_E01",
+                "B05_E02",
+                "B05_E03",
+                "B06_E01",
+                "B06_E02",
+                "B06_E03",
+                "B06_E04"
+            ],
+            "interpretation": "The hare's game preparation and the introduction of other characters add depth to the story, emphasizing the hare's overconfidence and the tortoise's determination.",
+            "spoiler_risk": "low",
+            "event_id": "G04",
+            "evidence": [
+                {
+                    "shot_id": 44,
+                    "start_sec": 334.8,
+                    "end_sec": 339.84,
+                    "verified_caption": "The hare draws a bow and aims an arrow toward the left side of the frame.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 45,
+                    "start_sec": 339.84,
+                    "end_sec": 344.4,
+                    "verified_caption": "The hare poses beside a round target with an apple balanced on his head.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 48,
+                    "start_sec": 350.88,
+                    "end_sec": 373.92,
+                    "verified_caption": "The hare holds dark objects in his hands beneath an apple tree near a target.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 50,
+                    "start_sec": 376.12,
+                    "end_sec": 384.24,
+                    "verified_caption": "The hare runs with one knee raised and an outstretched arm across a grassy setting.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 51,
+                    "start_sec": 384.24,
+                    "end_sec": 399.6,
+                    "verified_caption": "The hare laughs with his head tilted back beside a racket on the ground and a marked court.",
+                    "spoiler_sensitive": false
+                }
+            ],
+            "evidence_start_sec": 334.8,
+            "evidence_end_sec": 399.6
+        },
+        {
+            "event_name": "The Hare's Fall and Tortoise's Victory",
+            "description": "The hare falls and the tortoise wins the race, leaving the outcome uncertain.",
+            "narrative_role": "resolution",
+            "supporting_shot_ids": [
+                68,
+                69,
+                70
+            ],
+            "source_local_event_ids": [
+                "B07_E01",
+                "B07_E02",
+                "B07_E03"
+            ],
+            "interpretation": "The hare's fall and the tortoise's victory create a dramatic and unexpected twist, leaving the audience to wonder about the race's outcome.",
+            "spoiler_risk": "high",
+            "event_id": "G05",
+            "evidence": [
+                {
+                    "shot_id": 68,
+                    "start_sec": 466.08,
+                    "end_sec": 476.4,
+                    "verified_caption": "The hare tumbles headfirst into a patch of dirt while the tortoise moves nearby.",
+                    "spoiler_sensitive": true
+                },
+                {
+                    "shot_id": 69,
+                    "start_sec": 476.4,
+                    "end_sec": 480.24,
+                    "verified_caption": "The tortoise is lifted above a crowd of celebrating animal spectators.",
+                    "spoiler_sensitive": true
+                },
+                {
+                    "shot_id": 70,
+                    "start_sec": 480.24,
+                    "end_sec": 490.8,
+                    "verified_caption": "The tortoise is raised above a crowd of woodland animals in a celebratory scene.",
+                    "spoiler_sensitive": true
+                }
+            ],
+            "evidence_start_sec": 466.08,
+            "evidence_end_sec": 490.8
+        },
+        {
+            "event_name": "Celebratory Scene",
+            "description": "The tortoise is celebrated by the crowd, leaving the central conflict unresolved.",
+            "narrative_role": "resolution",
+            "supporting_shot_ids": [
+                69,
+                70
+            ],
+            "source_local_event_ids": [
+                "B07_E02",
+                "B07_E03"
+            ],
+            "interpretation": "The tortoise's celebration and the unresolved central conflict create a sense of wonder and leave the audience eager to know more.",
+            "spoiler_risk": "high",
+            "event_id": "G06",
+            "evidence": [
+                {
+                    "shot_id": 69,
+                    "start_sec": 476.4,
+                    "end_sec": 480.24,
+                    "verified_caption": "The tortoise is lifted above a crowd of celebrating animal spectators.",
+                    "spoiler_sensitive": true
+                },
+                {
+                    "shot_id": 70,
+                    "start_sec": 480.24,
+                    "end_sec": 490.8,
+                    "verified_caption": "The tortoise is raised above a crowd of woodland animals in a celebratory scene.",
+                    "spoiler_sensitive": true
+                }
+            ],
+            "evidence_start_sec": 476.4,
+            "evidence_end_sec": 490.8
+        }
+    ],
+    "story_structure": {
+        "setup": {
+            "description": "The race is set up, and the hare is confident, while the tortoise is determined.",
+            "supporting_shot_ids": [
+                3,
+                4,
+                8,
+                12,
+                13
+            ],
+            "evidence": [
+                {
+                    "shot_id": 3,
+                    "start_sec": 25.92,
+                    "end_sec": 45.6,
+                    "verified_caption": "A decorated outdoor race venue displays a BIG RACE TORTOISE VS HARE banner above a crowd of animals.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 4,
+                    "start_sec": 45.6,
+                    "end_sec": 48.6,
+                    "verified_caption": "The hare gestures exuberantly in front of a cheering crowd and a MAX HARE training-quarters sign.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 8,
+                    "start_sec": 74.16,
+                    "end_sec": 77.52,
+                    "verified_caption": "The hare opens his blue robe near the starting area, smiling broadly.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 12,
+                    "start_sec": 126.72,
+                    "end_sec": 130.56,
+                    "verified_caption": "The tortoise and hare crouch near the white starting line on a dirt road.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 13,
+                    "start_sec": 130.56,
+                    "end_sec": 135.6,
+                    "verified_caption": "The race official examines a starter pistol beside the OFFICIAL STARTER sign.",
+                    "spoiler_sensitive": false
+                }
+            ],
+            "evidence_start_sec": 25.92,
+            "evidence_end_sec": 135.6
+        },
+        "rising_action": {
+            "description": "The hare takes an early lead, but the tortoise continues to progress.",
+            "supporting_shot_ids": [
+                19,
+                21,
+                24,
+                26,
+                28
+            ],
+            "evidence": [
+                {
+                    "shot_id": 19,
+                    "start_sec": 161.52,
+                    "end_sec": 167.8,
+                    "verified_caption": "The hare rushes past a tree and colorful flowers on the racecourse.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 21,
+                    "start_sec": 178.08,
+                    "end_sec": 188.88,
+                    "verified_caption": "The hare reclines against a tree with his feet raised.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 24,
+                    "start_sec": 205.8,
+                    "end_sec": 214.08,
+                    "verified_caption": "The tortoise walks along the racecourse near a tree stump.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 26,
+                    "start_sec": 218.88,
+                    "end_sec": 227.52,
+                    "verified_caption": "The tortoise moves along a dirt path past red mushrooms and greenery.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 28,
+                    "start_sec": 230.4,
+                    "end_sec": 245.76,
+                    "verified_caption": "The tortoise’s green shell rests low to the ground while his red cap appears above it.",
+                    "spoiler_sensitive": false
+                }
+            ],
+            "evidence_start_sec": 161.52,
+            "evidence_end_sec": 245.76
+        },
+        "climax": {
+            "description": "The hare prepares for a game, showing his overconfidence.",
+            "supporting_shot_ids": [
+                44,
+                45,
+                48,
+                50,
+                51
+            ],
+            "evidence": [
+                {
+                    "shot_id": 44,
+                    "start_sec": 334.8,
+                    "end_sec": 339.84,
+                    "verified_caption": "The hare draws a bow and aims an arrow toward the left side of the frame.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 45,
+                    "start_sec": 339.84,
+                    "end_sec": 344.4,
+                    "verified_caption": "The hare poses beside a round target with an apple balanced on his head.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 48,
+                    "start_sec": 350.88,
+                    "end_sec": 373.92,
+                    "verified_caption": "The hare holds dark objects in his hands beneath an apple tree near a target.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 50,
+                    "start_sec": 376.12,
+                    "end_sec": 384.24,
+                    "verified_caption": "The hare runs with one knee raised and an outstretched arm across a grassy setting.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 51,
+                    "start_sec": 384.24,
+                    "end_sec": 399.6,
+                    "verified_caption": "The hare laughs with his head tilted back beside a racket on the ground and a marked court.",
+                    "spoiler_sensitive": false
+                }
+            ],
+            "evidence_start_sec": 334.8,
+            "evidence_end_sec": 399.6
+        },
+        "resolution": {
+            "description": "The hare falls, and the tortoise wins, leaving the outcome uncertain.",
+            "supporting_shot_ids": [
+                68,
+                69,
+                70
+            ],
+            "evidence": [
+                {
+                    "shot_id": 68,
+                    "start_sec": 466.08,
+                    "end_sec": 476.4,
+                    "verified_caption": "The hare tumbles headfirst into a patch of dirt while the tortoise moves nearby.",
+                    "spoiler_sensitive": true
+                },
+                {
+                    "shot_id": 69,
+                    "start_sec": 476.4,
+                    "end_sec": 480.24,
+                    "verified_caption": "The tortoise is lifted above a crowd of celebrating animal spectators.",
+                    "spoiler_sensitive": true
+                },
+                {
+                    "shot_id": 70,
+                    "start_sec": 480.24,
+                    "end_sec": 490.8,
+                    "verified_caption": "The tortoise is raised above a crowd of woodland animals in a celebratory scene.",
+                    "spoiler_sensitive": true
+                }
+            ],
+            "evidence_start_sec": 466.08,
+            "evidence_end_sec": 490.8
+        }
+    },
+    "themes": [
+        "Persistence beats overconfidence",
+        "Unexpected outcomes",
+        "Friendship and respect"
+    ],
+    "emotional_progression": [
+        "Excitement",
+        "Tension",
+        "Surprise",
+        "Celebration"
+    ],
+    "spoiler_sensitive_events": [
+        {
+            "description": "The hare falls and the tortoise wins the race, leaving the outcome uncertain.",
+            "supporting_shot_ids": [
+                68,
+                69,
+                70
+            ],
+            "spoiler_risk": "high",
+            "evidence": [
+                {
+                    "shot_id": 68,
+                    "start_sec": 466.08,
+                    "end_sec": 476.4,
+                    "verified_caption": "The hare tumbles headfirst into a patch of dirt while the tortoise moves nearby.",
+                    "spoiler_sensitive": true
+                },
+                {
+                    "shot_id": 69,
+                    "start_sec": 476.4,
+                    "end_sec": 480.24,
+                    "verified_caption": "The tortoise is lifted above a crowd of celebrating animal spectators.",
+                    "spoiler_sensitive": true
+                },
+                {
+                    "shot_id": 70,
+                    "start_sec": 480.24,
+                    "end_sec": 490.8,
+                    "verified_caption": "The tortoise is raised above a crowd of woodland animals in a celebratory scene.",
+                    "spoiler_sensitive": true
+                }
+            ],
+            "evidence_start_sec": 466.08,
+            "evidence_end_sec": 490.8
+        }
+    ],
+    "trailer_strategy": {
+        "opening_hook": {
+            "description": "A decorated outdoor race venue displays a BIG RACE TORTOISE VS HARE banner above a crowd of animals.",
+            "supporting_shot_ids": [
+                3
+            ],
+            "evidence": [
+                {
+                    "shot_id": 3,
+                    "start_sec": 25.92,
+                    "end_sec": 45.6,
+                    "verified_caption": "A decorated outdoor race venue displays a BIG RACE TORTOISE VS HARE banner above a crowd of animals.",
+                    "spoiler_sensitive": false
+                }
+            ],
+            "evidence_start_sec": 25.92,
+            "evidence_end_sec": 45.6
+        },
+        "conflict_establishment": {
+            "description": "The hare, wearing a blue robe, gestures exuberantly in front of a cheering crowd and a MAX HARE training-quarters sign.",
+            "supporting_shot_ids": [
+                4
+            ],
+            "evidence": [
+                {
+                    "shot_id": 4,
+                    "start_sec": 45.6,
+                    "end_sec": 48.6,
+                    "verified_caption": "The hare gestures exuberantly in front of a cheering crowd and a MAX HARE training-quarters sign.",
+                    "spoiler_sensitive": false
+                }
+            ],
+            "evidence_start_sec": 45.6,
+            "evidence_end_sec": 48.6
+        },
+        "rising_tension": {
+            "description": "The tortoise, wearing a red cap and scarf, raises one arm beside a sign and flowers, while the hare rushes past a tree and colorful flowers on the racecourse.",
+            "supporting_shot_ids": [
+                7,
+                19
+            ],
+            "evidence": [
+                {
+                    "shot_id": 7,
+                    "start_sec": 63.84,
+                    "end_sec": 74.16,
+                    "verified_caption": "The tortoise, wearing a red cap and scarf, raises one arm beside a sign and flowers.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 19,
+                    "start_sec": 161.52,
+                    "end_sec": 167.8,
+                    "verified_caption": "The hare rushes past a tree and colorful flowers on the racecourse.",
+                    "spoiler_sensitive": false
+                }
+            ],
+            "evidence_start_sec": 63.84,
+            "evidence_end_sec": 167.8
+        },
+        "ending_tease": {
+            "description": "The tortoise moves away from the starting line with one leg raised, while the hare reclines against a tree with his feet raised, setting the stage for an unexpected outcome.",
+            "supporting_shot_ids": [
+                16,
+                21
+            ],
+            "evidence": [
+                {
+                    "shot_id": 16,
+                    "start_sec": 144.48,
+                    "end_sec": 150.72,
+                    "verified_caption": "The tortoise moves away from the starting line with one leg raised.",
+                    "spoiler_sensitive": false
+                },
+                {
+                    "shot_id": 21,
+                    "start_sec": 178.08,
+                    "end_sec": 188.88,
+                    "verified_caption": "The hare reclines against a tree with his feet raised.",
+                    "spoiler_sensitive": false
+                }
+            ],
+            "evidence_start_sec": 144.48,
+            "evidence_end_sec": 188.88
+        },
+        "events_to_avoid": [
+            "The hare's fall and the tortoise's victory",
+            "The tortoise is celebrated by the crowd"
+        ]
+    },
+    "uncertainties": [
+        "The exact moment of the hare's fall and the tortoise's victory",
+        "The final outcome of the race"
+    ],
+    "metadata": {
+        "version": 2,
+        "method": "evidence_aware_hierarchical_synthesis",
+        "created_utc": "2026-11-27T22:40:10.373402+00:00",
+        "model": "qwen2.5:7b",
+        "source_shots": 71,
+        "narrative_shots": 68,
+        "local_event_count": 26,
+        "source_duration_sec": 496.36,
+        "recovered_attempt": 3,
+        "recovery_method": "deterministic_reference_deduplication",
+        "raw_response_sha256": "01fb01d7b54aa391486f3831b7551c810119ba79c087de389ceda41938b268c3",
+        "dataset_sha256": "44097873edb07b16ad23cab9761f5328c65236ca51bc4382b61260e035d005fe",
+        "local_events_sha256": "9c5a2388ac2c571e68575447da74b71e7abd8a227f0b48b3035867c0330e352f",
+        "excluded_title_card_ids": [
+            1,
+            2,
+            71
+        ],
+        "known_spoiler_shot_ids": [
+            68,
+            69,
+            70
+        ],
+        "normalization_corrections": [
+            {
+                "location": "major_events[3]",
+                "field": "source_local_event_ids",
+                "original": [
+                    "B02_E03",
+                    "B03_E01",
+                    "B03_E02",
+                    "B03_E03",
+                    "B03_E02",
+                    "B03_E03"
+                ],
+                "normalized": [
+                    "B02_E03",
+                    "B03_E01",
+                    "B03_E02",
+                    "B03_E03"
+                ],
+                "duplicates_removed": 2
+            }
+        ],
+        "duplicates_removed": 2,
+        "additional_inference_requests": 0,
+        "selected_response_prompt_tokens": 3123,
+        "selected_response_generated_tokens": 1927,
+        "selected_response_total_tokens": 5050,
+        "total_synthesis_attempts": 3,
+        "total_synthesis_prompt_tokens": 9353,
+        "total_synthesis_generated_tokens": 5882,
+        "local_extraction_wall_clock_seconds": 279.772,
+        "synthesis_request_wall_seconds": 207.573,
+        "recovery_processing_seconds": 0.00988,
+        "combined_recorded_wall_seconds": 487.355,
+        "semantic_review_status": "pending",
+        "accepted_for_downstream_use": false,
+        "validation_status": "passed_with_warnings",
+        "major_event_evidence_ids": [
+            3,
+            4,
+            8,
+            12,
+            13,
+            14,
+            15,
+            19,
+            21,
+            22,
+            24,
+            26,
+            28,
+            44,
+            45,
+            48,
+            50,
+            51,
+            68,
+            69,
+            70
+        ],
+        "major_event_evidence_coverage_percent": 30.88,
+        "recovered_evidence_ids": [],
+        "recovered_evidence_count": 0,
+        "trailer_strategy_evidence_ids": [
+            3,
+            4,
+            7,
+            16,
+            19,
+            21
+        ],
+        "known_spoiler_coverage_percent": 100.0,
+        "validation_warnings": [
+            "Race Setup and Hare's Exuberance: no shared evidence with B01_E02.",
+            "Race Setup and Hare's Exuberance: no shared evidence with B02_E01.",
+            "Race Setup and Hare's Exuberance: no shared evidence with B03_E01.",
+            "Race Setup and Hare's Exuberance: no shared evidence with B03_E02.",
+            "Race Setup and Hare's Exuberance: no shared evidence with B03_E03.",
+            "Race Start and Hare's Early Lead: no shared evidence with B02_E03.",
+            "Race Start and Hare's Early Lead: no shared evidence with B03_E01.",
+            "Race Start and Hare's Early Lead: no shared evidence with B03_E02.",
+            "Race Start and Hare's Early Lead: no shared evidence with B03_E03.",
+            "Hare's Rest and Tortoise's Progress: no shared evidence with B03_E01.",
+            "Hare's Rest and Tortoise's Progress: no shared evidence with B03_E03.",
+            "Hare's Game Preparation: no shared evidence with B05_E03.",
+            "Hare's Game Preparation: no shared evidence with B06_E01.",
+            "Hare's Game Preparation: no shared evidence with B06_E02.",
+            "Hare's Game Preparation: no shared evidence with B06_E03.",
+            "Hare's Game Preparation: no shared evidence with B06_E04."
+        ],
+        "requires_semantic_review": true
+    }
+}

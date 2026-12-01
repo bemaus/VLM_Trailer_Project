@@ -1,0 +1,20 @@
+{
+  "records": 71,
+  "mode": "full",
+  "attempts": 68,
+  "failed_attempts": 0,
+  "prompt_tokens": 104349,
+  "generated_tokens": 11163,
+  "wall_clock_seconds": 636.729,
+  "semantic_review_status": "pending",
+  "dataset_sha256": "44097873edb07b16ad23cab9761f5328c65236ca51bc4382b61260e035d005fe",
+  "context_sha256": "9e6dc4de3fb379fe3babc4323f19af17a71c464b8dcc94bf4b845d269620a4cb",
+  "script_sha256": "6d926660ed0bffb8757c9a9517dea9fc5349039b6eae1ba8a576fb68ab1f80cc",
+  "model": "qwen2.5:7b",
+  "options": {
+    "temperature": 0.1,
+    "seed": 42,
+    "num_ctx": 8192,
+    "num_predict": 768
+  }
+}

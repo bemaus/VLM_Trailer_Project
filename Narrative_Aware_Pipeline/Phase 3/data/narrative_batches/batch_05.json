@@ -1,0 +1,92 @@
+{
+    "batch_id": 5,
+    "shot_count": 10,
+    "first_shot_id": 43,
+    "last_shot_id": 52,
+    "start_sec": 331.8,
+    "end_sec": 404.88,
+    "known_spoiler_shot_ids": [],
+    "shots": [
+        {
+            "shot_id": 43,
+            "start_sec": 331.8,
+            "end_sec": 334.8,
+            "duration_sec": 3.0,
+            "verified_caption": "Four white rabbits sit together on a stone wall beside a wooden bench.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 44,
+            "start_sec": 334.8,
+            "end_sec": 339.84,
+            "duration_sec": 5.04,
+            "verified_caption": "The hare draws a bow and aims an arrow toward the left side of the frame.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 45,
+            "start_sec": 339.84,
+            "end_sec": 344.4,
+            "duration_sec": 4.56,
+            "verified_caption": "The hare poses beside a round target with an apple balanced on his head.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 46,
+            "start_sec": 344.4,
+            "end_sec": 346.56,
+            "duration_sec": 2.16,
+            "verified_caption": "Four white rabbits in colorful dresses react while seated along a stone wall.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 47,
+            "start_sec": 346.56,
+            "end_sec": 350.88,
+            "duration_sec": 4.32,
+            "verified_caption": "A white rabbit in a blue dress holds her hands near her face.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 48,
+            "start_sec": 350.88,
+            "end_sec": 373.92,
+            "duration_sec": 23.04,
+            "verified_caption": "The hare holds dark objects in his hands beneath an apple tree near a target.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 49,
+            "start_sec": 373.92,
+            "end_sec": 376.12,
+            "duration_sec": 2.2,
+            "verified_caption": "The hare bends forward and raises a dark glove-like object beside a small table.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 50,
+            "start_sec": 376.12,
+            "end_sec": 384.24,
+            "duration_sec": 8.12,
+            "verified_caption": "The hare runs with one knee raised and an outstretched arm across a grassy setting.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 51,
+            "start_sec": 384.24,
+            "end_sec": 399.6,
+            "duration_sec": 15.36,
+            "verified_caption": "The hare laughs with his head tilted back beside a racket on the ground and a marked court.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 52,
+            "start_sec": 399.6,
+            "end_sec": 404.88,
+            "duration_sec": 5.28,
+            "verified_caption": "The hare bends low beside a marked court, holding a racket-like object.",
+            "spoiler_sensitive": false
+        }
+    ],
+    "duration_sec": 73.08
+}

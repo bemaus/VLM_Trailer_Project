@@ -1,0 +1,197 @@
+{
+  "segment_summary": "In this segment, the hare engages in various activities, including archery and tennis-like gameplay, before running and laughing in a grassy setting.",
+  "global_narrative_function": "These shots depict the hare's diversions and preparations, highlighting his competitive spirit and activities away from the main race.",
+  "events": [
+    {
+      "description": "The hare draws a bow and aims an arrow toward the left side of the frame, then poses beside a round target with an apple balanced on his head. He then holds dark objects in his hands beneath an apple tree near the target.",
+      "interpretation": "The hare is preparing for an archery activity, possibly a diversion from the main race.",
+      "narrative_role": "resolution",
+      "supporting_shot_ids": [
+        44,
+        45,
+        48
+      ],
+      "event_id": "V3_B05_E01",
+      "evidence": [
+        {
+          "shot_id": 44,
+          "start_sec": 334.8,
+          "end_sec": 339.84,
+          "verified_caption": "The hare draws a bow and aims an arrow toward the left side of the frame.",
+          "spoiler_sensitive": false
+        },
+        {
+          "shot_id": 45,
+          "start_sec": 339.84,
+          "end_sec": 344.4,
+          "verified_caption": "The hare poses beside a round target with an apple balanced on his head.",
+          "spoiler_sensitive": false
+        },
+        {
+          "shot_id": 48,
+          "start_sec": 350.88,
+          "end_sec": 373.92,
+          "verified_caption": "The hare holds dark objects in his hands beneath an apple tree near a target.",
+          "spoiler_sensitive": false
+        }
+      ],
+      "known_spoiler_shot_ids": [],
+      "overlapping_local_event_ids": [
+        "B05_E01"
+      ]
+    },
+    {
+      "description": "The hare runs with one knee raised and an outstretched arm across a grassy setting. He then laughs with his head tilted back beside a racket on the ground and a marked court.",
+      "interpretation": "The hare is engaged in a tennis-like activity, further showcasing his competitive spirit and diversions.",
+      "narrative_role": "resolution",
+      "supporting_shot_ids": [
+        50,
+        51
+      ],
+      "event_id": "V3_B05_E02",
+      "evidence": [
+        {
+          "shot_id": 50,
+          "start_sec": 376.12,
+          "end_sec": 384.24,
+          "verified_caption": "The hare runs with one knee raised and an outstretched arm across a grassy setting.",
+          "spoiler_sensitive": false
+        },
+        {
+          "shot_id": 51,
+          "start_sec": 384.24,
+          "end_sec": 399.6,
+          "verified_caption": "The hare laughs with his head tilted back beside a racket on the ground and a marked court.",
+          "spoiler_sensitive": false
+        }
+      ],
+      "known_spoiler_shot_ids": [],
+      "overlapping_local_event_ids": [
+        "B05_E02"
+      ]
+    },
+    {
+      "description": "The hare bends low beside a marked court, holding a racket-like object.",
+      "interpretation": "The hare is preparing to play tennis or a similar game, indicating his readiness for various forms of competition.",
+      "narrative_role": "resolution",
+      "supporting_shot_ids": [
+        52
+      ],
+      "event_id": "V3_B05_E03",
+      "evidence": [
+        {
+          "shot_id": 52,
+          "start_sec": 399.6,
+          "end_sec": 404.88,
+          "verified_caption": "The hare bends low beside a marked court, holding a racket-like object.",
+          "spoiler_sensitive": false
+        }
+      ],
+      "known_spoiler_shot_ids": [],
+      "overlapping_local_event_ids": [
+        "B05_E03"
+      ]
+    }
+  ],
+  "uncertainties": [
+    "The exact nature of the dark objects held by the hare in shot 48 is unclear without additional context."
+  ],
+  "batch_id": 5,
+  "shot_ids": [
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52
+  ],
+  "source_inventory": [
+    {
+      "shot_id": 43,
+      "start_sec": 331.8,
+      "end_sec": 334.8,
+      "verified_caption": "Four white rabbits sit together on a stone wall beside a wooden bench.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 44,
+      "start_sec": 334.8,
+      "end_sec": 339.84,
+      "verified_caption": "The hare draws a bow and aims an arrow toward the left side of the frame.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 45,
+      "start_sec": 339.84,
+      "end_sec": 344.4,
+      "verified_caption": "The hare poses beside a round target with an apple balanced on his head.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 46,
+      "start_sec": 344.4,
+      "end_sec": 346.56,
+      "verified_caption": "Four white rabbits in colorful dresses react while seated along a stone wall.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 47,
+      "start_sec": 346.56,
+      "end_sec": 350.88,
+      "verified_caption": "A white rabbit in a blue dress holds her hands near her face.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 48,
+      "start_sec": 350.88,
+      "end_sec": 373.92,
+      "verified_caption": "The hare holds dark objects in his hands beneath an apple tree near a target.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 49,
+      "start_sec": 373.92,
+      "end_sec": 376.12,
+      "verified_caption": "The hare bends forward and raises a dark glove-like object beside a small table.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 50,
+      "start_sec": 376.12,
+      "end_sec": 384.24,
+      "verified_caption": "The hare runs with one knee raised and an outstretched arm across a grassy setting.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 51,
+      "start_sec": 384.24,
+      "end_sec": 399.6,
+      "verified_caption": "The hare laughs with his head tilted back beside a racket on the ground and a marked court.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 52,
+      "start_sec": 399.6,
+      "end_sec": 404.88,
+      "verified_caption": "The hare bends low beside a marked court, holding a racket-like object.",
+      "spoiler_sensitive": false
+    }
+  ],
+  "source_local_event_ids": [
+    "B05_E01",
+    "B05_E02",
+    "B05_E03"
+  ],
+  "uncited_shot_ids": [
+    43,
+    46,
+    47,
+    49
+  ],
+  "evidence_coverage_percent": 60.0,
+  "known_spoiler_shot_ids": []
+}

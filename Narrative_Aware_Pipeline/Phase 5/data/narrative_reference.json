@@ -1,0 +1,77 @@
+{
+  "provenance": "Project-author Phase 3 semantic review; reused without changing segment boundaries",
+  "segments": [
+    {
+      "segment_id": "N1",
+      "segment_name": "Character introduction",
+      "first_shot": 3,
+      "last_shot": 10,
+      "start_sec": 25.92,
+      "end_sec": 116.64,
+      "eligible": true
+    },
+    {
+      "segment_id": "N2",
+      "segment_name": "Race preparation and start",
+      "first_shot": 11,
+      "last_shot": 16,
+      "start_sec": 116.64,
+      "end_sec": 150.72,
+      "eligible": true
+    },
+    {
+      "segment_id": "N3",
+      "segment_name": "Early race progression",
+      "first_shot": 17,
+      "last_shot": 20,
+      "start_sec": 150.72,
+      "end_sec": 178.08,
+      "eligible": true
+    },
+    {
+      "segment_id": "N4",
+      "segment_name": "Hare overconfidence and resting",
+      "first_shot": 21,
+      "last_shot": 28,
+      "start_sec": 178.08,
+      "end_sec": 245.76,
+      "eligible": true
+    },
+    {
+      "segment_id": "N5",
+      "segment_name": "Girls school distraction",
+      "first_shot": 29,
+      "last_shot": 40,
+      "start_sec": 245.76,
+      "end_sec": 324,
+      "eligible": true
+    },
+    {
+      "segment_id": "N6",
+      "segment_name": "Athletic demonstrations",
+      "first_shot": 41,
+      "last_shot": 58,
+      "start_sec": 324,
+      "end_sec": 432.16,
+      "eligible": true
+    },
+    {
+      "segment_id": "N7",
+      "segment_name": "Final race progression",
+      "first_shot": 59,
+      "last_shot": 67,
+      "start_sec": 432.16,
+      "end_sec": 466.08,
+      "eligible": true
+    },
+    {
+      "segment_id": "N8",
+      "segment_name": "Race outcome and resolution",
+      "first_shot": 68,
+      "last_shot": 70,
+      "start_sec": 466.08,
+      "end_sec": 490.8,
+      "eligible": false
+    }
+  ]
+}

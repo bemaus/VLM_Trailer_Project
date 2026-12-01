@@ -1,0 +1,92 @@
+{
+    "batch_id": 6,
+    "shot_count": 10,
+    "first_shot_id": 53,
+    "last_shot_id": 62,
+    "start_sec": 404.88,
+    "end_sec": 446.88,
+    "known_spoiler_shot_ids": [],
+    "shots": [
+        {
+            "shot_id": 53,
+            "start_sec": 404.88,
+            "end_sec": 407.28,
+            "duration_sec": 2.4,
+            "verified_caption": "The hare runs while holding a racket, with sweeping motion lines behind him.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 54,
+            "start_sec": 407.28,
+            "end_sec": 412.8,
+            "duration_sec": 5.52,
+            "verified_caption": "An empty marked court and the adjacent grassy landscape are visible.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 55,
+            "start_sec": 412.8,
+            "end_sec": 418.56,
+            "duration_sec": 5.76,
+            "verified_caption": "Four white rabbits sit on a stone wall, with the rabbit in yellow standing at the right.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 56,
+            "start_sec": 418.56,
+            "end_sec": 423.84,
+            "duration_sec": 5.28,
+            "verified_caption": "An empty tennis-style court with a net fills the frame.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 57,
+            "start_sec": 423.84,
+            "end_sec": 426.6,
+            "duration_sec": 2.76,
+            "verified_caption": "Four white rabbits react animatedly beside a stone wall.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 58,
+            "start_sec": 426.6,
+            "end_sec": 432.16,
+            "duration_sec": 5.56,
+            "verified_caption": "The hare crouches beside a tennis net on a marked court.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 59,
+            "start_sec": 432.16,
+            "end_sec": 435.12,
+            "duration_sec": 2.96,
+            "verified_caption": "A crowd of animals gathers beneath a FINISH banner beside a checkered flag.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 60,
+            "start_sec": 435.12,
+            "end_sec": 437.52,
+            "duration_sec": 2.4,
+            "verified_caption": "The tortoise runs along the dirt road with his shell on his back and dust behind him.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 61,
+            "start_sec": 437.52,
+            "end_sec": 443.52,
+            "duration_sec": 6.0,
+            "verified_caption": "The hare stands beside a tennis net with both arms extended.",
+            "spoiler_sensitive": false
+        },
+        {
+            "shot_id": 62,
+            "start_sec": 443.52,
+            "end_sec": 446.88,
+            "duration_sec": 3.36,
+            "verified_caption": "The tortoise runs with his red cap and scarf as dust rises behind him.",
+            "spoiler_sensitive": false
+        }
+    ],
+    "duration_sec": 42.0
+}

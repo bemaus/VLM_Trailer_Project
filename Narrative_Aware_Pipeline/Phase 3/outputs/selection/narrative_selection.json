@@ -1,0 +1,988 @@
+{
+  "validation_status": "passed",
+  "config_sha256": "a1d2d06f3379db74237d7bfbb92c86ad3579d668b8407a7e8b0db8ef8fb67bc5",
+  "ranked_inventory_sha256": "51405e7dfbd90f2b0aa41f801a0e1b5f77fa799e633f9d5fab61f0687f0cc2be",
+  "matrix_sha256": "c464430476fa1ef0c2309f7984e5f1c41b07abcbcafbdffa413877714cb08796",
+  "baseline_sha256": "c60f6e9bd973a2f3338b7576eba6d3d1aefa5fd1b24f02b8e5fdf17a6c84b3e5",
+  "script_sha256": "bf3db2f53a26b7b1eede9e6c7cbcc7744a777c93d6e06e359070dbbd87d7cc8e",
+  "parameters": {
+    "clip_count": 12,
+    "target_duration_sec": 54.0,
+    "threshold": 0.85,
+    "penalty_coefficient": 2.0,
+    "temporal_bonus": 2.0,
+    "temporal_bin_count": 7,
+    "bin_edges_sec": [
+      25.92,
+      88.8,
+      151.68,
+      214.56,
+      277.44,
+      340.32,
+      403.20000000000005,
+      466.08
+    ],
+    "temporal_policy": "soft bonus for previously unrepresented bin"
+  },
+  "methods": {
+    "B1_uniform": {
+      "method": "B1_uniform",
+      "selection_order": [
+        4,
+        9,
+        11,
+        17,
+        22,
+        26,
+        31,
+        37,
+        44,
+        49,
+        54,
+        63
+      ],
+      "clip_count": 12,
+      "total_duration_sec": 54.0,
+      "clips": [
+        {
+          "shot_id": 4,
+          "start_sec": 45.6,
+          "end_sec": 48.6,
+          "duration_sec": 3.0,
+          "source_start_sec": 45.6,
+          "source_end_sec": 48.6
+        },
+        {
+          "shot_id": 9,
+          "start_sec": 77.52,
+          "end_sec": 81.6,
+          "duration_sec": 4.08,
+          "source_start_sec": 77.52,
+          "source_end_sec": 81.6
+        },
+        {
+          "shot_id": 11,
+          "start_sec": 118.875,
+          "end_sec": 124.485,
+          "duration_sec": 5.61,
+          "source_start_sec": 116.64,
+          "source_end_sec": 126.72
+        },
+        {
+          "shot_id": 17,
+          "start_sec": 150.72,
+          "end_sec": 155.76,
+          "duration_sec": 5.04,
+          "source_start_sec": 150.72,
+          "source_end_sec": 155.76
+        },
+        {
+          "shot_id": 22,
+          "start_sec": 193.415,
+          "end_sec": 199.025,
+          "duration_sec": 5.61,
+          "source_start_sec": 188.88,
+          "source_end_sec": 203.56
+        },
+        {
+          "shot_id": 26,
+          "start_sec": 220.395,
+          "end_sec": 226.005,
+          "duration_sec": 5.61,
+          "source_start_sec": 218.88,
+          "source_end_sec": 227.52
+        },
+        {
+          "shot_id": 31,
+          "start_sec": 263.28,
+          "end_sec": 267.32,
+          "duration_sec": 4.04,
+          "source_start_sec": 263.28,
+          "source_end_sec": 267.32
+        },
+        {
+          "shot_id": 37,
+          "start_sec": 296.855,
+          "end_sec": 302.465,
+          "duration_sec": 5.61,
+          "source_start_sec": 290.4,
+          "source_end_sec": 308.92
+        },
+        {
+          "shot_id": 44,
+          "start_sec": 334.8,
+          "end_sec": 339.84,
+          "duration_sec": 5.04,
+          "source_start_sec": 334.8,
+          "source_end_sec": 339.84
+        },
+        {
+          "shot_id": 49,
+          "start_sec": 373.92,
+          "end_sec": 376.12,
+          "duration_sec": 2.2,
+          "source_start_sec": 373.92,
+          "source_end_sec": 376.12
+        },
+        {
+          "shot_id": 54,
+          "start_sec": 407.28,
+          "end_sec": 412.8,
+          "duration_sec": 5.52,
+          "source_start_sec": 407.28,
+          "source_end_sec": 412.8
+        },
+        {
+          "shot_id": 63,
+          "start_sec": 446.88,
+          "end_sec": 449.52,
+          "duration_sec": 2.64,
+          "source_start_sec": 446.88,
+          "source_end_sec": 449.52
+        }
+      ],
+      "metrics": {
+        "mean_base_score": 4.437499999999999,
+        "mean_similarity": 0.7020047951838397,
+        "max_similarity": 0.8571336037816788,
+        "pairs_above_085": 2,
+        "temporal_bins_covered": 7,
+        "bin_counts": {
+          "1": 2,
+          "2": 1,
+          "3": 2,
+          "4": 2,
+          "5": 2,
+          "6": 1,
+          "7": 2
+        }
+      }
+    },
+    "B2_clip": {
+      "method": "B2_clip",
+      "selection_order": [
+        28,
+        18,
+        42,
+        19,
+        37,
+        5,
+        20,
+        66,
+        26,
+        12,
+        44,
+        54
+      ],
+      "clip_count": 12,
+      "total_duration_sec": 54.0,
+      "clips": [
+        {
+          "shot_id": 5,
+          "start_sec": 49.82,
+          "end_sec": 54.7,
+          "duration_sec": 4.88,
+          "source_start_sec": 48.6,
+          "source_end_sec": 55.92
+        },
+        {
+          "shot_id": 12,
+          "start_sec": 126.72,
+          "end_sec": 130.56,
+          "duration_sec": 3.84,
+          "source_start_sec": 126.72,
+          "source_end_sec": 130.56
+        },
+        {
+          "shot_id": 18,
+          "start_sec": 156.2,
+          "end_sec": 161.08,
+          "duration_sec": 4.88,
+          "source_start_sec": 155.76,
+          "source_end_sec": 161.52
+        },
+        {
+          "shot_id": 19,
+          "start_sec": 162.22,
+          "end_sec": 167.1,
+          "duration_sec": 4.88,
+          "source_start_sec": 161.52,
+          "source_end_sec": 167.8
+        },
+        {
+          "shot_id": 20,
+          "start_sec": 170.5,
+          "end_sec": 175.38,
+          "duration_sec": 4.88,
+          "source_start_sec": 167.8,
+          "source_end_sec": 178.08
+        },
+        {
+          "shot_id": 26,
+          "start_sec": 220.76,
+          "end_sec": 225.64,
+          "duration_sec": 4.88,
+          "source_start_sec": 218.88,
+          "source_end_sec": 227.52
+        },
+        {
+          "shot_id": 28,
+          "start_sec": 235.64,
+          "end_sec": 240.52,
+          "duration_sec": 4.88,
+          "source_start_sec": 230.4,
+          "source_end_sec": 245.76
+        },
+        {
+          "shot_id": 37,
+          "start_sec": 297.22,
+          "end_sec": 302.1,
+          "duration_sec": 4.88,
+          "source_start_sec": 290.4,
+          "source_end_sec": 308.92
+        },
+        {
+          "shot_id": 42,
+          "start_sec": 327.96,
+          "end_sec": 331.8,
+          "duration_sec": 3.84,
+          "source_start_sec": 327.96,
+          "source_end_sec": 331.8
+        },
+        {
+          "shot_id": 44,
+          "start_sec": 334.88,
+          "end_sec": 339.76,
+          "duration_sec": 4.88,
+          "source_start_sec": 334.8,
+          "source_end_sec": 339.84
+        },
+        {
+          "shot_id": 54,
+          "start_sec": 407.6,
+          "end_sec": 412.48,
+          "duration_sec": 4.88,
+          "source_start_sec": 407.28,
+          "source_end_sec": 412.8
+        },
+        {
+          "shot_id": 66,
+          "start_sec": 458.16,
+          "end_sec": 460.56,
+          "duration_sec": 2.4,
+          "source_start_sec": 458.16,
+          "source_end_sec": 460.56
+        }
+      ],
+      "metrics": {
+        "mean_base_score": 4.925,
+        "mean_similarity": 0.7528526110720107,
+        "max_similarity": 0.9355811308758504,
+        "pairs_above_085": 3,
+        "temporal_bins_covered": 6,
+        "bin_counts": {
+          "1": 1,
+          "2": 1,
+          "3": 3,
+          "4": 2,
+          "5": 3,
+          "6": 0,
+          "7": 2
+        }
+      }
+    },
+    "A1_weighted": {
+      "method": "A1_weighted",
+      "selection_order": [
+        64,
+        45,
+        60,
+        59,
+        65,
+        53,
+        3,
+        67,
+        51,
+        50,
+        40,
+        19
+      ],
+      "clip_count": 12,
+      "total_duration_sec": 54.000002,
+      "clips": [
+        {
+          "shot_id": 3,
+          "start_sec": 32.986667,
+          "end_sec": 38.533333,
+          "duration_sec": 5.546667,
+          "source_start_sec": 25.92,
+          "source_end_sec": 45.6
+        },
+        {
+          "shot_id": 19,
+          "start_sec": 161.886667,
+          "end_sec": 167.433333,
+          "duration_sec": 5.546667,
+          "source_start_sec": 161.52,
+          "source_end_sec": 167.8
+        },
+        {
+          "shot_id": 40,
+          "start_sec": 318.106667,
+          "end_sec": 323.653333,
+          "duration_sec": 5.546667,
+          "source_start_sec": 317.76,
+          "source_end_sec": 324.0
+        },
+        {
+          "shot_id": 45,
+          "start_sec": 339.84,
+          "end_sec": 344.4,
+          "duration_sec": 4.56,
+          "source_start_sec": 339.84,
+          "source_end_sec": 344.4
+        },
+        {
+          "shot_id": 50,
+          "start_sec": 377.406667,
+          "end_sec": 382.953333,
+          "duration_sec": 5.546667,
+          "source_start_sec": 376.12,
+          "source_end_sec": 384.24
+        },
+        {
+          "shot_id": 51,
+          "start_sec": 389.146667,
+          "end_sec": 394.693333,
+          "duration_sec": 5.546667,
+          "source_start_sec": 384.24,
+          "source_end_sec": 399.6
+        },
+        {
+          "shot_id": 53,
+          "start_sec": 404.88,
+          "end_sec": 407.28,
+          "duration_sec": 2.4,
+          "source_start_sec": 404.88,
+          "source_end_sec": 407.28
+        },
+        {
+          "shot_id": 59,
+          "start_sec": 432.16,
+          "end_sec": 435.12,
+          "duration_sec": 2.96,
+          "source_start_sec": 432.16,
+          "source_end_sec": 435.12
+        },
+        {
+          "shot_id": 60,
+          "start_sec": 435.12,
+          "end_sec": 437.52,
+          "duration_sec": 2.4,
+          "source_start_sec": 435.12,
+          "source_end_sec": 437.52
+        },
+        {
+          "shot_id": 64,
+          "start_sec": 449.626667,
+          "end_sec": 455.173333,
+          "duration_sec": 5.546667,
+          "source_start_sec": 449.52,
+          "source_end_sec": 455.28
+        },
+        {
+          "shot_id": 65,
+          "start_sec": 455.28,
+          "end_sec": 458.16,
+          "duration_sec": 2.88,
+          "source_start_sec": 455.28,
+          "source_end_sec": 458.16
+        },
+        {
+          "shot_id": 67,
+          "start_sec": 460.56,
+          "end_sec": 466.08,
+          "duration_sec": 5.52,
+          "source_start_sec": 460.56,
+          "source_end_sec": 466.08
+        }
+      ],
+      "trace": [
+        {
+          "shot_id": 64,
+          "base_score": 9.0,
+          "redundancy_penalty": 0.0,
+          "temporal_bonus": 0.0,
+          "adjusted_score": 9.0,
+          "temporal_bin": 7
+        },
+        {
+          "shot_id": 45,
+          "base_score": 8.9,
+          "redundancy_penalty": 0.0,
+          "temporal_bonus": 0.0,
+          "adjusted_score": 8.9,
+          "temporal_bin": 6
+        },
+        {
+          "shot_id": 60,
+          "base_score": 8.65,
+          "redundancy_penalty": 0.0,
+          "temporal_bonus": 0.0,
+          "adjusted_score": 8.65,
+          "temporal_bin": 7
+        },
+        {
+          "shot_id": 59,
+          "base_score": 8.45,
+          "redundancy_penalty": 0.0,
+          "temporal_bonus": 0.0,
+          "adjusted_score": 8.45,
+          "temporal_bin": 7
+        },
+        {
+          "shot_id": 65,
+          "base_score": 8.45,
+          "redundancy_penalty": 0.0,
+          "temporal_bonus": 0.0,
+          "adjusted_score": 8.45,
+          "temporal_bin": 7
+        },
+        {
+          "shot_id": 53,
+          "base_score": 8.25,
+          "redundancy_penalty": 0.0,
+          "temporal_bonus": 0.0,
+          "adjusted_score": 8.25,
+          "temporal_bin": 7
+        },
+        {
+          "shot_id": 3,
+          "base_score": 8.15,
+          "redundancy_penalty": 0.0,
+          "temporal_bonus": 0.0,
+          "adjusted_score": 8.15,
+          "temporal_bin": 1
+        },
+        {
+          "shot_id": 67,
+          "base_score": 8.15,
+          "redundancy_penalty": 0.0,
+          "temporal_bonus": 0.0,
+          "adjusted_score": 8.15,
+          "temporal_bin": 7
+        },
+        {
+          "shot_id": 51,
+          "base_score": 7.75,
+          "redundancy_penalty": 0.0,
+          "temporal_bonus": 0.0,
+          "adjusted_score": 7.75,
+          "temporal_bin": 6
+        },
+        {
+          "shot_id": 50,
+          "base_score": 7.35,
+          "redundancy_penalty": 0.0,
+          "temporal_bonus": 0.0,
+          "adjusted_score": 7.35,
+          "temporal_bin": 6
+        },
+        {
+          "shot_id": 40,
+          "base_score": 7.05,
+          "redundancy_penalty": 0.0,
+          "temporal_bonus": 0.0,
+          "adjusted_score": 7.05,
+          "temporal_bin": 5
+        },
+        {
+          "shot_id": 19,
+          "base_score": 6.85,
+          "redundancy_penalty": 0.0,
+          "temporal_bonus": 0.0,
+          "adjusted_score": 6.85,
+          "temporal_bin": 3
+        }
+      ],
+      "metrics": {
+        "mean_base_score": 8.083333333333332,
+        "mean_similarity": 0.7473934582676606,
+        "max_similarity": 0.9292157622939892,
+        "pairs_above_085": 11,
+        "temporal_bins_covered": 5,
+        "bin_counts": {
+          "1": 1,
+          "2": 0,
+          "3": 1,
+          "4": 0,
+          "5": 1,
+          "6": 3,
+          "7": 6
+        }
+      }
+    },
+    "A2_redundancy": {
+      "method": "A2_redundancy",
+      "selection_order": [
+        64,
+        45,
+        59,
+        53,
+        3,
+        60,
+        63,
+        8,
+        51,
+        40,
+        19,
+        50
+      ],
+      "clip_count": 12,
+      "total_duration_sec": 54.0,
+      "clips": [
+        {
+          "shot_id": 3,
+          "start_sec": 32.768,
+          "end_sec": 38.752,
+          "duration_sec": 5.984,
+          "source_start_sec": 25.92,
+          "source_end_sec": 45.6
+        },
+        {
+          "shot_id": 8,
+          "start_sec": 74.16,
+          "end_sec": 77.52,
+          "duration_sec": 3.36,
+          "source_start_sec": 74.16,
+          "source_end_sec": 77.52
+        },
+        {
+          "shot_id": 19,
+          "start_sec": 161.668,
+          "end_sec": 167.652,
+          "duration_sec": 5.984,
+          "source_start_sec": 161.52,
+          "source_end_sec": 167.8
+        },
+        {
+          "shot_id": 40,
+          "start_sec": 317.888,
+          "end_sec": 323.872,
+          "duration_sec": 5.984,
+          "source_start_sec": 317.76,
+          "source_end_sec": 324.0
+        },
+        {
+          "shot_id": 45,
+          "start_sec": 339.84,
+          "end_sec": 344.4,
+          "duration_sec": 4.56,
+          "source_start_sec": 339.84,
+          "source_end_sec": 344.4
+        },
+        {
+          "shot_id": 50,
+          "start_sec": 377.188,
+          "end_sec": 383.172,
+          "duration_sec": 5.984,
+          "source_start_sec": 376.12,
+          "source_end_sec": 384.24
+        },
+        {
+          "shot_id": 51,
+          "start_sec": 388.928,
+          "end_sec": 394.912,
+          "duration_sec": 5.984,
+          "source_start_sec": 384.24,
+          "source_end_sec": 399.6
+        },
+        {
+          "shot_id": 53,
+          "start_sec": 404.88,
+          "end_sec": 407.28,
+          "duration_sec": 2.4,
+          "source_start_sec": 404.88,
+          "source_end_sec": 407.28
+        },
+        {
+          "shot_id": 59,
+          "start_sec": 432.16,
+          "end_sec": 435.12,
+          "duration_sec": 2.96,
+          "source_start_sec": 432.16,
+          "source_end_sec": 435.12
+        },
+        {
+          "shot_id": 60,
+          "start_sec": 435.12,
+          "end_sec": 437.52,
+          "duration_sec": 2.4,
+          "source_start_sec": 435.12,
+          "source_end_sec": 437.52
+        },
+        {
+          "shot_id": 63,
+          "start_sec": 446.88,
+          "end_sec": 449.52,
+          "duration_sec": 2.64,
+          "source_start_sec": 446.88,
+          "source_end_sec": 449.52
+        },
+        {
+          "shot_id": 64,
+          "start_sec": 449.52,
+          "end_sec": 455.28,
+          "duration_sec": 5.76,
+          "source_start_sec": 449.52,
+          "source_end_sec": 455.28
+        }
+      ],
+      "trace": [
+        {
+          "shot_id": 64,
+          "base_score": 9.0,
+          "redundancy_penalty": 0.0,
+          "temporal_bonus": 0.0,
+          "adjusted_score": 9.0,
+          "temporal_bin": 7
+        },
+        {
+          "shot_id": 45,
+          "base_score": 8.9,
+          "redundancy_penalty": 0.0,
+          "temporal_bonus": 0.0,
+          "adjusted_score": 8.9,
+          "temporal_bin": 6
+        },
+        {
+          "shot_id": 59,
+          "base_score": 8.45,
+          "redundancy_penalty": 0.0,
+          "temporal_bonus": 0.0,
+          "adjusted_score": 8.45,
+          "temporal_bin": 7
+        },
+        {
+          "shot_id": 53,
+          "base_score": 8.25,
+          "redundancy_penalty": 0.0,
+          "temporal_bonus": 0.0,
+          "adjusted_score": 8.25,
+          "temporal_bin": 7
+        },
+        {
+          "shot_id": 3,
+          "base_score": 8.15,
+          "redundancy_penalty": 0.0,
+          "temporal_bonus": 0.0,
+          "adjusted_score": 8.15,
+          "temporal_bin": 1
+        },
+        {
+          "shot_id": 60,
+          "base_score": 8.65,
+          "redundancy_penalty": 0.5748670621082056,
+          "temporal_bonus": 0.0,
+          "adjusted_score": 8.075132937891794,
+          "temporal_bin": 7
+        },
+        {
+          "shot_id": 63,
+          "base_score": 8.25,
+          "redundancy_penalty": 0.21899759714396463,
+          "temporal_bonus": 0.0,
+          "adjusted_score": 8.031002402856036,
+          "temporal_bin": 7
+        },
+        {
+          "shot_id": 8,
+          "base_score": 7.85,
+          "redundancy_penalty": 0.0,
+          "temporal_bonus": 0.0,
+          "adjusted_score": 7.85,
+          "temporal_bin": 1
+        },
+        {
+          "shot_id": 51,
+          "base_score": 7.75,
+          "redundancy_penalty": 0.5929658233900318,
+          "temporal_bonus": 0.0,
+          "adjusted_score": 7.157034176609968,
+          "temporal_bin": 6
+        },
+        {
+          "shot_id": 40,
+          "base_score": 7.05,
+          "redundancy_penalty": 0.10607425125686168,
+          "temporal_bonus": 0.0,
+          "adjusted_score": 6.943925748743138,
+          "temporal_bin": 5
+        },
+        {
+          "shot_id": 19,
+          "base_score": 6.85,
+          "redundancy_penalty": 0.0,
+          "temporal_bonus": 0.0,
+          "adjusted_score": 6.85,
+          "temporal_bin": 3
+        },
+        {
+          "shot_id": 50,
+          "base_score": 7.35,
+          "redundancy_penalty": 0.7104946381895085,
+          "temporal_bonus": 0.0,
+          "adjusted_score": 6.639505361810491,
+          "temporal_bin": 6
+        }
+      ],
+      "metrics": {
+        "mean_base_score": 8.041666666666666,
+        "mean_similarity": 0.7700885020521826,
+        "max_similarity": 0.9032870978642131,
+        "pairs_above_085": 11,
+        "temporal_bins_covered": 5,
+        "bin_counts": {
+          "1": 2,
+          "2": 0,
+          "3": 1,
+          "4": 0,
+          "5": 1,
+          "6": 3,
+          "7": 5
+        }
+      }
+    },
+    "P1_proposed": {
+      "method": "P1_proposed",
+      "selection_order": [
+        64,
+        45,
+        3,
+        40,
+        19,
+        27,
+        59,
+        10,
+        53,
+        60,
+        8,
+        51
+      ],
+      "clip_count": 12,
+      "total_duration_sec": 54.0,
+      "clips": [
+        {
+          "shot_id": 3,
+          "start_sec": 32.792,
+          "end_sec": 38.728,
+          "duration_sec": 5.936,
+          "source_start_sec": 25.92,
+          "source_end_sec": 45.6
+        },
+        {
+          "shot_id": 8,
+          "start_sec": 74.16,
+          "end_sec": 77.52,
+          "duration_sec": 3.36,
+          "source_start_sec": 74.16,
+          "source_end_sec": 77.52
+        },
+        {
+          "shot_id": 10,
+          "start_sec": 96.152,
+          "end_sec": 102.088,
+          "duration_sec": 5.936,
+          "source_start_sec": 81.6,
+          "source_end_sec": 116.64
+        },
+        {
+          "shot_id": 19,
+          "start_sec": 161.692,
+          "end_sec": 167.628,
+          "duration_sec": 5.936,
+          "source_start_sec": 161.52,
+          "source_end_sec": 167.8
+        },
+        {
+          "shot_id": 27,
+          "start_sec": 227.52,
+          "end_sec": 230.4,
+          "duration_sec": 2.88,
+          "source_start_sec": 227.52,
+          "source_end_sec": 230.4
+        },
+        {
+          "shot_id": 40,
+          "start_sec": 317.912,
+          "end_sec": 323.848,
+          "duration_sec": 5.936,
+          "source_start_sec": 317.76,
+          "source_end_sec": 324.0
+        },
+        {
+          "shot_id": 45,
+          "start_sec": 339.84,
+          "end_sec": 344.4,
+          "duration_sec": 4.56,
+          "source_start_sec": 339.84,
+          "source_end_sec": 344.4
+        },
+        {
+          "shot_id": 51,
+          "start_sec": 388.952,
+          "end_sec": 394.888,
+          "duration_sec": 5.936,
+          "source_start_sec": 384.24,
+          "source_end_sec": 399.6
+        },
+        {
+          "shot_id": 53,
+          "start_sec": 404.88,
+          "end_sec": 407.28,
+          "duration_sec": 2.4,
+          "source_start_sec": 404.88,
+          "source_end_sec": 407.28
+        },
+        {
+          "shot_id": 59,
+          "start_sec": 432.16,
+          "end_sec": 435.12,
+          "duration_sec": 2.96,
+          "source_start_sec": 432.16,
+          "source_end_sec": 435.12
+        },
+        {
+          "shot_id": 60,
+          "start_sec": 435.12,
+          "end_sec": 437.52,
+          "duration_sec": 2.4,
+          "source_start_sec": 435.12,
+          "source_end_sec": 437.52
+        },
+        {
+          "shot_id": 64,
+          "start_sec": 449.52,
+          "end_sec": 455.28,
+          "duration_sec": 5.76,
+          "source_start_sec": 449.52,
+          "source_end_sec": 455.28
+        }
+      ],
+      "trace": [
+        {
+          "shot_id": 64,
+          "base_score": 9.0,
+          "redundancy_penalty": 0.0,
+          "temporal_bonus": 2.0,
+          "adjusted_score": 11.0,
+          "temporal_bin": 7
+        },
+        {
+          "shot_id": 45,
+          "base_score": 8.9,
+          "redundancy_penalty": 0.0,
+          "temporal_bonus": 2.0,
+          "adjusted_score": 10.9,
+          "temporal_bin": 6
+        },
+        {
+          "shot_id": 3,
+          "base_score": 8.15,
+          "redundancy_penalty": 0.0,
+          "temporal_bonus": 2.0,
+          "adjusted_score": 10.15,
+          "temporal_bin": 1
+        },
+        {
+          "shot_id": 40,
+          "base_score": 7.05,
+          "redundancy_penalty": 0.0,
+          "temporal_bonus": 2.0,
+          "adjusted_score": 9.05,
+          "temporal_bin": 5
+        },
+        {
+          "shot_id": 19,
+          "base_score": 6.85,
+          "redundancy_penalty": 0.0,
+          "temporal_bonus": 2.0,
+          "adjusted_score": 8.85,
+          "temporal_bin": 3
+        },
+        {
+          "shot_id": 27,
+          "base_score": 7.05,
+          "redundancy_penalty": 0.36221831594069287,
+          "temporal_bonus": 2.0,
+          "adjusted_score": 8.687781684059306,
+          "temporal_bin": 4
+        },
+        {
+          "shot_id": 59,
+          "base_score": 8.45,
+          "redundancy_penalty": 0.0,
+          "temporal_bonus": 0.0,
+          "adjusted_score": 8.45,
+          "temporal_bin": 7
+        },
+        {
+          "shot_id": 10,
+          "base_score": 6.35,
+          "redundancy_penalty": 0.0,
+          "temporal_bonus": 2.0,
+          "adjusted_score": 8.35,
+          "temporal_bin": 2
+        },
+        {
+          "shot_id": 53,
+          "base_score": 8.25,
+          "redundancy_penalty": 0.0,
+          "temporal_bonus": 0.0,
+          "adjusted_score": 8.25,
+          "temporal_bin": 7
+        },
+        {
+          "shot_id": 60,
+          "base_score": 8.65,
+          "redundancy_penalty": 0.5748670621082056,
+          "temporal_bonus": 0.0,
+          "adjusted_score": 8.075132937891794,
+          "temporal_bin": 7
+        },
+        {
+          "shot_id": 8,
+          "base_score": 7.85,
+          "redundancy_penalty": 0.0,
+          "temporal_bonus": 0.0,
+          "adjusted_score": 7.85,
+          "temporal_bin": 1
+        },
+        {
+          "shot_id": 51,
+          "base_score": 7.75,
+          "redundancy_penalty": 0.5929658233900318,
+          "temporal_bonus": 0.0,
+          "adjusted_score": 7.157034176609968,
+          "temporal_bin": 6
+        }
+      ],
+      "metrics": {
+        "mean_base_score": 7.858333333333332,
+        "mean_similarity": 0.7670839411043429,
+        "max_similarity": 0.8944724367542524,
+        "pairs_above_085": 8,
+        "temporal_bins_covered": 7,
+        "bin_counts": {
+          "1": 2,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "6": 2,
+          "7": 4
+        }
+      }
+    }
+  }
+}

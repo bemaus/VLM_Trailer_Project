@@ -1,0 +1,17 @@
+candidate_time_sec,original_shot_id,original_start_sec,original_end_sec,distance_to_existing_boundary_sec,review_status,notes
+48.6,4,45.6,55.92,3.0,Needs manual review,FFmpeg scene-change candidate; not verified
+84.92,9,81.6,116.64,3.32,Needs manual review,FFmpeg scene-change candidate; not verified
+167.8,18,161.52,178.08,6.28,Needs manual review,FFmpeg scene-change candidate; not verified
+203.56,20,188.88,218.88,14.68,Needs manual review,FFmpeg scene-change candidate; not verified
+205.8,20,188.88,218.88,13.08,Needs manual review,FFmpeg scene-change candidate; not verified
+214.08,20,188.88,218.88,4.8,Needs manual review,FFmpeg scene-change candidate; not verified
+227.52,21,218.88,230.4,2.88,Needs manual review,FFmpeg scene-change candidate; not verified
+267.32,25,263.28,273.12,4.04,Needs manual review,FFmpeg scene-change candidate; not verified
+281.08,27,277.44,290.4,3.64,Needs manual review,FFmpeg scene-change candidate; not verified
+284.92,27,277.44,290.4,5.48,Needs manual review,FFmpeg scene-change candidate; not verified
+308.92,28,290.4,313.68,4.76,Needs manual review,FFmpeg scene-change candidate; not verified
+327.96,31,324.0,334.8,3.96,Needs manual review,FFmpeg scene-change candidate; not verified
+331.8,31,324.0,334.8,3.0,Needs manual review,FFmpeg scene-change candidate; not verified
+376.12,37,373.92,384.24,2.2,Needs manual review,FFmpeg scene-change candidate; not verified
+426.6,44,423.84,435.12,2.76,Needs manual review,FFmpeg scene-change candidate; not verified
+432.16,44,423.84,435.12,2.96,Needs manual review,FFmpeg scene-change candidate; not verified

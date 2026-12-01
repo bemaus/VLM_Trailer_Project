@@ -1,0 +1,72 @@
+provisional_shot_id,start_sec,end_sec,duration_sec,midpoint_sec,source_shot_id,caption_status,review_status
+1,0.0,4.08,4.08,2.04,1,Original caption may be reused after review,Provisional; not manually verified
+2,4.08,25.92,21.84,15.0,2,Original caption may be reused after review,Provisional; not manually verified
+3,25.92,45.6,19.68,35.76,3,Original caption may be reused after review,Provisional; not manually verified
+4,45.6,48.6,3.0,47.1,4,Requires new caption,Provisional; not manually verified
+5,48.6,55.92,7.32,52.26,4,Requires new caption,Provisional; not manually verified
+6,55.92,63.84,7.92,59.88,5,Original caption may be reused after review,Provisional; not manually verified
+7,63.84,74.16,10.32,69.0,6,Original caption may be reused after review,Provisional; not manually verified
+8,74.16,77.52,3.36,75.84,7,Original caption may be reused after review,Provisional; not manually verified
+9,77.52,81.6,4.08,79.56,8,Original caption may be reused after review,Provisional; not manually verified
+10,81.6,116.64,35.04,99.12,9,Original caption may be reused after review,Provisional; not manually verified
+11,116.64,126.72,10.08,121.68,10,Original caption may be reused after review,Provisional; not manually verified
+12,126.72,130.56,3.84,128.64,11,Original caption may be reused after review,Provisional; not manually verified
+13,130.56,135.6,5.04,133.08,12,Original caption may be reused after review,Provisional; not manually verified
+14,135.6,141.12,5.52,138.36,13,Original caption may be reused after review,Provisional; not manually verified
+15,141.12,144.48,3.36,142.8,14,Original caption may be reused after review,Provisional; not manually verified
+16,144.48,150.72,6.24,147.6,15,Original caption may be reused after review,Provisional; not manually verified
+17,150.72,155.76,5.04,153.24,16,Original caption may be reused after review,Provisional; not manually verified
+18,155.76,161.52,5.76,158.64,17,Original caption may be reused after review,Provisional; not manually verified
+19,161.52,167.8,6.28,164.66,18,Requires new caption,Provisional; not manually verified
+20,167.8,178.08,10.28,172.94,18,Requires new caption,Provisional; not manually verified
+21,178.08,188.88,10.8,183.48,19,Original caption may be reused after review,Provisional; not manually verified
+22,188.88,203.56,14.68,196.22,20,Requires new caption,Provisional; not manually verified
+23,203.56,205.8,2.24,204.68,20,Requires new caption,Provisional; not manually verified
+24,205.8,214.08,8.28,209.94,20,Requires new caption,Provisional; not manually verified
+25,214.08,218.88,4.8,216.48,20,Requires new caption,Provisional; not manually verified
+26,218.88,227.52,8.64,223.2,21,Requires new caption,Provisional; not manually verified
+27,227.52,230.4,2.88,228.96,21,Requires new caption,Provisional; not manually verified
+28,230.4,245.76,15.36,238.08,22,Original caption may be reused after review,Provisional; not manually verified
+29,245.76,253.92,8.16,249.84,23,Original caption may be reused after review,Provisional; not manually verified
+30,253.92,263.28,9.36,258.6,24,Original caption may be reused after review,Provisional; not manually verified
+31,263.28,267.32,4.04,265.3,25,Requires new caption,Provisional; not manually verified
+32,267.32,273.12,5.8,270.22,25,Requires new caption,Provisional; not manually verified
+33,273.12,277.44,4.32,275.28,26,Original caption may be reused after review,Provisional; not manually verified
+34,277.44,281.08,3.64,279.26,27,Requires new caption,Provisional; not manually verified
+35,281.08,284.92,3.84,283.0,27,Requires new caption,Provisional; not manually verified
+36,284.92,290.4,5.48,287.66,27,Requires new caption,Provisional; not manually verified
+37,290.4,308.92,18.52,299.66,28,Requires new caption,Provisional; not manually verified
+38,308.92,313.68,4.76,311.3,28,Requires new caption,Provisional; not manually verified
+39,313.68,317.76,4.08,315.72,29,Original caption may be reused after review,Provisional; not manually verified
+40,317.76,324.0,6.24,320.88,30,Original caption may be reused after review,Provisional; not manually verified
+41,324.0,327.96,3.96,325.98,31,Requires new caption,Provisional; not manually verified
+42,327.96,331.8,3.84,329.88,31,Requires new caption,Provisional; not manually verified
+43,331.8,334.8,3.0,333.3,31,Requires new caption,Provisional; not manually verified
+44,334.8,339.84,5.04,337.32,32,Original caption may be reused after review,Provisional; not manually verified
+45,339.84,344.4,4.56,342.12,33,Original caption may be reused after review,Provisional; not manually verified
+46,344.4,346.56,2.16,345.48,34,Original caption may be reused after review,Provisional; not manually verified
+47,346.56,350.88,4.32,348.72,35,Original caption may be reused after review,Provisional; not manually verified
+48,350.88,373.92,23.04,362.4,36,Original caption may be reused after review,Provisional; not manually verified
+49,373.92,376.12,2.2,375.02,37,Requires new caption,Provisional; not manually verified
+50,376.12,384.24,8.12,380.18,37,Requires new caption,Provisional; not manually verified
+51,384.24,399.6,15.36,391.92,38,Original caption may be reused after review,Provisional; not manually verified
+52,399.6,404.88,5.28,402.24,39,Original caption may be reused after review,Provisional; not manually verified
+53,404.88,407.28,2.4,406.08,40,Original caption may be reused after review,Provisional; not manually verified
+54,407.28,412.8,5.52,410.04,41,Original caption may be reused after review,Provisional; not manually verified
+55,412.8,418.56,5.76,415.68,42,Original caption may be reused after review,Provisional; not manually verified
+56,418.56,423.84,5.28,421.2,43,Original caption may be reused after review,Provisional; not manually verified
+57,423.84,426.6,2.76,425.22,44,Requires new caption,Provisional; not manually verified
+58,426.6,432.16,5.56,429.38,44,Requires new caption,Provisional; not manually verified
+59,432.16,435.12,2.96,433.64,44,Requires new caption,Provisional; not manually verified
+60,435.12,437.52,2.4,436.32,45,Original caption may be reused after review,Provisional; not manually verified
+61,437.52,443.52,6.0,440.52,46,Original caption may be reused after review,Provisional; not manually verified
+62,443.52,446.88,3.36,445.2,47,Original caption may be reused after review,Provisional; not manually verified
+63,446.88,449.52,2.64,448.2,48,Original caption may be reused after review,Provisional; not manually verified
+64,449.52,455.28,5.76,452.4,49,Original caption may be reused after review,Provisional; not manually verified
+65,455.28,458.16,2.88,456.72,50,Original caption may be reused after review,Provisional; not manually verified
+66,458.16,460.56,2.4,459.36,51,Original caption may be reused after review,Provisional; not manually verified
+67,460.56,466.08,5.52,463.32,52,Original caption may be reused after review,Provisional; not manually verified
+68,466.08,476.4,10.32,471.24,53,Original caption may be reused after review,Provisional; not manually verified
+69,476.4,480.24,3.84,478.32,54,Original caption may be reused after review,Provisional; not manually verified
+70,480.24,490.8,10.56,485.52,55,Original caption may be reused after review,Provisional; not manually verified
+71,490.8,496.36,5.56,493.58,56,Original caption may be reused after review,Provisional; not manually verified

@@ -1,0 +1,327 @@
+{
+  "version": 3,
+  "method": "temporally_constrained_reconciliation",
+  "model": "qwen2.5:7b",
+  "dataset_sha256": "44097873edb07b16ad23cab9761f5328c65236ca51bc4382b61260e035d005fe",
+  "local_events_sha256": "9c5a2388ac2c571e68575447da74b71e7abd8a227f0b48b3035867c0330e352f",
+  "inventory_coverage_percent": 100.0,
+  "event_evidence_coverage_percent": 57.35,
+  "uncited_shot_ids": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    16,
+    17,
+    18,
+    29,
+    30,
+    31,
+    32,
+    36,
+    37,
+    39,
+    40,
+    41,
+    43,
+    46,
+    47,
+    49,
+    54,
+    55,
+    56,
+    57,
+    59,
+    65,
+    66,
+    67
+  ],
+  "total_events": 30,
+  "total_attempts": 10,
+  "failed_attempts": 4,
+  "prompt_tokens": 16812,
+  "generated_tokens": 4980,
+  "reconciliation_wall_seconds": 202.862,
+  "reused_local_extraction_wall_seconds": 279.772,
+  "semantic_review_status": "pending",
+  "accepted_for_downstream_use": false,
+  "revision": "3.1",
+  "recovery_records": [
+    {
+      "chronology_normalized": false,
+      "original_event_order": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "normalized_event_order": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "duplicates_removed": 0,
+      "evidence_coverage_percent": 50.0,
+      "batch_id": 1,
+      "source_attempt": 1,
+      "raw_sha256": "ee2577995845a833aa0c549f29473913b7b4574e70c534398afafe23ae6acd72",
+      "original_validation_status": "passed",
+      "additional_inference_requests": 0
+    },
+    {
+      "chronology_normalized": false,
+      "original_event_order": [
+        13,
+        19,
+        21
+      ],
+      "normalized_event_order": [
+        13,
+        19,
+        21
+      ],
+      "duplicates_removed": 0,
+      "evidence_coverage_percent": 70.0,
+      "batch_id": 2,
+      "source_attempt": 1,
+      "raw_sha256": "2e8a6dfa24777c2a585bbd5a7fffc59df35476fe5af43b6f2def6bac0f8369e1",
+      "original_validation_status": "passed",
+      "additional_inference_requests": 0
+    },
+    {
+      "chronology_normalized": true,
+      "original_event_order": [
+        23,
+        25,
+        27,
+        24,
+        26
+      ],
+      "normalized_event_order": [
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "duplicates_removed": 0,
+      "evidence_coverage_percent": 60.0,
+      "batch_id": 3,
+      "source_attempt": 1,
+      "raw_sha256": "d42050b1a017e12e94a8655f9e5b01623785ba06ee1e355c35f4bc73f2c017bd",
+      "original_validation_status": "failed",
+      "additional_inference_requests": 0
+    }
+  ]
+}
+
+=================================================================
+SEGMENT 1: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+The setup and initial moments of the race are depicted, including the race venue, the participants' preparations, and the official start.
+Establishing the setting and the participants for the race.
+V3_B01_E01 | introduction
+A decorated outdoor race venue displays a BIG RACE TORTOISE VS HARE banner above a crowd of animals.
+Interpretation: This shot sets the stage for the race, indicating it is a significant event with a large audience.
+  Shot 3: A decorated outdoor race venue displays a BIG RACE TORTOISE VS HARE banner above a crowd of animals.
+V3_B01_E02 | character_development
+The hare gestures exuberantly in front of a cheering crowd and a MAX HARE training-quarters sign.
+Interpretation: The hare is excited and confident, possibly showing off to the crowd.
+  Shot 4: The hare gestures exuberantly in front of a cheering crowd and a MAX HARE training-quarters sign.
+V3_B01_E03 | character_development
+The hare, wearing a blue robe, raises his gloved hands near a tree.
+Interpretation: The hare is likely preparing for the race, possibly adjusting his robe or gloves.
+  Shot 5: The hare, wearing a blue robe, raises his gloved hands near a tree.
+V3_B01_E04 | character_development
+Two skunks watch from a wooden fence among other animal spectators.
+Interpretation: The skunks are part of the audience, observing the preparations.
+  Shot 6: Two skunks watch from a wooden fence among other animal spectators.
+V3_B01_E05 | character_development
+The tortoise, wearing a red cap and scarf, raises one arm beside a sign and flowers.
+Interpretation: The tortoise is also preparing for the race, possibly adjusting his attire.
+  Shot 7: The tortoise, wearing a red cap and scarf, raises one arm beside a sign and flowers.
+Uncited captions:
+  Shot 8: The hare opens his blue robe near the starting area, smiling broadly.
+  Shot 9: A blue robe with yellow trim hangs from a tree branch beside small animal spectators.
+  Shot 10: The hare smiles and raises a thumb while facing the tortoise on the racecourse.
+  Shot 11: A raccoon-like race official in a red vest and green hat holds a starter pistol near an OFFICIAL STARTER sign.
+  Shot 12: The tortoise and hare crouch near the white starting line on a dirt road.
+Uncertainties: ['Shot 9 is not directly related to the main race setup and is more of a background detail.', "Shot 10 is a repetition of the hare's actions and does not add new information.", 'Shot 11 introduces the race official but does not directly impact the main race setup.']
+
+=================================================================
+SEGMENT 2: [13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+This segment captures the official start of the race and the initial movements of the tortoise and hare.
+Establishes the start of the race and introduces the initial actions of the main characters.
+V3_B02_E01 | introduction
+The race official examines a starter pistol beside the OFFICIAL STARTER sign, and the tortoise’s green shell appears near the starting line on a winding dirt road. The race official then holds a starter pistol overhead, signaling the start of the race.
+Interpretation: This event marks the official start of the race, setting the stage for the competition between the hare and the tortoise.
+  Shot 13: The race official examines a starter pistol beside the OFFICIAL STARTER sign.
+  Shot 14: The tortoise’s green shell appears near the starting line on a winding dirt road.
+  Shot 15: The race official holds a starter pistol overhead.
+V3_B02_E02 | setup
+The hare rushes past a tree and colorful flowers on the racecourse, while the tortoise moves away from the starting line with one leg raised and travels on a small wheeled contraption.
+Interpretation: This event shows the hare's initial burst of speed and the tortoise's more deliberate start, using a wheeled contraption.
+  Shot 19: The hare rushes past a tree and colorful flowers on the racecourse.
+  Shot 20: The tortoise travels on a small wheeled contraption along a dirt path near a tree.
+V3_B02_E03 | transition
+The hare reclines against a tree with his feet raised, while the tortoise stands beside him near a tree.
+Interpretation: This event captures a moment of rest for the hare and the tortoise's continued movement, indicating the early stages of the race.
+  Shot 21: The hare reclines against a tree with his feet raised.
+  Shot 22: The tortoise stands beside the reclining hare near a tree.
+Uncited captions:
+  Shot 16: The tortoise moves away from the starting line with one leg raised.
+  Shot 17: A blurred figure passes through a wooded area with disturbed foliage along the path.
+  Shot 18: A yellow bird flaps near a wooden fence as feathers scatter around it.
+Uncertainties: ["The exact timing and sequence of the hare's actions in shot 21 and 22 are not clearly defined in the provided captions."]
+
+=================================================================
+SEGMENT 3: [23, 24, 25, 26, 27, 28, 29, 30, 31, 32]
+In this segment, the hare and tortoise continue their race, with the hare taking a brief break and the tortoise moving along the racecourse. The segment also introduces a subplot involving small white rabbits.
+This segment provides a transition in the main race narrative and introduces a secondary subplot.
+V3_B03_E01 | character_development
+The hare sits against a tree, shielding his face with his hands.
+Interpretation: The hare might be resting or trying to avoid something, possibly a dust cloud or a bird.
+  Shot 23: The hare sits against a tree, shielding his face with his hands.
+V3_B03_E02 | character_development
+The tortoise walks along the racecourse near a tree stump.
+Interpretation: The tortoise is steadily moving forward, maintaining his pace.
+  Shot 24: The tortoise walks along the racecourse near a tree stump.
+V3_B03_E03 | character_development
+The hare stands laughing with his hands on his hips near a tree.
+Interpretation: The hare is in a good mood, likely feeling confident in his lead.
+  Shot 25: The hare stands laughing with his hands on his hips near a tree.
+V3_B03_E04 | character_development
+The tortoise moves along a dirt path past red mushrooms and greenery.
+Interpretation: The tortoise is continuing his journey, navigating through the racecourse.
+  Shot 26: The tortoise moves along a dirt path past red mushrooms and greenery.
+  Shot 28: The tortoise’s green shell rests low to the ground while his red cap appears above it.
+V3_B03_E05 | character_development
+The hare smiles and points while standing beside a tree and flowers.
+Interpretation: The hare is likely signaling to someone or something, possibly a spectator or a camera.
+  Shot 27: The hare smiles and points while standing beside a tree and flowers.
+Uncited captions:
+  Shot 29: Four small white rabbits in colorful dresses sit together on a stone wall near a wooden gate.
+  Shot 30: The hare stands upright beside a stone wall and flowers, one hand raised near his head.
+  Shot 31: The hare approaches four white rabbits sitting on a stone wall.
+  Shot 32: Four white rabbits wearing purple, orange, blue, and yellow dresses sit on a stone wall.
+Uncertainties: ["The exact reason for the hare's initial sitting and subsequent standing and laughing is not fully clear from the captions.", 'The significance of the small white rabbits is not explicitly stated, but they seem to be part of a subplot.']
+
+=================================================================
+SEGMENT 4: [33, 34, 35, 36, 37, 38, 39, 40, 41, 42]
+In this segment, the hare is seen in various interactions, primarily with the white rabbits and the tortoise, and also preparing for a potential activity.
+This segment serves to show the hare's interactions with other characters and set up potential future events.
+V3_B04_E01 | conflict
+The hare stands beside a stone wall with his arms folded and a tense expression.
+Interpretation: The hare is likely feeling anxious or stressed about an upcoming event, possibly related to the race or a potential competition with the white rabbits.
+  Shot 33: The hare stands beside a stone wall with his arms folded and a tense expression.
+V3_B04_E02 | comic_relief
+Four white rabbits sit side by side on a stone wall, facing left.
+Interpretation: The rabbits are likely waiting or observing something, possibly related to the hare's tension or an upcoming event.
+  Shot 34: Four white rabbits sit side by side on a stone wall, facing left.
+V3_B04_E03 | setup
+The hare stands near the tortoise and four white rabbits beside a GIRLS SCHOOL sign.
+Interpretation: The hare is in close proximity to the tortoise and the rabbits, possibly indicating a potential interaction or competition.
+  Shot 35: The hare stands near the tortoise and four white rabbits beside a GIRLS SCHOOL sign.
+V3_B04_E04 | transition
+The hare smiles with his hands on his hips beside a stone wall.
+Interpretation: The hare appears to be in a more relaxed or confident state, possibly after a brief moment of tension.
+  Shot 38: The hare stands smiling beside four smaller rabbits seated on a stone wall.
+V3_B04_E05 | setup
+The hare points toward the distance while standing beside a bow and arrows on the ground.
+Interpretation: The hare is likely preparing for a potential activity, possibly a competition or a game involving the bow and arrows.
+  Shot 42: The hare points toward the distance while standing beside a bow and arrows on the ground.
+Uncited captions:
+  Shot 36: Four white rabbits sit together on a stone wall with their hands raised near their faces.
+  Shot 37: The tortoise sits beside a tree stump and flowers on the racecourse.
+  Shot 39: A white rabbit in a purple dress sits on a stone wall with her hands together.
+  Shot 40: The hare smiles with his hands on his hips beside a stone wall.
+  Shot 41: Four white rabbits appear in a blurred sequence near the GIRLS SCHOOL sign as leaves scatter.
+Uncertainties: ['Shot 36 is not included as it is not part of the target segment.', 'Shot 37 is not included as it is not part of the target segment.']
+
+=================================================================
+SEGMENT 5: [43, 44, 45, 46, 47, 48, 49, 50, 51, 52]
+In this segment, the hare engages in various activities, including archery and tennis-like gameplay, before running and laughing in a grassy setting.
+These shots depict the hare's diversions and preparations, highlighting his competitive spirit and activities away from the main race.
+V3_B05_E01 | resolution
+The hare draws a bow and aims an arrow toward the left side of the frame, then poses beside a round target with an apple balanced on his head. He then holds dark objects in his hands beneath an apple tree near the target.
+Interpretation: The hare is preparing for an archery activity, possibly a diversion from the main race.
+  Shot 44: The hare draws a bow and aims an arrow toward the left side of the frame.
+  Shot 45: The hare poses beside a round target with an apple balanced on his head.
+  Shot 48: The hare holds dark objects in his hands beneath an apple tree near a target.
+V3_B05_E02 | resolution
+The hare runs with one knee raised and an outstretched arm across a grassy setting. He then laughs with his head tilted back beside a racket on the ground and a marked court.
+Interpretation: The hare is engaged in a tennis-like activity, further showcasing his competitive spirit and diversions.
+  Shot 50: The hare runs with one knee raised and an outstretched arm across a grassy setting.
+  Shot 51: The hare laughs with his head tilted back beside a racket on the ground and a marked court.
+V3_B05_E03 | resolution
+The hare bends low beside a marked court, holding a racket-like object.
+Interpretation: The hare is preparing to play tennis or a similar game, indicating his readiness for various forms of competition.
+  Shot 52: The hare bends low beside a marked court, holding a racket-like object.
+Uncited captions:
+  Shot 43: Four white rabbits sit together on a stone wall beside a wooden bench.
+  Shot 46: Four white rabbits in colorful dresses react while seated along a stone wall.
+  Shot 47: A white rabbit in a blue dress holds her hands near her face.
+  Shot 49: The hare bends forward and raises a dark glove-like object beside a small table.
+Uncertainties: ['The exact nature of the dark objects held by the hare in shot 48 is unclear without additional context.']
+
+=================================================================
+SEGMENT 6: [53, 54, 55, 56, 57, 58, 59, 60, 61, 62]
+In this segment, the hare transitions from running with a racket to crouching beside a tennis net, while the tortoise continues to run along the dirt road.
+This segment bridges the hare's transition to a new race format and the tortoise's persistent effort in the traditional race.
+V3_B06_E01 | setup
+The hare runs while holding a racket, with sweeping motion lines behind him, indicating his readiness for the tennis-style court race.
+Interpretation: This event shows the hare preparing for a new phase of the race, likely tennis.
+  Shot 53: The hare runs while holding a racket, with sweeping motion lines behind him.
+V3_B06_E02 | transition
+The hare crouches beside a tennis net on a marked court, while the tortoise runs along the dirt road with his shell on his back and dust behind him.
+Interpretation: The hare is now in a tennis-style court, while the tortoise continues his traditional race.
+  Shot 58: The hare crouches beside a tennis net on a marked court.
+  Shot 60: The tortoise runs along the dirt road with his shell on his back and dust behind him.
+V3_B06_E03 | transition
+The hare stands beside a tennis net with both arms extended, while the tortoise continues to run.
+Interpretation: The hare is now ready to start the tennis race, while the tortoise persists in his traditional path.
+  Shot 61: The hare stands beside a tennis net with both arms extended.
+V3_B06_E04 | character_development
+The tortoise runs with his red cap and scarf as dust rises behind him, indicating his determination to finish the race.
+Interpretation: Despite the hare's new race format, the tortoise remains focused and determined.
+  Shot 62: The tortoise runs with his red cap and scarf as dust rises behind him.
+Uncited captions:
+  Shot 54: An empty marked court and the adjacent grassy landscape are visible.
+  Shot 55: Four white rabbits sit on a stone wall, with the rabbit in yellow standing at the right.
+  Shot 56: An empty tennis-style court with a net fills the frame.
+  Shot 57: Four white rabbits react animatedly beside a stone wall.
+  Shot 59: A crowd of animals gathers beneath a FINISH banner beside a checkered flag.
+Uncertainties: ['The exact nature of the transition between the dirt road and the tennis court is not fully clear from the given shots.']
+
+=================================================================
+SEGMENT 7: [63, 64, 65, 66, 67, 68, 69, 70]
+In this segment, the hare and tortoise are in the final stretch of the race, with the hare sprinting with exaggerated motion lines and dust, while the tortoise is seen leaping forward. The hare's tumble and the tortoise's victory are highlighted, followed by the celebration of the woodland animals.
+This segment focuses on the climax of the race, showcasing the hare's desperate sprint and the tortoise's unexpected victory, leading to the celebration of the woodland animals.
+V3_B07_E01 | climax
+The hare sprints along the racecourse with exaggerated motion lines and dust.
+Interpretation: This shot captures the hare's intense effort in the final stretch of the race, with motion lines and dust emphasizing his speed and determination.
+  Shot 63: The hare sprints along the racecourse with exaggerated motion lines and dust.
+V3_B07_E02 | climax
+The tortoise leaps forward above the racecourse with his limbs extended.
+Interpretation: This shot shows the tortoise's steady progress, contrasting with the hare's frantic sprint, highlighting the tortoise's methodical approach to the race.
+  Shot 64: The tortoise leaps forward above the racecourse with his limbs extended.
+V3_B07_E03 | climax
+The hare tumbles headfirst into a patch of dirt while the tortoise moves nearby.
+Interpretation: This shot depicts the hare's fall, which is a pivotal moment in the race, leading to the tortoise's victory.
+  Shot 68: The hare tumbles headfirst into a patch of dirt while the tortoise moves nearby.
+V3_B07_E04 | resolution
+The tortoise is lifted above a crowd of celebrating animal spectators.
+Interpretation: This shot captures the tortoise's victory, with the crowd's celebration emphasizing the surprise and joy of the outcome.
+  Shot 69: The tortoise is lifted above a crowd of celebrating animal spectators.
+V3_B07_E05 | resolution
+The tortoise is raised above a crowd of woodland animals in a celebratory scene.
+Interpretation: This shot further emphasizes the tortoise's victory, with the woodland animals celebrating his win, reinforcing the moral of the story.
+  Shot 70: The tortoise is raised above a crowd of woodland animals in a celebratory scene.
+Uncited captions:
+  Shot 65: A crowd gathers beneath a large FINISH banner with a checkered flag in the foreground.
+  Shot 66: The hare runs at high speed, kicking up a cloud of dust.
+  Shot 67: The hare bounds through the air with dust and speed lines behind him.
+Uncertainties: ['Shot 65 is not included in the events as it is a duplicate of shot 69, which is already included.']

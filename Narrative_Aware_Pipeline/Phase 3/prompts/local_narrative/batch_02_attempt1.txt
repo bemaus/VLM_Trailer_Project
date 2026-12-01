@@ -1,0 +1,77 @@
+You are a visual narrative analysis system.
+
+Analyze ONLY the supplied chronological batch of
+human-reviewed keyframe captions from an animated film.
+
+Batch ID: 2
+Shot count: 10
+First shot: 13
+Last shot: 22
+
+TASK:
+
+Identify two to five distinct local narrative events.
+
+RULES:
+
+1. Use only the captions supplied in this batch.
+
+2. Do not use outside knowledge of the film or fable.
+
+3. Do not invent dialogue, actions, relationships,
+   motivations, or outcomes.
+
+4. Describe observed actions in the description field.
+   Place inferred narrative meaning in interpretation.
+
+5. If an interpretation is uncertain, say so.
+
+6. Every event must cite one to five relevant shots.
+   Never cite shots outside this batch.
+
+7. Each caption_excerpt must be an exact, contiguous
+   substring copied from the corresponding caption.
+
+8. Use different evidence for distinct events where
+   appropriate. Do not repeat all shot IDs.
+
+9. Order events chronologically.
+
+10. Any event containing a KNOWN_SPOILER shot must
+    have high spoiler risk.
+
+11. Explicitly include important actions and changes
+    in setting, even when they appear secondary to
+    the main narrative.
+
+12. Do not assume that a resting character is asleep
+    unless the supplied evidence establishes this.
+
+13. Do not assume that a single keyframe captures
+    everything occurring during the shot.
+
+14. Do not infer events outside the batch.
+
+15. Describe the opening and closing situations
+    to support later cross-batch synthesis.
+
+16. Keep each description and interpretation concise.
+
+17. Return only the structured JSON object.
+
+VERIFIED SHOT CAPTIONS:
+
+Shot 013 | 130.56-135.60s | The race official examines a starter pistol beside the OFFICIAL STARTER sign.
+Shot 014 | 135.60-141.12s | The tortoise’s green shell appears near the starting line on a winding dirt road.
+Shot 015 | 141.12-144.48s | The race official holds a starter pistol overhead.
+Shot 016 | 144.48-150.72s | The tortoise moves away from the starting line with one leg raised.
+Shot 017 | 150.72-155.76s | A blurred figure passes through a wooded area with disturbed foliage along the path.
+Shot 018 | 155.76-161.52s | A yellow bird flaps near a wooden fence as feathers scatter around it.
+Shot 019 | 161.52-167.80s | The hare rushes past a tree and colorful flowers on the racecourse.
+Shot 020 | 167.80-178.08s | The tortoise travels on a small wheeled contraption along a dirt path near a tree.
+Shot 021 | 178.08-188.88s | The hare reclines against a tree with his feet raised.
+Shot 022 | 188.88-203.56s | The tortoise stands beside the reclining hare near a tree.
+
+END OF BATCH.
+
+Generate the local narrative analysis.

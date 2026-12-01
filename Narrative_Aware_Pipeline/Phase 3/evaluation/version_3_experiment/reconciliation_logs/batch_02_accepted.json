@@ -1,0 +1,204 @@
+{
+  "segment_summary": "This segment captures the official start of the race and the initial movements of the tortoise and hare.",
+  "global_narrative_function": "Establishes the start of the race and introduces the initial actions of the main characters.",
+  "events": [
+    {
+      "description": "The race official examines a starter pistol beside the OFFICIAL STARTER sign, and the tortoise’s green shell appears near the starting line on a winding dirt road. The race official then holds a starter pistol overhead, signaling the start of the race.",
+      "interpretation": "This event marks the official start of the race, setting the stage for the competition between the hare and the tortoise.",
+      "narrative_role": "introduction",
+      "supporting_shot_ids": [
+        13,
+        14,
+        15
+      ],
+      "event_id": "V3_B02_E01",
+      "evidence": [
+        {
+          "shot_id": 13,
+          "start_sec": 130.56,
+          "end_sec": 135.6,
+          "verified_caption": "The race official examines a starter pistol beside the OFFICIAL STARTER sign.",
+          "spoiler_sensitive": false
+        },
+        {
+          "shot_id": 14,
+          "start_sec": 135.6,
+          "end_sec": 141.12,
+          "verified_caption": "The tortoise’s green shell appears near the starting line on a winding dirt road.",
+          "spoiler_sensitive": false
+        },
+        {
+          "shot_id": 15,
+          "start_sec": 141.12,
+          "end_sec": 144.48,
+          "verified_caption": "The race official holds a starter pistol overhead.",
+          "spoiler_sensitive": false
+        }
+      ],
+      "known_spoiler_shot_ids": [],
+      "overlapping_local_event_ids": [
+        "B02_E01"
+      ]
+    },
+    {
+      "description": "The hare rushes past a tree and colorful flowers on the racecourse, while the tortoise moves away from the starting line with one leg raised and travels on a small wheeled contraption.",
+      "interpretation": "This event shows the hare's initial burst of speed and the tortoise's more deliberate start, using a wheeled contraption.",
+      "narrative_role": "setup",
+      "supporting_shot_ids": [
+        19,
+        20
+      ],
+      "event_id": "V3_B02_E02",
+      "evidence": [
+        {
+          "shot_id": 19,
+          "start_sec": 161.52,
+          "end_sec": 167.8,
+          "verified_caption": "The hare rushes past a tree and colorful flowers on the racecourse.",
+          "spoiler_sensitive": false
+        },
+        {
+          "shot_id": 20,
+          "start_sec": 167.8,
+          "end_sec": 178.08,
+          "verified_caption": "The tortoise travels on a small wheeled contraption along a dirt path near a tree.",
+          "spoiler_sensitive": false
+        }
+      ],
+      "known_spoiler_shot_ids": [],
+      "overlapping_local_event_ids": [
+        "B02_E02"
+      ]
+    },
+    {
+      "description": "The hare reclines against a tree with his feet raised, while the tortoise stands beside him near a tree.",
+      "interpretation": "This event captures a moment of rest for the hare and the tortoise's continued movement, indicating the early stages of the race.",
+      "narrative_role": "transition",
+      "supporting_shot_ids": [
+        21,
+        22
+      ],
+      "event_id": "V3_B02_E03",
+      "evidence": [
+        {
+          "shot_id": 21,
+          "start_sec": 178.08,
+          "end_sec": 188.88,
+          "verified_caption": "The hare reclines against a tree with his feet raised.",
+          "spoiler_sensitive": false
+        },
+        {
+          "shot_id": 22,
+          "start_sec": 188.88,
+          "end_sec": 203.56,
+          "verified_caption": "The tortoise stands beside the reclining hare near a tree.",
+          "spoiler_sensitive": false
+        }
+      ],
+      "known_spoiler_shot_ids": [],
+      "overlapping_local_event_ids": [
+        "B02_E03"
+      ]
+    }
+  ],
+  "uncertainties": [
+    "The exact timing and sequence of the hare's actions in shot 21 and 22 are not clearly defined in the provided captions."
+  ],
+  "batch_id": 2,
+  "shot_ids": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+  ],
+  "source_inventory": [
+    {
+      "shot_id": 13,
+      "start_sec": 130.56,
+      "end_sec": 135.6,
+      "verified_caption": "The race official examines a starter pistol beside the OFFICIAL STARTER sign.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 14,
+      "start_sec": 135.6,
+      "end_sec": 141.12,
+      "verified_caption": "The tortoise’s green shell appears near the starting line on a winding dirt road.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 15,
+      "start_sec": 141.12,
+      "end_sec": 144.48,
+      "verified_caption": "The race official holds a starter pistol overhead.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 16,
+      "start_sec": 144.48,
+      "end_sec": 150.72,
+      "verified_caption": "The tortoise moves away from the starting line with one leg raised.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 17,
+      "start_sec": 150.72,
+      "end_sec": 155.76,
+      "verified_caption": "A blurred figure passes through a wooded area with disturbed foliage along the path.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 18,
+      "start_sec": 155.76,
+      "end_sec": 161.52,
+      "verified_caption": "A yellow bird flaps near a wooden fence as feathers scatter around it.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 19,
+      "start_sec": 161.52,
+      "end_sec": 167.8,
+      "verified_caption": "The hare rushes past a tree and colorful flowers on the racecourse.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 20,
+      "start_sec": 167.8,
+      "end_sec": 178.08,
+      "verified_caption": "The tortoise travels on a small wheeled contraption along a dirt path near a tree.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 21,
+      "start_sec": 178.08,
+      "end_sec": 188.88,
+      "verified_caption": "The hare reclines against a tree with his feet raised.",
+      "spoiler_sensitive": false
+    },
+    {
+      "shot_id": 22,
+      "start_sec": 188.88,
+      "end_sec": 203.56,
+      "verified_caption": "The tortoise stands beside the reclining hare near a tree.",
+      "spoiler_sensitive": false
+    }
+  ],
+  "source_local_event_ids": [
+    "B02_E01",
+    "B02_E02",
+    "B02_E03"
+  ],
+  "uncited_shot_ids": [
+    16,
+    17,
+    18
+  ],
+  "evidence_coverage_percent": 70.0,
+  "known_spoiler_shot_ids": []
+}

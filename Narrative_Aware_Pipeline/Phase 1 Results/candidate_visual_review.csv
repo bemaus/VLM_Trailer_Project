@@ -1,0 +1,17 @@
+candidate_time_sec,original_shot_id,original_start_sec,original_end_sec,distance_to_existing_boundary_sec,review_status,visual_evidence,manual_video_verification,include_in_provisional_inventory
+48.6,4,45.6,55.92,3.0,Likely cut — provisional,Abrupt change from wide to tighter Hare framing,Pending,yes
+84.92,9,81.6,116.64,3.32,Likely false positive,Continuous Tortoise/Hare framing; character movement only,Pending,no
+167.8,18,161.52,178.08,6.28,Likely cut — provisional,Hare shot changes to Tortoise with snails,Pending,yes
+203.56,20,188.88,218.88,14.68,Likely cut — provisional,Hare reclining changes to close-up,Pending,yes
+205.8,20,188.88,218.88,13.08,Likely cut — provisional,Hare close-up changes to walking Tortoise,Pending,yes
+214.08,20,188.88,218.88,4.8,Likely cut — provisional,Walking Tortoise changes to Hare,Pending,yes
+227.52,21,218.88,230.4,2.88,Likely cut — provisional,Tortoise walking changes to Hare,Pending,yes
+267.32,25,263.28,273.12,4.04,Likely cut — provisional,Hare and rabbit audience changes to audience close-up,Pending,yes
+281.08,27,277.44,290.4,3.64,Likely cut — provisional,Rabbit audience close-up changes to wide framing,Pending,yes
+284.92,27,277.44,290.4,5.48,Likely cut — provisional,Wide rabbit audience changes to close-up,Pending,yes
+308.92,28,290.4,313.68,4.76,Likely cut — provisional,Landscape changes to Hare and rabbit audience,Pending,yes
+327.96,31,324.0,334.8,3.96,Likely cut — provisional,Rabbit audience changes to race-track scene,Pending,yes
+331.8,31,324.0,334.8,3.0,Likely cut — provisional,Hare race-track scene changes to rabbit audience,Pending,yes
+376.12,37,373.92,384.24,2.2,Likely cut — provisional,Dust cloud changes to fast-moving Hare shot; verify transition frame by frame,Pending,yes
+426.6,44,423.84,435.12,2.76,Likely cut — provisional,Rabbit audience changes to Hare on tennis court,Pending,yes
+432.16,44,423.84,435.12,2.96,Likely cut — provisional,Hare on tennis court changes to finish-line scene,Pending,yes

@@ -1,0 +1,11 @@
+﻿# Preliminary dependencies - not yet fully verified
+torch==2.14.1
+transformers==5.22.2
+numpy
+pandas
+Pillow
+matplotlib
+requests
+scenedetect
+opencv-python
+huggingface-hub

@@ -1,0 +1,77 @@
+You are a visual narrative analysis system.
+
+Analyze ONLY the supplied chronological batch of
+human-reviewed keyframe captions from an animated film.
+
+Batch ID: 5
+Shot count: 10
+First shot: 43
+Last shot: 52
+
+TASK:
+
+Identify two to five distinct local narrative events.
+
+RULES:
+
+1. Use only the captions supplied in this batch.
+
+2. Do not use outside knowledge of the film or fable.
+
+3. Do not invent dialogue, actions, relationships,
+   motivations, or outcomes.
+
+4. Describe observed actions in the description field.
+   Place inferred narrative meaning in interpretation.
+
+5. If an interpretation is uncertain, say so.
+
+6. Every event must cite one to five relevant shots.
+   Never cite shots outside this batch.
+
+7. Each caption_excerpt must be an exact, contiguous
+   substring copied from the corresponding caption.
+
+8. Use different evidence for distinct events where
+   appropriate. Do not repeat all shot IDs.
+
+9. Order events chronologically.
+
+10. Any event containing a KNOWN_SPOILER shot must
+    have high spoiler risk.
+
+11. Explicitly include important actions and changes
+    in setting, even when they appear secondary to
+    the main narrative.
+
+12. Do not assume that a resting character is asleep
+    unless the supplied evidence establishes this.
+
+13. Do not assume that a single keyframe captures
+    everything occurring during the shot.
+
+14. Do not infer events outside the batch.
+
+15. Describe the opening and closing situations
+    to support later cross-batch synthesis.
+
+16. Keep each description and interpretation concise.
+
+17. Return only the structured JSON object.
+
+VERIFIED SHOT CAPTIONS:
+
+Shot 043 | 331.80-334.80s | Four white rabbits sit together on a stone wall beside a wooden bench.
+Shot 044 | 334.80-339.84s | The hare draws a bow and aims an arrow toward the left side of the frame.
+Shot 045 | 339.84-344.40s | The hare poses beside a round target with an apple balanced on his head.
+Shot 046 | 344.40-346.56s | Four white rabbits in colorful dresses react while seated along a stone wall.
+Shot 047 | 346.56-350.88s | A white rabbit in a blue dress holds her hands near her face.
+Shot 048 | 350.88-373.92s | The hare holds dark objects in his hands beneath an apple tree near a target.
+Shot 049 | 373.92-376.12s | The hare bends forward and raises a dark glove-like object beside a small table.
+Shot 050 | 376.12-384.24s | The hare runs with one knee raised and an outstretched arm across a grassy setting.
+Shot 051 | 384.24-399.60s | The hare laughs with his head tilted back beside a racket on the ground and a marked court.
+Shot 052 | 399.60-404.88s | The hare bends low beside a marked court, holding a racket-like object.
+
+END OF BATCH.
+
+Generate the local narrative analysis.

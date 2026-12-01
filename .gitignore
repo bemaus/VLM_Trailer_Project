@@ -1,0 +1,55 @@
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Model caches and checkpoints
+.cache/
+huggingface/
+*.safetensors
+*.gguf
+*.pth
+*.pt
+
+# Video media
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Compressed archives
+*.zip
+*.7z
+*.tar.gz
+
+# Private human evaluation records
+**/private_assignment_key.json
+**/participant_responses/
+**/pilot_packages/
+**/blinded_evaluation_experiment/
+**/human_evaluation_experiment/
+**/human_evaluation/
+**/decoded_responses.csv
+**/paired_differences.csv
+**/overall_preferences.csv
+**/P*_responses.csv
+
+# Temporary files
+~$*
+*.tmp
+

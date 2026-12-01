@@ -1,0 +1,38 @@
+[
+  {
+    "shot_id": 3,
+    "keyframe": "keyframes/shot_003.jpg",
+    "keyframe_sha256": "f0af48c07bc02129bfd046f9a2ce5ee40c42d689a3a8919ebaea14d568b9cfd7",
+    "verified_caption": "A decorated outdoor race venue displays a BIG RACE TORTOISE VS HARE banner above a crowd of animals."
+  },
+  {
+    "shot_id": 44,
+    "keyframe": "keyframes/shot_044.jpg",
+    "keyframe_sha256": "8a9b8fc86c221f4288ad8039aa5542356e62deb4fb78bd69d333a3a99b84a145",
+    "verified_caption": "The hare draws a bow and aims an arrow toward the left side of the frame."
+  },
+  {
+    "shot_id": 53,
+    "keyframe": "keyframes/shot_053.jpg",
+    "keyframe_sha256": "61eea8003bfdb143e63a7ebc48646a897dbdcb57f09c2378a4be88daf5bbf485",
+    "verified_caption": "The hare runs while holding a racket, with sweeping motion lines behind him."
+  },
+  {
+    "shot_id": 59,
+    "keyframe": "keyframes/shot_059.jpg",
+    "keyframe_sha256": "e5ed41495297dbdd013be0ee47ddf9603c51c9551ff9382453d1df56a46db5dd",
+    "verified_caption": "A crowd of animals gathers beneath a FINISH banner beside a checkered flag."
+  },
+  {
+    "shot_id": 63,
+    "keyframe": "keyframes/shot_063.jpg",
+    "keyframe_sha256": "1c03fa3380cc971e612816090dcb9cdf041168ed59f856a0b1e5c284fdfbf9da",
+    "verified_caption": "The hare sprints along the racecourse with exaggerated motion lines and dust."
+  },
+  {
+    "shot_id": 65,
+    "keyframe": "keyframes/shot_065.jpg",
+    "keyframe_sha256": "16da49233c25f52fa6e61bc5b706eb3168b2312258970c68f0e2d59159201ddf",
+    "verified_caption": "A crowd gathers beneath a large FINISH banner with a checkered flag in the foreground."
+  }
+]

@@ -1,0 +1,172 @@
+{
+    "batch_id": 1,
+    "batch_summary": "The batch depicts the setup and initial moments of a race between a hare and a tortoise, with the hare being the more exuberant participant.",
+    "events": [
+        {
+            "event_name": "Race Setup and Hare's Exuberance",
+            "description": "The race is set up in an outdoor venue with a banner and a crowd of animals. The hare, wearing a blue robe, gestures exuberantly and smiles broadly in front of the crowd and a training-quarters sign.",
+            "narrative_role": "introduction",
+            "characters": [
+                "Hare"
+            ],
+            "evidence": [
+                {
+                    "shot_id": 3,
+                    "caption_excerpt": "A decorated outdoor race venue displays a BIG RACE TORTOISE VS HARE banner above a crowd of animals."
+                },
+                {
+                    "shot_id": 4,
+                    "caption_excerpt": "The hare gestures exuberantly in front of a cheering crowd and a MAX HARE training-quarters sign."
+                },
+                {
+                    "shot_id": 8,
+                    "caption_excerpt": "The hare opens his blue robe near the starting area, smiling broadly."
+                }
+            ],
+            "emotional_tone": "excited and confident",
+            "spoiler_risk": "low",
+            "interpretation": "The hare's exuberance suggests he is overconfident in his abilities.",
+            "event_id": "B01_E01",
+            "supporting_shot_ids": [
+                3,
+                4,
+                8
+            ],
+            "evidence_start_sec": 25.92,
+            "evidence_end_sec": 77.52,
+            "contains_known_spoiler": false
+        },
+        {
+            "event_name": "Tortoise's Preparation",
+            "description": "The tortoise, wearing a red cap and scarf, prepares for the race by raising one arm beside a sign and flowers.",
+            "narrative_role": "introduction",
+            "characters": [
+                "Tortoise"
+            ],
+            "evidence": [
+                {
+                    "shot_id": 7,
+                    "caption_excerpt": "The tortoise, wearing a red cap and scarf, raises one arm beside a sign and flowers."
+                }
+            ],
+            "emotional_tone": "calm and prepared",
+            "spoiler_risk": "low",
+            "interpretation": "The tortoise's calm demeanor contrasts with the hare's exuberance.",
+            "event_id": "B01_E02",
+            "supporting_shot_ids": [
+                7
+            ],
+            "evidence_start_sec": 63.84,
+            "evidence_end_sec": 74.16,
+            "contains_known_spoiler": false
+        },
+        {
+            "event_name": "Hare's Final Preparations",
+            "description": "The hare, still in his blue robe, smiles and raises a thumb while facing the tortoise on the racecourse.",
+            "narrative_role": "setup",
+            "characters": [
+                "Hare",
+                "Tortoise"
+            ],
+            "evidence": [
+                {
+                    "shot_id": 10,
+                    "caption_excerpt": "The hare smiles and raises a thumb while facing the tortoise on the racecourse."
+                }
+            ],
+            "emotional_tone": "confident and smug",
+            "spoiler_risk": "low",
+            "interpretation": "The hare's gesture suggests he is ready to win and is confident in his victory.",
+            "event_id": "B01_E03",
+            "supporting_shot_ids": [
+                10
+            ],
+            "evidence_start_sec": 81.6,
+            "evidence_end_sec": 116.64,
+            "contains_known_spoiler": false
+        },
+        {
+            "event_name": "Official's Preparation for Start",
+            "description": "A raccoon-like race official in a red vest and green hat holds a starter pistol near an OFFICIAL STARTER sign.",
+            "narrative_role": "setup",
+            "characters": [
+                "Race Official"
+            ],
+            "evidence": [
+                {
+                    "shot_id": 11,
+                    "caption_excerpt": "A raccoon-like race official in a red vest and green hat holds a starter pistol near an OFFICIAL STARTER sign."
+                }
+            ],
+            "emotional_tone": "neutral",
+            "spoiler_risk": "low",
+            "interpretation": "The official's presence indicates the race is about to begin.",
+            "event_id": "B01_E04",
+            "supporting_shot_ids": [
+                11
+            ],
+            "evidence_start_sec": 116.64,
+            "evidence_end_sec": 126.72,
+            "contains_known_spoiler": false
+        },
+        {
+            "event_name": "Participants at Starting Line",
+            "description": "The tortoise and hare crouch near the white starting line on a dirt road.",
+            "narrative_role": "setup",
+            "characters": [
+                "Tortoise",
+                "Hare"
+            ],
+            "evidence": [
+                {
+                    "shot_id": 12,
+                    "caption_excerpt": "The tortoise and hare crouch near the white starting line on a dirt road."
+                }
+            ],
+            "emotional_tone": "ready for the race",
+            "spoiler_risk": "low",
+            "interpretation": "Both participants are in position, ready to start the race.",
+            "event_id": "B01_E05",
+            "supporting_shot_ids": [
+                12
+            ],
+            "evidence_start_sec": 126.72,
+            "evidence_end_sec": 130.56,
+            "contains_known_spoiler": false
+        }
+    ],
+    "continuity": {
+        "opening_situation": "The race is set up with a banner and a crowd of animals. The hare is exuberant and confident, while the tortoise is calm and prepared.",
+        "closing_situation": "The tortoise and hare are at the starting line, ready to begin the race. The official is prepared to start the race at any moment.",
+        "unresolved_actions": []
+    },
+    "uncertainties": [],
+    "metadata": {
+        "model": "qwen2.5:7b",
+        "batch_id": 1,
+        "first_shot_id": 3,
+        "last_shot_id": 12,
+        "start_sec": 25.92,
+        "end_sec": 130.56,
+        "known_spoiler_shot_ids": [],
+        "successful_attempt": 2,
+        "validation_status": "passed",
+        "evidence_shot_ids": [
+            3,
+            4,
+            7,
+            8,
+            10,
+            11,
+            12
+        ],
+        "uncited_shot_ids": [
+            5,
+            6,
+            9
+        ],
+        "evidence_coverage_percent": 70.0,
+        "validation_warnings": [],
+        "requires_semantic_review": true
+    }
+}
