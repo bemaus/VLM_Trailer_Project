@@ -16,3 +16,9 @@ generation, and experimental evaluation.
 
 [View Narrative-Aware Pipeline](Narrative_Aware_Pipeline/README.md)
 
+### TRAILDREAMS Baseline
+
+Reproduction of the TRAILDREAMS LLM-driven trailer framework on *Night of the Living Dead* (1968), including the fixes needed to run it, used as our baseline.
+
+[View TRAILDREAMS baseline](TRAILDREAMS_baseline/README.md)
+
