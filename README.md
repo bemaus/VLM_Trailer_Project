@@ -1,5 +1,5 @@
 # VLM_Trailer_Project
-Hello
+
 ## Project Implementations
 
 ### MMSC Model
